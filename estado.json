@@ -1,5 +1,5 @@
 {
- "contador": 39,
+ "contador": 40,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -117,7 +117,10 @@
   "tg | 2026-11-27 15:00 | Garrafa 1700, 900ml Térmica Prática",
   "ig | 2026-11-27 20:00 | Ventilador de Teto com Luminária",
   "fb | 2026-11-27 20:00 | Ventilador de Teto com Luminária",
-  "tg | 2026-11-27 20:00 | Ventilador de Teto com Luminária"
+  "tg | 2026-11-27 20:00 | Ventilador de Teto com Luminária",
+  "ig | 2026-11-28 11:00 | Kit 10 Pote Hermético Empilháveis",
+  "fb | 2026-11-28 11:00 | Kit 10 Pote Hermético Empilháveis",
+  "tg | 2026-11-28 11:00 | Kit 10 Pote Hermético Empilháveis"
  ],
  "publicados": [
   {
@@ -1064,6 +1067,31 @@
    "reel": "17917949712485602",
    "story": "18163227841493881",
    "facebook": "921028127671833"
+  },
+  {
+   "numero": 40,
+   "chave": "2026-11-28 11:00 | Kit 10 Pote Hermético Empilháveis",
+   "em": "2026-11-28T11:01:34.280245-03:00",
+   "produto": "Kit 10 Pote Hermético Empilháveis",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/2VtZBEEnIJ",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
+   "preco": "R$ 79,90",
+   "item": {
+    "produto": "Kit 10 Pote Hermético Empilháveis",
+    "loja": "Shopee",
+    "itemId": "49108107903",
+    "comissao": 5.59,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
+    "video": "",
+    "link": "https://s.shopee.com.br/2VtZBEEnIJ",
+    "link_tg": "https://s.shopee.com.br/9072vAphiD",
+    "preco": "R$ 79,90",
+    "texto": "🧡 <b>Kit 10 Pote Hermético Empilháveis</b>\n\nKit 10 Pote Hermético Empilháveis Porta Mantimento Cozinha Organizador Rebirth\n\n💰 De <s>R$ 159,80</s> por <b>R$ 79,90</b> (-50%)\n⭐ 4,9 · +5 mil vendidos"
+   },
+   "reel": "17987381687903404",
+   "story": "18125136755292333",
+   "facebook": "29555152207427583"
   }
  ]
 }
