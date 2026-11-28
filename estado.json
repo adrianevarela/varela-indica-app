@@ -1,5 +1,5 @@
 {
- "contador": 40,
+ "contador": 41,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -120,7 +120,10 @@
   "tg | 2026-11-27 20:00 | Ventilador de Teto com Luminária",
   "ig | 2026-11-28 11:00 | Kit 10 Pote Hermético Empilháveis",
   "fb | 2026-11-28 11:00 | Kit 10 Pote Hermético Empilháveis",
-  "tg | 2026-11-28 11:00 | Kit 10 Pote Hermético Empilháveis"
+  "tg | 2026-11-28 11:00 | Kit 10 Pote Hermético Empilháveis",
+  "ig | 2026-11-28 15:00 | Luminárias Solares Impermeáveis",
+  "fb | 2026-11-28 15:00 | Luminárias Solares Impermeáveis",
+  "tg | 2026-11-28 15:00 | Luminárias Solares Impermeáveis"
  ],
  "publicados": [
   {
@@ -1092,6 +1095,31 @@
    "reel": "17987381687903404",
    "story": "18125136755292333",
    "facebook": "29555152207427583"
+  },
+  {
+   "numero": 41,
+   "chave": "2026-11-28 15:00 | Luminárias Solares Impermeáveis",
+   "em": "2026-11-28T15:01:34.305742-03:00",
+   "produto": "Luminárias Solares Impermeáveis",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/8AXvvgIT1X",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-825ab-mvo62enquarrf9",
+   "preco": "R$ 23,99",
+   "item": {
+    "produto": "Luminárias Solares Impermeáveis",
+    "loja": "Shopee",
+    "itemId": "22697063003",
+    "comissao": 5.52,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-825ab-mvo62enquarrf9",
+    "video": "",
+    "link": "https://s.shopee.com.br/8AXvvgIT1X",
+    "link_tg": "https://s.shopee.com.br/4VedYwWq3c",
+    "preco": "R$ 23,99",
+    "texto": "🧡 <b>Luminárias Solares Impermeáveis</b>\n\n1/2/3 Unidades Luminárias Solares Impermeáveis Prova De Chuva 100 Led Sensor Courtyard Light Promoção\n\n💰 De <s>R$ 45,26</s> por <b>R$ 23,99</b> (-47%)\n⭐ 4,8 · +5 mil vendidos"
+   },
+   "reel": "18438760162144440",
+   "story": "18382525117300284",
+   "facebook": "2159034964701791"
   }
  ]
 }
