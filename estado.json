@@ -1,5 +1,5 @@
 {
- "contador": 41,
+ "contador": 42,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -123,7 +123,10 @@
   "tg | 2026-11-28 11:00 | Kit 10 Pote Hermético Empilháveis",
   "ig | 2026-11-28 15:00 | Luminárias Solares Impermeáveis",
   "fb | 2026-11-28 15:00 | Luminárias Solares Impermeáveis",
-  "tg | 2026-11-28 15:00 | Luminárias Solares Impermeáveis"
+  "tg | 2026-11-28 15:00 | Luminárias Solares Impermeáveis",
+  "ig | 2026-11-28 20:00 | Espelho lopazzi grande vidro",
+  "fb | 2026-11-28 20:00 | Espelho lopazzi grande vidro",
+  "tg | 2026-11-28 20:00 | Espelho lopazzi grande vidro"
  ],
  "publicados": [
   {
@@ -1120,6 +1123,31 @@
    "reel": "18438760162144440",
    "story": "18382525117300284",
    "facebook": "2159034964701791"
+  },
+  {
+   "numero": 42,
+   "chave": "2026-11-28 20:00 | Espelho lopazzi grande vidro",
+   "em": "2026-11-28T20:01:28.813710-03:00",
+   "produto": "Espelho lopazzi grande vidro",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/AKcQVfWhLK",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ni4a7uqrgx6a",
+   "preco": "R$ 76,72",
+   "item": {
+    "produto": "Espelho lopazzi grande vidro",
+    "loja": "Shopee",
+    "itemId": "18499088730",
+    "comissao": 8.44,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ni4a7uqrgx6a",
+    "video": "",
+    "link": "https://s.shopee.com.br/AKcQVfWhLK",
+    "link_tg": "https://s.shopee.com.br/8AXvvgeoDJ",
+    "preco": "R$ 76,72",
+    "texto": "🧡 <b>Espelho lopazzi grande vidro</b>\n\nESPELHO LOPAZZI GRANDE VIDRO DECORAÇÃO PARA SALA QUARTO BANHEIRO\n\n💰 De <s>R$ 159,83</s> por <b>R$ 76,72</b> (-52%)\n⭐ 4,9 · +3 mil vendidos"
+   },
+   "reel": "17958340860316448",
+   "story": "18082670441392678",
+   "facebook": "2168030640486256"
   }
  ]
 }
