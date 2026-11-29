@@ -1,5 +1,5 @@
 {
- "contador": 42,
+ "contador": 43,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -126,7 +126,10 @@
   "tg | 2026-11-28 15:00 | Luminárias Solares Impermeáveis",
   "ig | 2026-11-28 20:00 | Espelho lopazzi grande vidro",
   "fb | 2026-11-28 20:00 | Espelho lopazzi grande vidro",
-  "tg | 2026-11-28 20:00 | Espelho lopazzi grande vidro"
+  "tg | 2026-11-28 20:00 | Espelho lopazzi grande vidro",
+  "ig | 2026-11-29 11:00 | Micro-ondas Britânia 20L Pintura",
+  "fb | 2026-11-29 11:00 | Micro-ondas Britânia 20L Pintura",
+  "tg | 2026-11-29 11:00 | Micro-ondas Britânia 20L Pintura"
  ],
  "publicados": [
   {
@@ -1148,6 +1151,31 @@
    "reel": "17958340860316448",
    "story": "18082670441392678",
    "facebook": "2168030640486256"
+  },
+  {
+   "numero": 43,
+   "chave": "2026-11-29 11:00 | Micro-ondas Britânia 20L Pintura",
+   "em": "2026-11-29T11:01:30.110391-03:00",
+   "produto": "Micro-ondas Britânia 20L Pintura",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/8KrNiqF5sP",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8259n-muxmc5ar8w7ac2",
+   "preco": "R$ 449,90",
+   "item": {
+    "produto": "Micro-ondas Britânia 20L Pintura",
+    "loja": "Shopee",
+    "itemId": "23993933147",
+    "comissao": 13.5,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-8259n-muxmc5ar8w7ac2",
+    "video": "",
+    "link": "https://s.shopee.com.br/8KrNiqF5sP",
+    "link_tg": "https://s.shopee.com.br/8fUE7SDpDM",
+    "preco": "R$ 449,90",
+    "texto": "🧡 <b>Micro-ondas Britânia 20L Pintura</b>\n\nMicro-ondas Britânia 20L Pintura Limpa Fácil BMO23\n\n💰 De <s>R$ 714,13</s> por <b>R$ 449,90</b> (-37%)\n⭐ 4,9 · +3 mil vendidos"
+   },
+   "reel": "17956858959316339",
+   "story": "18062446178563417",
+   "facebook": "1176812994691468"
   }
  ]
 }
