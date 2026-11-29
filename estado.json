@@ -1,5 +1,5 @@
 {
- "contador": 43,
+ "contador": 44,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -129,7 +129,10 @@
   "tg | 2026-11-28 20:00 | Espelho lopazzi grande vidro",
   "ig | 2026-11-29 11:00 | Micro-ondas Britânia 20L Pintura",
   "fb | 2026-11-29 11:00 | Micro-ondas Britânia 20L Pintura",
-  "tg | 2026-11-29 11:00 | Micro-ondas Britânia 20L Pintura"
+  "tg | 2026-11-29 11:00 | Micro-ondas Britânia 20L Pintura",
+  "ig | 2026-11-29 15:00 | ROMANTIC CROWN Bolsa Feminina Mão",
+  "fb | 2026-11-29 15:00 | ROMANTIC CROWN Bolsa Feminina Mão",
+  "tg | 2026-11-29 15:00 | ROMANTIC CROWN Bolsa Feminina Mão"
  ],
  "publicados": [
   {
@@ -1176,6 +1179,31 @@
    "reel": "17956858959316339",
    "story": "18062446178563417",
    "facebook": "1176812994691468"
+  },
+  {
+   "numero": 44,
+   "chave": "2026-11-29 15:00 | ROMANTIC CROWN Bolsa Feminina Mão",
+   "em": "2026-11-29T15:01:27.503310-03:00",
+   "produto": "ROMANTIC CROWN Bolsa Feminina Mão",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/AUvsIqWlnW",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lm-msxmjc87thc46e",
+   "preco": "R$ 69,98",
+   "item": {
+    "produto": "ROMANTIC CROWN Bolsa Feminina Mão",
+    "loja": "Shopee",
+    "itemId": "52807406192",
+    "comissao": 6.3,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lm-msxmjc87thc46e",
+    "video": "",
+    "link": "https://s.shopee.com.br/AUvsIqWlnW",
+    "link_tg": "https://s.shopee.com.br/1LhdO0ACep",
+    "preco": "R$ 69,98",
+    "texto": "🧡 <b>ROMANTIC CROWN Bolsa Feminina Mão</b>\n\nROMANTIC CROWN Bolsa Feminina Mão Transversal Ombro Trançada Couro PU Vegan, Clutch Noite Balada Casamento Alça Ajustáve\n\n💰 De <s>R$ 699,80</s> por <b>R$ 69,98</b> (-90%)\n⭐ 5,0 · +2 mil vendidos"
+   },
+   "reel": "18083324069722871",
+   "story": "17885741814627177",
+   "facebook": "1626648359236619"
   }
  ]
 }
