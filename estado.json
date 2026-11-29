@@ -1,5 +1,5 @@
 {
- "contador": 44,
+ "contador": 45,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -132,7 +132,10 @@
   "tg | 2026-11-29 11:00 | Micro-ondas Britânia 20L Pintura",
   "ig | 2026-11-29 15:00 | ROMANTIC CROWN Bolsa Feminina Mão",
   "fb | 2026-11-29 15:00 | ROMANTIC CROWN Bolsa Feminina Mão",
-  "tg | 2026-11-29 15:00 | ROMANTIC CROWN Bolsa Feminina Mão"
+  "tg | 2026-11-29 15:00 | ROMANTIC CROWN Bolsa Feminina Mão",
+  "ig | 2026-11-29 20:00 | ROMANTIC CROWN Kit 2 Copo Térmico",
+  "fb | 2026-11-29 20:00 | ROMANTIC CROWN Kit 2 Copo Térmico",
+  "tg | 2026-11-29 20:00 | ROMANTIC CROWN Kit 2 Copo Térmico"
  ],
  "publicados": [
   {
@@ -1204,6 +1207,31 @@
    "reel": "18083324069722871",
    "story": "17885741814627177",
    "facebook": "1626648359236619"
+  },
+  {
+   "numero": 45,
+   "chave": "2026-11-29 20:00 | ROMANTIC CROWN Kit 2 Copo Térmico",
+   "em": "2026-11-29T20:01:29.152501-03:00",
+   "produto": "ROMANTIC CROWN Kit 2 Copo Térmico",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/60TSwbeMUf",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ln-ms9nflkeskck4f",
+   "preco": "R$ 79,98",
+   "item": {
+    "produto": "ROMANTIC CROWN Kit 2 Copo Térmico",
+    "loja": "Shopee",
+    "itemId": "52658057285",
+    "comissao": 6.4,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ln-ms9nflkeskck4f",
+    "video": "",
+    "link": "https://s.shopee.com.br/60TSwbeMUf",
+    "link_tg": "https://s.shopee.com.br/6fj9jpbp8r",
+    "preco": "R$ 79,98",
+    "texto": "🧡 <b>ROMANTIC CROWN Kit 2 Copo Térmico</b>\n\nROMANTIC CROWN Kit 2 Copo Térmico Inox Portátil 1200ml/600ml Garrafa Térmica Inoxidável com Tampa e Canudo\n\n💰 De <s>R$ 199,95</s> por <b>R$ 79,98</b> (-60%)\n⭐ 5,0 · +1 mil vendidos"
+   },
+   "reel": "17912736453604180",
+   "story": "18118242638141364",
+   "facebook": "1446207361004955"
   }
  ]
 }
