@@ -1,5 +1,5 @@
 {
- "contador": 46,
+ "contador": 47,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -138,7 +138,10 @@
   "tg | 2026-11-29 20:00 | ROMANTIC CROWN Kit 2 Copo Térmico",
   "ig | 2026-11-30 11:00 | Kit Jornal Pet Higiênico",
   "fb | 2026-11-30 11:00 | Kit Jornal Pet Higiênico",
-  "tg | 2026-11-30 11:00 | Kit Jornal Pet Higiênico"
+  "tg | 2026-11-30 11:00 | Kit Jornal Pet Higiênico",
+  "ig | 2026-11-30 15:00 | Garrafa Térmica Cabo Madeira",
+  "fb | 2026-11-30 15:00 | Garrafa Térmica Cabo Madeira",
+  "tg | 2026-11-30 15:00 | Garrafa Térmica Cabo Madeira"
  ],
  "publicados": [
   {
@@ -1260,6 +1263,31 @@
    "reel": "18123662926753394",
    "story": "18018184907967336",
    "facebook": "1155596610212618"
+  },
+  {
+   "numero": 47,
+   "chave": "2026-11-30 15:00 | Garrafa Térmica Cabo Madeira",
+   "em": "2026-11-30T15:01:32.651714-03:00",
+   "produto": "Garrafa Térmica Cabo Madeira",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/4LLGYOPXht",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+   "preco": "R$ 44,99",
+   "item": {
+    "produto": "Garrafa Térmica Cabo Madeira",
+    "loja": "Shopee",
+    "itemId": "52858085838",
+    "comissao": 5.85,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+    "video": "",
+    "link": "https://s.shopee.com.br/4LLGYOPXht",
+    "link_tg": "https://s.shopee.com.br/3B9JAFTz5Z",
+    "preco": "R$ 44,99",
+    "texto": "🧡 <b>Garrafa Térmica Cabo Madeira</b>\n\nGarrafa Térmica Cabo Madeira Para Café 1l\n\n💰 De <s>R$ 80,34</s> por <b>R$ 44,99</b> (-44%)\n⭐ 4,8 · +6 mil vendidos"
+   },
+   "reel": "18159428884523870",
+   "story": "18122213467954470",
+   "facebook": "1146367207762590"
   }
  ]
 }
