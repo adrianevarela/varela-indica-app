@@ -1,5 +1,5 @@
 {
- "contador": 50,
+ "contador": 51,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -150,7 +150,10 @@
   "tg | 2026-12-01 11:00 | BB CreamBase/Corretivo com Esponja",
   "ig | 2026-12-01 15:00 | ROMANTIC CROWN Bolsa Feminina",
   "fb | 2026-12-01 15:00 | ROMANTIC CROWN Bolsa Feminina",
-  "tg | 2026-12-01 15:00 | ROMANTIC CROWN Bolsa Feminina"
+  "tg | 2026-12-01 15:00 | ROMANTIC CROWN Bolsa Feminina",
+  "ig | 2026-12-01 20:00 | Cesto de Roupa Suja Bambu Com Tampa",
+  "fb | 2026-12-01 20:00 | Cesto de Roupa Suja Bambu Com Tampa",
+  "tg | 2026-12-01 20:00 | Cesto de Roupa Suja Bambu Com Tampa"
  ],
  "publicados": [
   {
@@ -1372,6 +1375,31 @@
    "reel": "18599065393068534",
    "story": "18101294129110281",
    "facebook": "1682505593535172"
+  },
+  {
+   "numero": 51,
+   "chave": "2026-12-01 20:00 | Cesto de Roupa Suja Bambu Com Tampa",
+   "em": "2026-12-01T20:01:31.132899-03:00",
+   "produto": "Cesto de Roupa Suja Bambu Com Tampa",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/40iRki8qui",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76wmmm35ufg19",
+   "preco": "R$ 64,90",
+   "item": {
+    "produto": "Cesto de Roupa Suja Bambu Com Tampa",
+    "loja": "Shopee",
+    "itemId": "20097082290",
+    "comissao": 7.79,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76wmmm35ufg19",
+    "video": "",
+    "link": "https://s.shopee.com.br/40iRki8qui",
+    "link_tg": "https://s.shopee.com.br/4fy8Xw6FIS",
+    "preco": "R$ 64,90",
+    "texto": "🧡 <b>Cesto de Roupa Suja Bambu Com Tampa</b>\n\nCesto de Roupa Suja Bambu Com Tampa e Alças 50 Litros Grande Organizador Multiuso\n\n💰 De <s>R$ 190,88</s> por <b>R$ 64,90</b> (-66%)\n⭐ 4,9 · +2 mil vendidos"
+   },
+   "reel": "18642114967025495",
+   "story": "18007060379984429",
+   "facebook": "2492523871277759"
   }
  ]
 }
