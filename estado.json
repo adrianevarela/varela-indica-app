@@ -1,5 +1,5 @@
 {
- "contador": 51,
+ "contador": 52,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -153,7 +153,10 @@
   "tg | 2026-12-01 15:00 | ROMANTIC CROWN Bolsa Feminina",
   "ig | 2026-12-01 20:00 | Cesto de Roupa Suja Bambu Com Tampa",
   "fb | 2026-12-01 20:00 | Cesto de Roupa Suja Bambu Com Tampa",
-  "tg | 2026-12-01 20:00 | Cesto de Roupa Suja Bambu Com Tampa"
+  "tg | 2026-12-01 20:00 | Cesto de Roupa Suja Bambu Com Tampa",
+  "ig | 2026-12-02 11:00 | GOKOCO Modelador De Cabelo Portáti",
+  "fb | 2026-12-02 11:00 | GOKOCO Modelador De Cabelo Portáti",
+  "tg | 2026-12-02 11:00 | GOKOCO Modelador De Cabelo Portáti"
  ],
  "publicados": [
   {
@@ -1400,6 +1403,31 @@
    "reel": "18642114967025495",
    "story": "18007060379984429",
    "facebook": "2492523871277759"
+  },
+  {
+   "numero": 52,
+   "chave": "2026-12-02 11:00 | GOKOCO Modelador De Cabelo Portáti",
+   "em": "2026-12-02T11:02:10.550843-03:00",
+   "produto": "GOKOCO Modelador De Cabelo Portáti",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/7KyvJgfscC",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lb-mrsl2subgc1w97",
+   "preco": "R$ 195,00",
+   "item": {
+    "produto": "GOKOCO Modelador De Cabelo Portáti",
+    "loja": "Shopee",
+    "itemId": "23494626157",
+    "comissao": 23.4,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lb-mrsl2subgc1w97",
+    "video": "",
+    "link": "https://s.shopee.com.br/7KyvJgfscC",
+    "link_tg": "https://s.shopee.com.br/80Ec6uhbV3",
+    "preco": "R$ 195,00",
+    "texto": "🧡 <b>GOKOCO Modelador De Cabelo Portáti</b>\n\nGOKOCO Modelador De Cabelo Portáti íons Negativos 9 Níveis De Temperatura Aquecimento Rápido 30s Para Cabelos Cacheado\n\n💰 De <s>R$ 443,18</s> por <b>R$ 195,00</b> (-56%)\n⭐ 4,9 · +5 mil vendidos"
+   },
+   "reel": "17871636948696521",
+   "story": "18101720804540394",
+   "facebook": "1469658135279962"
   }
  ]
 }
