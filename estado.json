@@ -1,5 +1,5 @@
 {
- "contador": 53,
+ "contador": 54,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -159,7 +159,10 @@
   "tg | 2026-12-02 11:00 | GOKOCO Modelador De Cabelo Portáti",
   "ig | 2026-12-02 15:00 | 3d Hydra Lipgloss Kiko Milano",
   "fb | 2026-12-02 15:00 | 3d Hydra Lipgloss Kiko Milano",
-  "tg | 2026-12-02 15:00 | 3d Hydra Lipgloss Kiko Milano"
+  "tg | 2026-12-02 15:00 | 3d Hydra Lipgloss Kiko Milano",
+  "ig | 2026-12-02 20:00 | Luminária Solar Espeto Jardim Led",
+  "fb | 2026-12-02 20:00 | Luminária Solar Espeto Jardim Led",
+  "tg | 2026-12-02 20:00 | Luminária Solar Espeto Jardim Led"
  ],
  "publicados": [
   {
@@ -1456,6 +1459,31 @@
    "reel": "18356619688251206",
    "story": "18133621246870769",
    "facebook": "1177933538082487"
+  },
+  {
+   "numero": 54,
+   "chave": "2026-12-02 20:00 | Luminária Solar Espeto Jardim Led",
+   "em": "2026-12-02T20:01:32.041168-03:00",
+   "produto": "Luminária Solar Espeto Jardim Led",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/4qHaL9nmUN",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m3-mp0607w5z0ue11",
+   "preco": "R$ 59,99",
+   "item": {
+    "produto": "Luminária Solar Espeto Jardim Led",
+    "loja": "Shopee",
+    "itemId": "58261970452",
+    "comissao": 7.8,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820m3-mp0607w5z0ue11",
+    "video": "",
+    "link": "https://s.shopee.com.br/4qHaL9nmUN",
+    "link_tg": "https://s.shopee.com.br/6fjEWWgnmY",
+    "preco": "R$ 59,99",
+    "texto": "🧡 <b>Luminária Solar Espeto Jardim Led</b>\n\nLuminária Solar Espeto Jardim Led Cazinha | Kit 2/4 /6 Unidades À Prova D&#x27;água Decoração Externa\n\n💰 De <s>R$ 90,89</s> por <b>R$ 59,99</b> (-34%)\n⭐ 4,8 · +3 mil vendidos"
+   },
+   "reel": "18137856175742971",
+   "story": "18585742888079026",
+   "facebook": "1153719320751223"
   }
  ]
 }
