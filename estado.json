@@ -1,5 +1,5 @@
 {
- "contador": 52,
+ "contador": 53,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -156,7 +156,10 @@
   "tg | 2026-12-01 20:00 | Cesto de Roupa Suja Bambu Com Tampa",
   "ig | 2026-12-02 11:00 | GOKOCO Modelador De Cabelo Portáti",
   "fb | 2026-12-02 11:00 | GOKOCO Modelador De Cabelo Portáti",
-  "tg | 2026-12-02 11:00 | GOKOCO Modelador De Cabelo Portáti"
+  "tg | 2026-12-02 11:00 | GOKOCO Modelador De Cabelo Portáti",
+  "ig | 2026-12-02 15:00 | 3d Hydra Lipgloss Kiko Milano",
+  "fb | 2026-12-02 15:00 | 3d Hydra Lipgloss Kiko Milano",
+  "tg | 2026-12-02 15:00 | 3d Hydra Lipgloss Kiko Milano"
  ],
  "publicados": [
   {
@@ -1428,6 +1431,31 @@
    "reel": "17871636948696521",
    "story": "18101720804540394",
    "facebook": "1469658135279962"
+  },
+  {
+   "numero": 53,
+   "chave": "2026-12-02 15:00 | 3d Hydra Lipgloss Kiko Milano",
+   "em": "2026-12-02T15:01:31.005789-03:00",
+   "produto": "3d Hydra Lipgloss Kiko Milano",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/6L6O7tI4nR",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5fu59n5bpe8b4",
+   "preco": "R$ 20,88",
+   "item": {
+    "produto": "3d Hydra Lipgloss Kiko Milano",
+    "loja": "Shopee",
+    "itemId": "22293678055",
+    "comissao": 2.71,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5fu59n5bpe8b4",
+    "video": "",
+    "link": "https://s.shopee.com.br/6L6O7tI4nR",
+    "link_tg": "https://s.shopee.com.br/gS1NTda2h",
+    "preco": "R$ 20,88",
+    "texto": "🧡 <b>3d Hydra Lipgloss Kiko Milano</b>\n\n3d Hydra Lipgloss Kiko Milano\n\n💰 De <s>R$ 149,14</s> por <b>R$ 20,88</b> (-86%)\n⭐ 4,9 · +5 mil vendidos"
+   },
+   "reel": "18356619688251206",
+   "story": "18133621246870769",
+   "facebook": "1177933538082487"
   }
  ]
 }
