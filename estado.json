@@ -1,5 +1,5 @@
 {
- "contador": 55,
+ "contador": 56,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -165,7 +165,10 @@
   "tg | 2026-12-02 20:00 | Luminária Solar Espeto Jardim Led",
   "ig | 2026-12-03 11:00 | Malas Para Viagem De Bodo 10KG",
   "fb | 2026-12-03 11:00 | Malas Para Viagem De Bodo 10KG",
-  "tg | 2026-12-03 11:00 | Malas Para Viagem De Bodo 10KG"
+  "tg | 2026-12-03 11:00 | Malas Para Viagem De Bodo 10KG",
+  "ig | 2026-12-03 15:00 | Abajur Recarregável Touch Luminária",
+  "fb | 2026-12-03 15:00 | Abajur Recarregável Touch Luminária",
+  "tg | 2026-12-03 15:00 | Abajur Recarregável Touch Luminária"
  ],
  "publicados": [
   {
@@ -1512,6 +1515,31 @@
    "reel": "18361185547169551",
    "story": "18113490640906058",
    "facebook": "1502481925304282"
+  },
+  {
+   "numero": 56,
+   "chave": "2026-12-03 15:00 | Abajur Recarregável Touch Luminária",
+   "em": "2026-12-03T15:01:54.147968-03:00",
+   "produto": "Abajur Recarregável Touch Luminária",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/9zzi5UrlJ8",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbpku4t6ql3t16",
+   "preco": "R$ 32,99",
+   "item": {
+    "produto": "Abajur Recarregável Touch Luminária",
+    "loja": "Shopee",
+    "itemId": "23098686875",
+    "comissao": 5.28,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbpku4t6ql3t16",
+    "video": "",
+    "link": "https://s.shopee.com.br/9zzi5UrlJ8",
+    "link_tg": "https://s.shopee.com.br/7VIN6u5bsc",
+    "preco": "R$ 32,99",
+    "texto": "🧡 <b>Abajur Recarregável Touch Luminária</b>\n\nAbajur Recarregável Touch Luminária Retrátil em Aço com Luz de Led Branco Quente Ajustável-USB\n\n💰 De <s>R$ 99,97</s> por <b>R$ 32,99</b> (-67%)\n⭐ 4,8 · +4 mil vendidos"
+   },
+   "reel": "17971304372973597",
+   "story": "18041048123889773",
+   "facebook": "1880462986928024"
   }
  ]
 }
