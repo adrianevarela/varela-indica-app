@@ -1,5 +1,5 @@
 {
- "contador": 56,
+ "contador": 57,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -168,7 +168,10 @@
   "tg | 2026-12-03 11:00 | Malas Para Viagem De Bodo 10KG",
   "ig | 2026-12-03 15:00 | Abajur Recarregável Touch Luminária",
   "fb | 2026-12-03 15:00 | Abajur Recarregável Touch Luminária",
-  "tg | 2026-12-03 15:00 | Abajur Recarregável Touch Luminária"
+  "tg | 2026-12-03 15:00 | Abajur Recarregável Touch Luminária",
+  "ig | 2026-12-03 20:00 | ROMANTIC CROWN Bolsa de Ombra",
+  "fb | 2026-12-03 20:00 | ROMANTIC CROWN Bolsa de Ombra",
+  "tg | 2026-12-03 20:00 | ROMANTIC CROWN Bolsa de Ombra"
  ],
  "publicados": [
   {
@@ -1540,6 +1543,31 @@
    "reel": "17971304372973597",
    "story": "18041048123889773",
    "facebook": "1880462986928024"
+  },
+  {
+   "numero": 57,
+   "chave": "2026-12-03 20:00 | ROMANTIC CROWN Bolsa de Ombra",
+   "em": "2026-12-03T20:01:48.001342-03:00",
+   "produto": "ROMANTIC CROWN Bolsa de Ombra",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/9zzi5Vzfxo",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lc-mtfzyhk5pzb7d7",
+   "preco": "R$ 69,98",
+   "item": {
+    "produto": "ROMANTIC CROWN Bolsa de Ombra",
+    "loja": "Shopee",
+    "itemId": "22693513091",
+    "comissao": 5.6,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lc-mtfzyhk5pzb7d7",
+    "video": "",
+    "link": "https://s.shopee.com.br/9zzi5Vzfxo",
+    "link_tg": "https://s.shopee.com.br/9V3RUb1vIn",
+    "preco": "R$ 69,98",
+    "texto": "🧡 <b>ROMANTIC CROWN Bolsa de Ombra</b>\n\nROMANTIC CROWN Bolsa de Ombra Feminina com Alça Ajustável, Bolsa Feminina Elegante com Couro Sintetico Preto, Presente\n\n💰 De <s>R$ 212,06</s> por <b>R$ 69,98</b> (-67%)\n⭐ 5,0 · +2 mil vendidos"
+   },
+   "reel": "18113072375209386",
+   "story": "18133594327889152",
+   "facebook": "1718023133170674"
   }
  ]
 }
