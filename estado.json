@@ -1,5 +1,5 @@
 {
- "contador": 54,
+ "contador": 55,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -162,7 +162,10 @@
   "tg | 2026-12-02 15:00 | 3d Hydra Lipgloss Kiko Milano",
   "ig | 2026-12-02 20:00 | Luminária Solar Espeto Jardim Led",
   "fb | 2026-12-02 20:00 | Luminária Solar Espeto Jardim Led",
-  "tg | 2026-12-02 20:00 | Luminária Solar Espeto Jardim Led"
+  "tg | 2026-12-02 20:00 | Luminária Solar Espeto Jardim Led",
+  "ig | 2026-12-03 11:00 | Malas Para Viagem De Bodo 10KG",
+  "fb | 2026-12-03 11:00 | Malas Para Viagem De Bodo 10KG",
+  "tg | 2026-12-03 11:00 | Malas Para Viagem De Bodo 10KG"
  ],
  "publicados": [
   {
@@ -1484,6 +1487,31 @@
    "reel": "18137856175742971",
    "story": "18585742888079026",
    "facebook": "1153719320751223"
+  },
+  {
+   "numero": 55,
+   "chave": "2026-12-03 11:00 | Malas Para Viagem De Bodo 10KG",
+   "em": "2026-12-03T11:01:50.847514-03:00",
+   "produto": "Malas Para Viagem De Bodo 10KG",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/8pnkhKs8g2",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820le-mpy6cnch1on5d3",
+   "preco": "R$ 176,00",
+   "item": {
+    "produto": "Malas Para Viagem De Bodo 10KG",
+    "loja": "Shopee",
+    "itemId": "22598113870",
+    "comissao": 12.32,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820le-mpy6cnch1on5d3",
+    "video": "",
+    "link": "https://s.shopee.com.br/8pnkhKs8g2",
+    "link_tg": "https://s.shopee.com.br/1gKaAANoyK",
+    "preco": "R$ 176,00",
+    "texto": "🧡 <b>Malas Para Viagem De Bodo 10KG</b>\n\nMalas Para Viagem De Bodo 10KG Padrão Anac Com Rodinhas 360 Pequena Bagagem de Mão\n\n💰 De <s>R$ 2.200,00</s> por <b>R$ 176,00</b> (-92%)\n⭐ 4,8 · +2 mil vendidos"
+   },
+   "reel": "18361185547169551",
+   "story": "18113490640906058",
+   "facebook": "1502481925304282"
   }
  ]
 }
