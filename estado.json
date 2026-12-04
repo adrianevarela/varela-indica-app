@@ -1,5 +1,5 @@
 {
- "contador": 59,
+ "contador": 60,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -177,7 +177,10 @@
   "tg | 2026-12-04 11:00 | Escova Elétrica Giratória 9 em 1",
   "ig | 2026-12-04 15:00 | Arranhador Adesivo Premium: Sofá,",
   "fb | 2026-12-04 15:00 | Arranhador Adesivo Premium: Sofá,",
-  "tg | 2026-12-04 15:00 | Arranhador Adesivo Premium: Sofá,"
+  "tg | 2026-12-04 15:00 | Arranhador Adesivo Premium: Sofá,",
+  "ig | 2026-12-04 20:00 | Pistola De Cola Quente Pequena",
+  "fb | 2026-12-04 20:00 | Pistola De Cola Quente Pequena",
+  "tg | 2026-12-04 20:00 | Pistola De Cola Quente Pequena"
  ],
  "publicados": [
   {
@@ -1624,6 +1627,31 @@
    "reel": "18136164394794351",
    "story": "18123199219989977",
    "facebook": "1621179442667231"
+  },
+  {
+   "numero": 60,
+   "chave": "2026-12-04 20:00 | Pistola De Cola Quente Pequena",
+   "em": "2026-12-04T20:02:08.697697-03:00",
+   "produto": "Pistola De Cola Quente Pequena",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/7fbou6egHQ",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ln-mrbvaxurr1mv50",
+   "preco": "R$ 19,99",
+   "item": {
+    "produto": "Pistola De Cola Quente Pequena",
+    "loja": "Shopee",
+    "itemId": "22017733321",
+    "comissao": 2.2,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ln-mrbvaxurr1mv50",
+    "video": "",
+    "link": "https://s.shopee.com.br/7fbou6egHQ",
+    "link_tg": "https://s.shopee.com.br/9zzjgOVjHy",
+    "preco": "R$ 19,99",
+    "texto": "🧡 <b>Pistola De Cola Quente Pequena</b>\n\nPistola De Cola Quente Pequena Bivolt + 10 Bastões De Cola Quente Fino\n\n💰 De <s>R$ 45,43</s> por <b>R$ 19,99</b> (-56%)\n⭐ 4,9 · +12 mil vendidos"
+   },
+   "reel": "18122145448992673",
+   "story": "17972244192210545",
+   "facebook": "1030840306744249"
   }
  ]
 }
