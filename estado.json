@@ -1,5 +1,5 @@
 {
- "contador": 58,
+ "contador": 59,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -174,7 +174,10 @@
   "tg | 2026-12-03 20:00 | ROMANTIC CROWN Bolsa de Ombra",
   "ig | 2026-12-04 11:00 | Escova Elétrica Giratória 9 em 1",
   "fb | 2026-12-04 11:00 | Escova Elétrica Giratória 9 em 1",
-  "tg | 2026-12-04 11:00 | Escova Elétrica Giratória 9 em 1"
+  "tg | 2026-12-04 11:00 | Escova Elétrica Giratória 9 em 1",
+  "ig | 2026-12-04 15:00 | Arranhador Adesivo Premium: Sofá,",
+  "fb | 2026-12-04 15:00 | Arranhador Adesivo Premium: Sofá,",
+  "tg | 2026-12-04 15:00 | Arranhador Adesivo Premium: Sofá,"
  ],
  "publicados": [
   {
@@ -1596,6 +1599,31 @@
    "reel": "18082093964736420",
    "story": "18123303163998033",
    "facebook": "3382741061913365"
+  },
+  {
+   "numero": 59,
+   "chave": "2026-12-04 15:00 | Arranhador Adesivo Premium: Sofá,",
+   "em": "2026-12-04T15:01:41.025673-03:00",
+   "produto": "Arranhador Adesivo Premium: Sofá,",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/3VmFwPm4RF",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4s4oyypg0g116",
+   "preco": "R$ 17,80",
+   "item": {
+    "produto": "Arranhador Adesivo Premium: Sofá,",
+    "loja": "Shopee",
+    "itemId": "22693511862",
+    "comissao": 4.09,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4s4oyypg0g116",
+    "video": "",
+    "link": "https://s.shopee.com.br/3VmFwPm4RF",
+    "link_tg": "https://s.shopee.com.br/2LaIYGqr8m",
+    "preco": "R$ 17,80",
+    "texto": "🧡 <b>Arranhador Adesivo Premium: Sofá,</b>\n\nArranhador Adesivo Premium:  Sofá, Cama e Móveis Para Gato - Protetor Pet\n\n💰 De <s>R$ 22,82</s> por <b>R$ 17,80</b> (-22%)\n⭐ 4,8 · +4 mil vendidos"
+   },
+   "reel": "18136164394794351",
+   "story": "18123199219989977",
+   "facebook": "1621179442667231"
   }
  ]
 }
