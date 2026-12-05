@@ -1,5 +1,5 @@
 {
- "contador": 62,
+ "contador": 63,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -186,7 +186,10 @@
   "tg | 2026-12-05 11:00 | Sabão em Pó Todo Ciclo 5,6Kg Omo",
   "ig | 2026-12-05 15:00 | Jip Jipe Infantil Maral Vários",
   "fb | 2026-12-05 15:00 | Jip Jipe Infantil Maral Vários",
-  "tg | 2026-12-05 15:00 | Jip Jipe Infantil Maral Vários"
+  "tg | 2026-12-05 15:00 | Jip Jipe Infantil Maral Vários",
+  "ig | 2026-12-05 20:00 | Painel Ripado autoadesivo 3D 3m x",
+  "fb | 2026-12-05 20:00 | Painel Ripado autoadesivo 3D 3m x",
+  "tg | 2026-12-05 20:00 | Painel Ripado autoadesivo 3D 3m x"
  ],
  "publicados": [
   {
@@ -1708,6 +1711,31 @@
    "reel": "18152801101488554",
    "story": "18150407761586856",
    "facebook": "1434009322138574"
+  },
+  {
+   "numero": 63,
+   "chave": "2026-12-05 20:00 | Painel Ripado autoadesivo 3D 3m x",
+   "em": "2026-12-05T20:01:28.517462-03:00",
+   "produto": "Painel Ripado autoadesivo 3D 3m x",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/2BGtlW7evk",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-81zug-mkwz5xpqeio1dd",
+   "preco": "R$ 79,80",
+   "item": {
+    "produto": "Painel Ripado autoadesivo 3D 3m x",
+    "loja": "Shopee",
+    "itemId": "58255488276",
+    "comissao": 7.98,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-81zug-mkwz5xpqeio1dd",
+    "video": "",
+    "link": "https://s.shopee.com.br/2BGtlW7evk",
+    "link_tg": "https://s.shopee.com.br/gS5ylDEQu",
+    "preco": "R$ 79,80",
+    "texto": "🧡 <b>Painel Ripado autoadesivo 3D 3m x</b>\n\nPainel Ripado autoadesivo 3D 3m x 60cm Grosso Revestimento Amadeirado Madeira Parede Autocolante Quarto Sala\n\n💰 De <s>R$ 140,00</s> por <b>R$ 79,80</b> (-43%)\n⭐ 4,9 · +4 mil vendidos"
+   },
+   "reel": "18182684839447673",
+   "story": "17909497485355967",
+   "facebook": "1733701018482376"
   }
  ]
 }
