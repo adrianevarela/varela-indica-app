@@ -1,5 +1,5 @@
 {
- "contador": 61,
+ "contador": 62,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -183,7 +183,10 @@
   "tg | 2026-12-04 20:00 | Pistola De Cola Quente Pequena",
   "ig | 2026-12-05 11:00 | Sabão em Pó Todo Ciclo 5,6Kg Omo",
   "fb | 2026-12-05 11:00 | Sabão em Pó Todo Ciclo 5,6Kg Omo",
-  "tg | 2026-12-05 11:00 | Sabão em Pó Todo Ciclo 5,6Kg Omo"
+  "tg | 2026-12-05 11:00 | Sabão em Pó Todo Ciclo 5,6Kg Omo",
+  "ig | 2026-12-05 15:00 | Jip Jipe Infantil Maral Vários",
+  "fb | 2026-12-05 15:00 | Jip Jipe Infantil Maral Vários",
+  "tg | 2026-12-05 15:00 | Jip Jipe Infantil Maral Vários"
  ],
  "publicados": [
   {
@@ -1680,6 +1683,31 @@
    "reel": "18137650114706580",
    "story": "18123143275960314",
    "facebook": "1173944145073700"
+  },
+  {
+   "numero": 62,
+   "chave": "2026-12-05 15:00 | Jip Jipe Infantil Maral Vários",
+   "em": "2026-12-05T15:01:28.522707-03:00",
+   "produto": "Jip Jipe Infantil Maral Vários",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/4VeoXnGi5g",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8g60ajxg45tc6",
+   "preco": "R$ 169,90",
+   "item": {
+    "produto": "Jip Jipe Infantil Maral Vários",
+    "loja": "Shopee",
+    "itemId": "23498386191",
+    "comissao": 11.89,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8g60ajxg45tc6",
+    "video": "",
+    "link": "https://s.shopee.com.br/4VeoXnGi5g",
+    "link_tg": "https://s.shopee.com.br/5VXLjdCyL8",
+    "preco": "R$ 169,90",
+    "texto": "🧡 <b>Jip Jipe Infantil Maral Vários</b>\n\nJip Jipe Infantil Maral Vários Modelos Carrinho de Passeio Empurrador Dia Das Crianças Presente\n\n💰 De <s>R$ 298,07</s> por <b>R$ 169,90</b> (-43%)\n⭐ 4,9 · +2 mil vendidos"
+   },
+   "reel": "18152801101488554",
+   "story": "18150407761586856",
+   "facebook": "1434009322138574"
   }
  ]
 }
