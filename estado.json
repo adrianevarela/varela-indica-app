@@ -1,5 +1,5 @@
 {
- "contador": 60,
+ "contador": 61,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -180,7 +180,10 @@
   "tg | 2026-12-04 15:00 | Arranhador Adesivo Premium: Sofá,",
   "ig | 2026-12-04 20:00 | Pistola De Cola Quente Pequena",
   "fb | 2026-12-04 20:00 | Pistola De Cola Quente Pequena",
-  "tg | 2026-12-04 20:00 | Pistola De Cola Quente Pequena"
+  "tg | 2026-12-04 20:00 | Pistola De Cola Quente Pequena",
+  "ig | 2026-12-05 11:00 | Sabão em Pó Todo Ciclo 5,6Kg Omo",
+  "fb | 2026-12-05 11:00 | Sabão em Pó Todo Ciclo 5,6Kg Omo",
+  "tg | 2026-12-05 11:00 | Sabão em Pó Todo Ciclo 5,6Kg Omo"
  ],
  "publicados": [
   {
@@ -1652,6 +1655,31 @@
    "reel": "18122145448992673",
    "story": "17972244192210545",
    "facebook": "1030840306744249"
+  },
+  {
+   "numero": 61,
+   "chave": "2026-12-05 11:00 | Sabão em Pó Todo Ciclo 5,6Kg Omo",
+   "em": "2026-12-05T11:01:36.399148-03:00",
+   "produto": "Sabão em Pó Todo Ciclo 5,6Kg Omo",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/1W1CyHEWH0",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-825b1-muxkvy4ovls74b",
+   "preco": "R$ 85,90",
+   "item": {
+    "produto": "Sabão em Pó Todo Ciclo 5,6Kg Omo",
+    "loja": "Shopee",
+    "itemId": "50670971229",
+    "comissao": 5.15,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-825b1-muxkvy4ovls74b",
+    "video": "",
+    "link": "https://s.shopee.com.br/1W1CyHEWH0",
+    "link_tg": "https://s.shopee.com.br/9pgKtajCx3",
+    "preco": "R$ 85,90",
+    "texto": "🧡 <b>Sabão em Pó Todo Ciclo 5,6Kg Omo</b>\n\nSabão em Pó Todo Ciclo 5,6Kg Omo\n\n💰 De <s>R$ 119,31</s> por <b>R$ 85,90</b> (-28%)\n⭐ 5,0 · +26 mil vendidos"
+   },
+   "reel": "18137650114706580",
+   "story": "18123143275960314",
+   "facebook": "1173944145073700"
   }
  ]
 }
