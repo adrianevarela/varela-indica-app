@@ -1,5 +1,5 @@
 {
- "contador": 65,
+ "contador": 66,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -195,7 +195,10 @@
   "tg | 2026-12-06 11:00 | Liquidificador Mondial L‑99 Turbo",
   "fb | 2026-12-06 15:00 | Tesoura de Picotar Profissional",
   "tg | 2026-12-06 15:00 | Tesoura de Picotar Profissional",
-  "ig | 2026-12-06 15:00 | Tesoura de Picotar Profissional"
+  "ig | 2026-12-06 15:00 | Tesoura de Picotar Profissional",
+  "ig | 2026-12-06 20:00 | Whey Ultra Protein Concentrado Pote",
+  "fb | 2026-12-06 20:00 | Whey Ultra Protein Concentrado Pote",
+  "tg | 2026-12-06 20:00 | Whey Ultra Protein Concentrado Pote"
  ],
  "publicados": [
   {
@@ -1790,6 +1793,31 @@
     "texto": "🧡 <b>Tesoura de Picotar Profissional</b>\n\nTesoura de Picotar Profissional Tecidos Artesanato  - AERO\n\n💰 De <s>R$ 74,19</s> por <b>R$ 31,90</b> (-57%)\n⭐ 4,9 · +7 mil vendidos"
    },
    "facebook": "1648139673658029"
+  },
+  {
+   "numero": 66,
+   "chave": "2026-12-06 20:00 | Whey Ultra Protein Concentrado Pote",
+   "em": "2026-12-06T20:01:29.665564-03:00",
+   "produto": "Whey Ultra Protein Concentrado Pote",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/5qADuY3ByX",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684",
+   "preco": "R$ 69,99",
+   "item": {
+    "produto": "Whey Ultra Protein Concentrado Pote",
+    "loja": "Shopee",
+    "itemId": "23198212585",
+    "comissao": 15.4,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684",
+    "video": "",
+    "link": "https://s.shopee.com.br/5qADuY3ByX",
+    "link_tg": "https://s.shopee.com.br/5VXNVw4SeV",
+    "preco": "R$ 69,99",
+    "texto": "🧡 <b>Whey Ultra Protein Concentrado Pote</b>\n\nWhey Ultra Protein Concentrado Pote 900g - FTW\n\n💰 De <s>R$ 109,36</s> por <b>R$ 69,99</b> (-36%)\n⭐ 4,9 · +3 mil vendidos"
+   },
+   "reel": "18132961288865232",
+   "story": "18455375305122418",
+   "facebook": "4488263761439405"
   }
  ]
 }
