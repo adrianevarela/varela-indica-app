@@ -1,5 +1,5 @@
 {
- "contador": 63,
+ "contador": 64,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -189,7 +189,10 @@
   "tg | 2026-12-05 15:00 | Jip Jipe Infantil Maral Vários",
   "ig | 2026-12-05 20:00 | Painel Ripado autoadesivo 3D 3m x",
   "fb | 2026-12-05 20:00 | Painel Ripado autoadesivo 3D 3m x",
-  "tg | 2026-12-05 20:00 | Painel Ripado autoadesivo 3D 3m x"
+  "tg | 2026-12-05 20:00 | Painel Ripado autoadesivo 3D 3m x",
+  "ig | 2026-12-06 11:00 | Liquidificador Mondial L‑99 Turbo",
+  "fb | 2026-12-06 11:00 | Liquidificador Mondial L‑99 Turbo",
+  "tg | 2026-12-06 11:00 | Liquidificador Mondial L‑99 Turbo"
  ],
  "publicados": [
   {
@@ -1736,6 +1739,31 @@
    "reel": "18182684839447673",
    "story": "17909497485355967",
    "facebook": "1733701018482376"
+  },
+  {
+   "numero": 64,
+   "chave": "2026-12-06 11:00 | Liquidificador Mondial L‑99 Turbo",
+   "em": "2026-12-06T11:01:31.485714-03:00",
+   "produto": "Liquidificador Mondial L‑99 Turbo",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/6VPuhjRvCs",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc83lzgst4gw71",
+   "preco": "R$ 112,99",
+   "item": {
+    "produto": "Liquidificador Mondial L‑99 Turbo",
+    "loja": "Shopee",
+    "itemId": "8020679826",
+    "comissao": 14.69,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc83lzgst4gw71",
+    "video": "",
+    "link": "https://s.shopee.com.br/6VPuhjRvCs",
+    "link_tg": "https://s.shopee.com.br/5qADuVUSYo",
+    "preco": "R$ 112,99",
+    "texto": "🧡 <b>Liquidificador Mondial L‑99 Turbo</b>\n\nLiquidificador Mondial L‑99 Turbo 550 W 3 Velocidades\n\n💰 De <s>R$ 173,83</s> por <b>R$ 112,99</b> (-35%)\n⭐ 4,9 · +7 mil vendidos"
+   },
+   "reel": "17931712215440377",
+   "story": "18105223901385520",
+   "facebook": "1160363153304853"
   }
  ]
 }
