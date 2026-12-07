@@ -1,5 +1,5 @@
 {
- "contador": 68,
+ "contador": 69,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -204,7 +204,10 @@
   "tg | 2026-12-07 11:00 | Kit 3 Luminaria de emergencia 30",
   "ig | 2026-12-07 15:00 | Sapateira Organizadora com 9",
   "fb | 2026-12-07 15:00 | Sapateira Organizadora com 9",
-  "tg | 2026-12-07 15:00 | Sapateira Organizadora com 9"
+  "tg | 2026-12-07 15:00 | Sapateira Organizadora com 9",
+  "ig | 2026-12-07 20:00 | Creatina Monohidratado Pura 600g",
+  "fb | 2026-12-07 20:00 | Creatina Monohidratado Pura 600g",
+  "tg | 2026-12-07 20:00 | Creatina Monohidratado Pura 600g"
  ],
  "publicados": [
   {
@@ -1874,6 +1877,31 @@
    "reel": "18117688478160816",
    "story": "18224257966355031",
    "facebook": "40723295790650128"
+  },
+  {
+   "numero": 69,
+   "chave": "2026-12-07 20:00 | Creatina Monohidratado Pura 600g",
+   "em": "2026-12-07T20:01:39.495354-03:00",
+   "produto": "Creatina Monohidratado Pura 600g",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/AAJEfLNwvC",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lz-ms0d4wq8sj5x7b",
+   "preco": "R$ 49,99",
+   "item": {
+    "produto": "Creatina Monohidratado Pura 600g",
+    "loja": "Shopee",
+    "itemId": "20399323829",
+    "comissao": 13.0,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lz-ms0d4wq8sj5x7b",
+    "video": "",
+    "link": "https://s.shopee.com.br/AAJEfLNwvC",
+    "link_tg": "https://s.shopee.com.br/4B21WJkrId",
+    "preco": "R$ 49,99",
+    "texto": "🧡 <b>Creatina Monohidratado Pura 600g</b>\n\nCreatina Monohidratado Pura 600g Dark Lab - 100% Pura\n\n💰 De <s>R$ 119,02</s> por <b>R$ 49,99</b> (-58%)\n⭐ 4,9 · +4 mil vendidos"
+   },
+   "reel": "17961374955270181",
+   "story": "18069079697652704",
+   "facebook": "4480170705627715"
   }
  ]
 }
