@@ -1,5 +1,5 @@
 {
- "contador": 67,
+ "contador": 68,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -201,7 +201,10 @@
   "tg | 2026-12-06 20:00 | Whey Ultra Protein Concentrado Pote",
   "ig | 2026-12-07 11:00 | Kit 3 Luminaria de emergencia 30",
   "fb | 2026-12-07 11:00 | Kit 3 Luminaria de emergencia 30",
-  "tg | 2026-12-07 11:00 | Kit 3 Luminaria de emergencia 30"
+  "tg | 2026-12-07 11:00 | Kit 3 Luminaria de emergencia 30",
+  "ig | 2026-12-07 15:00 | Sapateira Organizadora com 9",
+  "fb | 2026-12-07 15:00 | Sapateira Organizadora com 9",
+  "tg | 2026-12-07 15:00 | Sapateira Organizadora com 9"
  ],
  "publicados": [
   {
@@ -1846,6 +1849,31 @@
    "reel": "17983211726925266",
    "story": "17876391177641942",
    "facebook": "2047551846651118"
+  },
+  {
+   "numero": 68,
+   "chave": "2026-12-07 15:00 | Sapateira Organizadora com 9",
+   "em": "2026-12-07T15:03:11.128793-03:00",
+   "produto": "Sapateira Organizadora com 9",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/5fqpJ4EkZb",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-7ratk-ma318jb4a6ng62",
+   "preco": "R$ 57,49",
+   "item": {
+    "produto": "Sapateira Organizadora com 9",
+    "loja": "Shopee",
+    "itemId": "20398185214",
+    "comissao": 5.17,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-7ratk-ma318jb4a6ng62",
+    "video": "",
+    "link": "https://s.shopee.com.br/5fqpJ4EkZb",
+    "link_tg": "https://s.shopee.com.br/50b8VqLkw5",
+    "preco": "R$ 57,49",
+    "texto": "🧡 <b>Sapateira Organizadora com 9</b>\n\nSapateira Organizadora com 9 Prateleiras para Organizar Sapatos Calçados Chinelos Roupas Objetos 24 Pares - Black\n\n💰 De <s>R$ 198,24</s> por <b>R$ 57,49</b> (-71%)\n⭐ 4,8 · +5 mil vendidos"
+   },
+   "reel": "18117688478160816",
+   "story": "18224257966355031",
+   "facebook": "40723295790650128"
   }
  ]
 }
