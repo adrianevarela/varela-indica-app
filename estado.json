@@ -1,5 +1,5 @@
 {
- "contador": 71,
+ "contador": 72,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -213,7 +213,10 @@
   "tg | 2026-12-08 11:00 | Luminária Parede Solar 100 Leds",
   "ig | 2026-12-08 15:00 | Bicicleta Infantil Aro 12 Freio",
   "fb | 2026-12-08 15:00 | Bicicleta Infantil Aro 12 Freio",
-  "tg | 2026-12-08 15:00 | Bicicleta Infantil Aro 12 Freio"
+  "tg | 2026-12-08 15:00 | Bicicleta Infantil Aro 12 Freio",
+  "ig | 2026-12-08 20:00 | Projetor HY300 Mini Projetor",
+  "fb | 2026-12-08 20:00 | Projetor HY300 Mini Projetor",
+  "tg | 2026-12-08 20:00 | Projetor HY300 Mini Projetor"
  ],
  "publicados": [
   {
@@ -1958,6 +1961,31 @@
    "reel": "17918481876579765",
    "story": "18042059390894518",
    "facebook": "1141406301853213"
+  },
+  {
+   "numero": 72,
+   "chave": "2026-12-08 20:00 | Projetor HY300 Mini Projetor",
+   "em": "2026-12-08T20:01:43.463501-03:00",
+   "produto": "Projetor HY300 Mini Projetor",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/4fyJi8rikp",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8262y-ml8364ncclj703",
+   "preco": "R$ 215,99",
+   "item": {
+    "produto": "Projetor HY300 Mini Projetor",
+    "loja": "Shopee",
+    "itemId": "21097623587",
+    "comissao": 6.48,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-8262y-ml8364ncclj703",
+    "video": "",
+    "link": "https://s.shopee.com.br/4fyJi8rikp",
+    "link_tg": "https://s.shopee.com.br/1gKi8d3HPO",
+    "preco": "R$ 215,99",
+    "texto": "🧡 <b>Projetor HY300 Mini Projetor</b>\n\nProjetor HY300 Mini Projetor Portátil LED WiFi Bluetooth Cinema em Casa Controle Remoto\n\n💰 De <s>R$ 799,96</s> por <b>R$ 215,99</b> (-73%)\n⭐ 4,8 · +3 mil vendidos"
+   },
+   "reel": "18186176413444087",
+   "story": "17976505350192051",
+   "facebook": "1847881939666936"
   }
  ]
 }
