@@ -1,5 +1,5 @@
 {
- "contador": 69,
+ "contador": 70,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -207,7 +207,10 @@
   "tg | 2026-12-07 15:00 | Sapateira Organizadora com 9",
   "ig | 2026-12-07 20:00 | Creatina Monohidratado Pura 600g",
   "fb | 2026-12-07 20:00 | Creatina Monohidratado Pura 600g",
-  "tg | 2026-12-07 20:00 | Creatina Monohidratado Pura 600g"
+  "tg | 2026-12-07 20:00 | Creatina Monohidratado Pura 600g",
+  "ig | 2026-12-08 11:00 | Luminária Parede Solar 100 Leds",
+  "fb | 2026-12-08 11:00 | Luminária Parede Solar 100 Leds",
+  "tg | 2026-12-08 11:00 | Luminária Parede Solar 100 Leds"
  ],
  "publicados": [
   {
@@ -1902,6 +1905,31 @@
    "reel": "17961374955270181",
    "story": "18069079697652704",
    "facebook": "4480170705627715"
+  },
+  {
+   "numero": 70,
+   "chave": "2026-12-08 11:00 | Luminária Parede Solar 100 Leds",
+   "em": "2026-12-08T11:01:48.350491-03:00",
+   "produto": "Luminária Parede Solar 100 Leds",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/5VXQhdtpCm",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-825b9-msuv9j38rl6t71",
+   "preco": "R$ 22,99",
+   "item": {
+    "produto": "Luminária Parede Solar 100 Leds",
+    "loja": "Shopee",
+    "itemId": "23892379352",
+    "comissao": 5.29,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-825b9-msuv9j38rl6t71",
+    "video": "",
+    "link": "https://s.shopee.com.br/5VXQhdtpCm",
+    "link_tg": "https://s.shopee.com.br/1CU9XEh7r",
+    "preco": "R$ 22,99",
+    "texto": "🧡 <b>Luminária Parede Solar 100 Leds</b>\n\n1/2/4 PCS Luminária Parede Solar  100 Leds Com Sensor de Movimento Jardim Externa Prova D&#x27;água Casa\n\n💰 De <s>R$ 41,80</s> por <b>R$ 22,99</b> (-45%)\n⭐ 4,8 · +4 mil vendidos"
+   },
+   "reel": "18119806925118407",
+   "story": "18042317291850198",
+   "facebook": "1809184690910081"
   }
  ]
 }
