@@ -1,5 +1,5 @@
 {
- "contador": 70,
+ "contador": 71,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -210,7 +210,10 @@
   "tg | 2026-12-07 20:00 | Creatina Monohidratado Pura 600g",
   "ig | 2026-12-08 11:00 | Luminária Parede Solar 100 Leds",
   "fb | 2026-12-08 11:00 | Luminária Parede Solar 100 Leds",
-  "tg | 2026-12-08 11:00 | Luminária Parede Solar 100 Leds"
+  "tg | 2026-12-08 11:00 | Luminária Parede Solar 100 Leds",
+  "ig | 2026-12-08 15:00 | Bicicleta Infantil Aro 12 Freio",
+  "fb | 2026-12-08 15:00 | Bicicleta Infantil Aro 12 Freio",
+  "tg | 2026-12-08 15:00 | Bicicleta Infantil Aro 12 Freio"
  ],
  "publicados": [
   {
@@ -1930,6 +1933,31 @@
    "reel": "18119806925118407",
    "story": "18042317291850198",
    "facebook": "1809184690910081"
+  },
+  {
+   "numero": 71,
+   "chave": "2026-12-08 15:00 | Bicicleta Infantil Aro 12 Freio",
+   "em": "2026-12-08T15:01:36.626241-03:00",
+   "produto": "Bicicleta Infantil Aro 12 Freio",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/4fyJi8DmOV",
+   "foto": "https://cf.shopee.com.br/file/br-11134201-820lg-mqyemhwtko3o9e",
+   "preco": "R$ 199,90",
+   "item": {
+    "produto": "Bicicleta Infantil Aro 12 Freio",
+    "loja": "Shopee",
+    "itemId": "23793169776",
+    "comissao": 19.99,
+    "foto": "https://cf.shopee.com.br/file/br-11134201-820lg-mqyemhwtko3o9e",
+    "video": "",
+    "link": "https://s.shopee.com.br/4fyJi8DmOV",
+    "link_tg": "https://s.shopee.com.br/5LE0VMBF3T",
+    "preco": "R$ 199,90",
+    "texto": "🧡 <b>Bicicleta Infantil Aro 12 Freio</b>\n\nBicicleta Infantil Aro 12 Freio Tambor 1 Marcha Cestinha Nathor C/ Rodinha Menina de 90cm a 1m\n\n💰 De <s>R$ 322,42</s> por <b>R$ 199,90</b> (-38%)\n⭐ 4,9 · +5 mil vendidos"
+   },
+   "reel": "17918481876579765",
+   "story": "18042059390894518",
+   "facebook": "1141406301853213"
   }
  ]
 }
