@@ -1,5 +1,5 @@
 {
- "contador": 74,
+ "contador": 75,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -222,7 +222,10 @@
   "tg | 2026-12-09 11:00 | Caixa de som Bluetooth Portátil",
   "ig | 2026-12-09 15:00 | Fone de Ouvido Sem Fio",
   "fb | 2026-12-09 15:00 | Fone de Ouvido Sem Fio",
-  "tg | 2026-12-09 15:00 | Fone de Ouvido Sem Fio"
+  "tg | 2026-12-09 15:00 | Fone de Ouvido Sem Fio",
+  "ig | 2026-12-09 20:00 | Saia Box Marie Microfibra Padrão",
+  "fb | 2026-12-09 20:00 | Saia Box Marie Microfibra Padrão",
+  "tg | 2026-12-09 20:00 | Saia Box Marie Microfibra Padrão"
  ],
  "publicados": [
   {
@@ -2042,6 +2045,31 @@
    "reel": "17938056411417416",
    "story": "18082871678423940",
    "facebook": "1682583206927925"
+  },
+  {
+   "numero": 75,
+   "chave": "2026-12-09 20:00 | Saia Box Marie Microfibra Padrão",
+   "em": "2026-12-09T20:01:29.207012-03:00",
+   "produto": "Saia Box Marie Microfibra Padrão",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/5qAIhARrG9",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m9-mpmfl36pgvepb5",
+   "preco": "R$ 61,70",
+   "item": {
+    "produto": "Saia Box Marie Microfibra Padrão",
+    "loja": "Shopee",
+    "itemId": "58212776540",
+    "comissao": 8.02,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820m9-mpmfl36pgvepb5",
+    "video": "",
+    "link": "https://s.shopee.com.br/5qAIhARrG9",
+    "link_tg": "https://s.shopee.com.br/80EnH9J82N",
+    "preco": "R$ 61,70",
+    "texto": "🧡 <b>Saia Box Marie Microfibra Padrão</b>\n\nSaia Box Marie Microfibra Padrão Casal Queen King Cama Box Decoração Elegante Quarto Sofisticado\n\n💰 De <s>R$ 93,48</s> por <b>R$ 61,70</b> (-34%)\n⭐ 4,8 · +4 mil vendidos"
+   },
+   "reel": "18401842957162769",
+   "story": "18019378031987239",
+   "facebook": "1399427285437342"
   }
  ]
 }
