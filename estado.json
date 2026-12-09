@@ -1,5 +1,5 @@
 {
- "contador": 72,
+ "contador": 73,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -216,7 +216,10 @@
   "tg | 2026-12-08 15:00 | Bicicleta Infantil Aro 12 Freio",
   "ig | 2026-12-08 20:00 | Projetor HY300 Mini Projetor",
   "fb | 2026-12-08 20:00 | Projetor HY300 Mini Projetor",
-  "tg | 2026-12-08 20:00 | Projetor HY300 Mini Projetor"
+  "tg | 2026-12-08 20:00 | Projetor HY300 Mini Projetor",
+  "ig | 2026-12-09 11:00 | Caixa de som Bluetooth Portátil",
+  "fb | 2026-12-09 11:00 | Caixa de som Bluetooth Portátil",
+  "tg | 2026-12-09 11:00 | Caixa de som Bluetooth Portátil"
  ],
  "publicados": [
   {
@@ -1986,6 +1989,31 @@
    "reel": "18186176413444087",
    "story": "17976505350192051",
    "facebook": "1847881939666936"
+  },
+  {
+   "numero": 73,
+   "chave": "2026-12-09 11:00 | Caixa de som Bluetooth Portátil",
+   "em": "2026-12-09T11:01:30.013896-03:00",
+   "produto": "Caixa de som Bluetooth Portátil",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/6L6ZI4mHtt",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqo1mmf95gcjc2",
+   "preco": "R$ 119,96",
+   "item": {
+    "produto": "Caixa de som Bluetooth Portátil",
+    "loja": "Shopee",
+    "itemId": "20997608223",
+    "comissao": 8.4,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqo1mmf95gcjc2",
+    "video": "",
+    "link": "https://s.shopee.com.br/6L6ZI4mHtt",
+    "link_tg": "https://s.shopee.com.br/2Vtqj20sgW",
+    "preco": "R$ 119,96",
+    "texto": "🧡 <b>Caixa de som Bluetooth Portátil</b>\n\nCaixa de som Bluetooth Portátil Com Led RGB Portátil FM USB TWS 30W Para Praia, Festa ou Viagem\n\n💰 De <s>R$ 299,90</s> por <b>R$ 119,96</b> (-60%)\n⭐ 4,8 · +4 mil vendidos"
+   },
+   "reel": "18025356992948048",
+   "story": "17912672631334441",
+   "facebook": "2872358036469103"
   }
  ]
 }
