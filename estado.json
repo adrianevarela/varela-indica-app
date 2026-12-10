@@ -1,5 +1,5 @@
 {
- "contador": 76,
+ "contador": 77,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -228,7 +228,10 @@
   "tg | 2026-12-09 20:00 | Saia Box Marie Microfibra Padrão",
   "ig | 2026-12-10 11:00 | KIT 20-40-60 Caixa De Joias Portátil",
   "fb | 2026-12-10 11:00 | KIT 20-40-60 Caixa De Joias Portátil",
-  "tg | 2026-12-10 11:00 | KIT 20-40-60 Caixa De Joias Portátil"
+  "tg | 2026-12-10 11:00 | KIT 20-40-60 Caixa De Joias Portátil",
+  "ig | 2026-12-10 15:00 | Percarbonato de Sódio Calisul 2kg",
+  "fb | 2026-12-10 15:00 | Percarbonato de Sódio Calisul 2kg",
+  "tg | 2026-12-10 15:00 | Percarbonato de Sódio Calisul 2kg"
  ],
  "publicados": [
   {
@@ -2098,6 +2101,31 @@
    "reel": "18348215125256565",
    "story": "17978561223178213",
    "facebook": "1882593316070163"
+  },
+  {
+   "numero": 77,
+   "chave": "2026-12-10 15:00 | Percarbonato de Sódio Calisul 2kg",
+   "em": "2026-12-10T15:01:34.995276-03:00",
+   "produto": "Percarbonato de Sódio Calisul 2kg",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/2VtsJvwRoP",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lg-mpma9aivjtogaf",
+   "preco": "R$ 52,99",
+   "item": {
+    "produto": "Percarbonato de Sódio Calisul 2kg",
+    "loja": "Shopee",
+    "itemId": "58262765720",
+    "comissao": 4.77,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lg-mpma9aivjtogaf",
+    "video": "",
+    "link": "https://s.shopee.com.br/2VtsJvwRoP",
+    "link_tg": "https://s.shopee.com.br/8AYF4LawaZ",
+    "preco": "R$ 52,99",
+    "texto": "🧡 <b>Percarbonato de Sódio Calisul 2kg</b>\n\nPercarbonato de Sódio Calisul 2kg Puro Granulado Removedor de Manchas para Roupas Brancas e Coloridas\n\n💰 De <s>R$ 69,72</s> por <b>R$ 52,99</b> (-24%)\n⭐ 5,0 · +7 mil vendidos"
+   },
+   "reel": "18000966987102678",
+   "story": "18114565075933738",
+   "facebook": "1169065972723869"
   }
  ]
 }
