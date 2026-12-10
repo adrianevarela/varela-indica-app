@@ -1,5 +1,5 @@
 {
- "contador": 75,
+ "contador": 76,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -225,7 +225,10 @@
   "tg | 2026-12-09 15:00 | Fone de Ouvido Sem Fio",
   "ig | 2026-12-09 20:00 | Saia Box Marie Microfibra Padrão",
   "fb | 2026-12-09 20:00 | Saia Box Marie Microfibra Padrão",
-  "tg | 2026-12-09 20:00 | Saia Box Marie Microfibra Padrão"
+  "tg | 2026-12-09 20:00 | Saia Box Marie Microfibra Padrão",
+  "ig | 2026-12-10 11:00 | KIT 20-40-60 Caixa De Joias Portátil",
+  "fb | 2026-12-10 11:00 | KIT 20-40-60 Caixa De Joias Portátil",
+  "tg | 2026-12-10 11:00 | KIT 20-40-60 Caixa De Joias Portátil"
  ],
  "publicados": [
   {
@@ -2070,6 +2073,31 @@
    "reel": "18401842957162769",
    "story": "18019378031987239",
    "facebook": "1399427285437342"
+  },
+  {
+   "numero": 76,
+   "chave": "2026-12-10 11:00 | KIT 20-40-60 Caixa De Joias Portátil",
+   "em": "2026-12-10T11:01:36.894016-03:00",
+   "produto": "KIT 20-40-60 Caixa De Joias Portátil",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/7Kz84nVn5N",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi4qk0zh2o7690",
+   "preco": "R$ 129,59",
+   "item": {
+    "produto": "KIT 20-40-60 Caixa De Joias Portátil",
+    "loja": "Shopee",
+    "itemId": "58251822307",
+    "comissao": 9.07,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi4qk0zh2o7690",
+    "video": "",
+    "link": "https://s.shopee.com.br/7Kz84nVn5N",
+    "link_tg": "https://s.shopee.com.br/3LSzJRpPuT",
+    "preco": "R$ 129,59",
+    "texto": "🧡 <b>KIT 20-40-60 Caixa De Joias Portátil</b>\n\nKIT 20-40-60 Caixa De Joias Portátil Organizador Expositor De Jóias Viagem Caixas Botão Armazenamento Em Couro Com Zíper\n\n💰 De <s>R$ 190,57</s> por <b>R$ 129,59</b> (-32%)\n⭐ 4,9 · +3 mil vendidos"
+   },
+   "reel": "18348215125256565",
+   "story": "17978561223178213",
+   "facebook": "1882593316070163"
   }
  ]
 }
