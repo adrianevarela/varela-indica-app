@@ -1,5 +1,5 @@
 {
- "contador": 77,
+ "contador": 78,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -231,7 +231,10 @@
   "tg | 2026-12-10 11:00 | KIT 20-40-60 Caixa De Joias Portátil",
   "ig | 2026-12-10 15:00 | Percarbonato de Sódio Calisul 2kg",
   "fb | 2026-12-10 15:00 | Percarbonato de Sódio Calisul 2kg",
-  "tg | 2026-12-10 15:00 | Percarbonato de Sódio Calisul 2kg"
+  "tg | 2026-12-10 15:00 | Percarbonato de Sódio Calisul 2kg",
+  "ig | 2026-12-10 20:00 | Tapete de Banheiro Antiderrapante",
+  "fb | 2026-12-10 20:00 | Tapete de Banheiro Antiderrapante",
+  "tg | 2026-12-10 20:00 | Tapete de Banheiro Antiderrapante"
  ],
  "publicados": [
   {
@@ -2126,6 +2129,31 @@
    "reel": "18000966987102678",
    "story": "18114565075933738",
    "facebook": "1169065972723869"
+  },
+  {
+   "numero": 78,
+   "chave": "2026-12-10 20:00 | Tapete de Banheiro Antiderrapante",
+   "em": "2026-12-10T20:01:33.258468-03:00",
+   "produto": "Tapete de Banheiro Antiderrapante",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/8KrfGg0NAy",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-22100-yg4ftmeqs8iv0a",
+   "preco": "R$ 17,59",
+   "item": {
+    "produto": "Tapete de Banheiro Antiderrapante",
+    "loja": "Shopee",
+    "itemId": "21034795993",
+    "comissao": 3.17,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-22100-yg4ftmeqs8iv0a",
+    "video": "",
+    "link": "https://s.shopee.com.br/8KrfGg0NAy",
+    "link_tg": "https://s.shopee.com.br/9zztFjttGk",
+    "preco": "R$ 17,59",
+    "texto": "🧡 <b>Tapete de Banheiro Antiderrapante</b>\n\nTapete de Banheiro Antiderrapante Bolinha Macarrão Várias Cores\n\n💰 De <s>R$ 29,81</s> por <b>R$ 17,59</b> (-41%)\n⭐ 4,9 · +6 mil vendidos"
+   },
+   "reel": "18150750124571194",
+   "story": "18133865978481336",
+   "facebook": "1151667927775256"
   }
  ]
 }
