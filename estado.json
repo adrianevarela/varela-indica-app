@@ -1,5 +1,5 @@
 {
- "contador": 80,
+ "contador": 81,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -240,7 +240,10 @@
   "tg | 2026-12-11 11:00 | Garrafa Térmica De 32 Oz",
   "ig | 2026-12-11 15:00 | Kit 12 Marmitas Potes 800ml",
   "fb | 2026-12-11 15:00 | Kit 12 Marmitas Potes 800ml",
-  "tg | 2026-12-11 15:00 | Kit 12 Marmitas Potes 800ml"
+  "tg | 2026-12-11 15:00 | Kit 12 Marmitas Potes 800ml",
+  "ig | 2026-12-11 20:00 | Carregador Portátil 5000Mah/10000Mah",
+  "fb | 2026-12-11 20:00 | Carregador Portátil 5000Mah/10000Mah",
+  "tg | 2026-12-11 20:00 | Carregador Portátil 5000Mah/10000Mah"
  ],
  "publicados": [
   {
@@ -2210,6 +2213,31 @@
    "reel": "18100947506448453",
    "story": "18165299506505807",
    "facebook": "1857499448914332"
+  },
+  {
+   "numero": 81,
+   "chave": "2026-12-11 20:00 | Carregador Portátil 5000Mah/10000Mah",
+   "em": "2026-12-11T20:01:29.061388-03:00",
+   "produto": "Carregador Portátil 5000Mah/10000Mah",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/9fN4S18rkx",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
+   "preco": "R$ 31,97",
+   "item": {
+    "produto": "Carregador Portátil 5000Mah/10000Mah",
+    "loja": "Shopee",
+    "itemId": "58256926114",
+    "comissao": 4.16,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
+    "video": "",
+    "link": "https://s.shopee.com.br/9fN4S18rkx",
+    "link_tg": "https://s.shopee.com.br/2BH3WEb0P6",
+    "preco": "R$ 31,97",
+    "texto": "🧡 <b>Carregador Portátil 5000Mah/10000Mah</b>\n\nCarregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga\n\n💰 De <s>R$ 168,26</s> por <b>R$ 31,97</b> (-81%)\n⭐ 4,7 · +12 mil vendidos"
+   },
+   "reel": "18143624788724845",
+   "story": "18150864844586562",
+   "facebook": "3020522398322160"
   }
  ]
 }
