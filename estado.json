@@ -1,5 +1,5 @@
 {
- "contador": 79,
+ "contador": 80,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -237,7 +237,10 @@
   "tg | 2026-12-10 20:00 | Tapete de Banheiro Antiderrapante",
   "ig | 2026-12-11 11:00 | Garrafa Térmica De 32 Oz",
   "fb | 2026-12-11 11:00 | Garrafa Térmica De 32 Oz",
-  "tg | 2026-12-11 11:00 | Garrafa Térmica De 32 Oz"
+  "tg | 2026-12-11 11:00 | Garrafa Térmica De 32 Oz",
+  "ig | 2026-12-11 15:00 | Kit 12 Marmitas Potes 800ml",
+  "fb | 2026-12-11 15:00 | Kit 12 Marmitas Potes 800ml",
+  "tg | 2026-12-11 15:00 | Kit 12 Marmitas Potes 800ml"
  ],
  "publicados": [
   {
@@ -2182,6 +2185,31 @@
    "reel": "18120943928045189",
    "story": "17959491339039285",
    "facebook": "1817000809404251"
+  },
+  {
+   "numero": 80,
+   "chave": "2026-12-11 15:00 | Kit 12 Marmitas Potes 800ml",
+   "em": "2026-12-11T15:01:25.984588-03:00",
+   "produto": "Kit 12 Marmitas Potes 800ml",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/7fc04JQ9lM",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820l4-mrzweol0dfk5ee",
+   "preco": "R$ 42,00",
+   "item": {
+    "produto": "Kit 12 Marmitas Potes 800ml",
+    "loja": "Shopee",
+    "itemId": "23194055670",
+    "comissao": 5.46,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820l4-mrzweol0dfk5ee",
+    "video": "",
+    "link": "https://s.shopee.com.br/7fc04JQ9lM",
+    "link_tg": "https://s.shopee.com.br/70MJH5SDHb",
+    "preco": "R$ 42,00",
+    "texto": "🧡 <b>Kit 12 Marmitas Potes 800ml</b>\n\nKit 12 Marmitas Potes 800ml com Travas Laterais BPA FREE - Alimentos organizadores de congelador PLASTICOS\n\n💰 De <s>R$ 100,00</s> por <b>R$ 42,00</b> (-58%)\n⭐ 4,8 · +5 mil vendidos"
+   },
+   "reel": "18100947506448453",
+   "story": "18165299506505807",
+   "facebook": "1857499448914332"
   }
  ]
 }
