@@ -1,5 +1,5 @@
 {
- "contador": 82,
+ "contador": 83,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -246,7 +246,10 @@
   "tg | 2026-12-11 20:00 | Carregador Portátil 5000Mah/10000Mah",
   "ig | 2026-12-12 11:00 | Whey Core 70% de Proteína",
   "fb | 2026-12-12 11:00 | Whey Core 70% de Proteína",
-  "tg | 2026-12-12 11:00 | Whey Core 70% de Proteína"
+  "tg | 2026-12-12 11:00 | Whey Core 70% de Proteína",
+  "ig | 2026-12-12 15:00 | Barbeador Elétrico 4 Em 1",
+  "fb | 2026-12-12 15:00 | Barbeador Elétrico 4 Em 1",
+  "tg | 2026-12-12 15:00 | Barbeador Elétrico 4 Em 1"
  ],
  "publicados": [
   {
@@ -2266,6 +2269,31 @@
    "reel": "18101298995669170",
    "story": "18118549835136812",
    "facebook": "3454097988119964"
+  },
+  {
+   "numero": 83,
+   "chave": "2026-12-12 15:00 | Barbeador Elétrico 4 Em 1",
+   "em": "2026-12-12T15:01:27.945941-03:00",
+   "produto": "Barbeador Elétrico 4 Em 1",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/8KriSRsJbI",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8257y-mr95fdmnjhtu54",
+   "preco": "R$ 34,99",
+   "item": {
+    "produto": "Barbeador Elétrico 4 Em 1",
+    "loja": "Shopee",
+    "itemId": "58265243935",
+    "comissao": 2.45,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-8257y-mr95fdmnjhtu54",
+    "video": "",
+    "link": "https://s.shopee.com.br/8KriSRsJbI",
+    "link_tg": "https://s.shopee.com.br/7KzBGc0B0w",
+    "preco": "R$ 34,99",
+    "texto": "🧡 <b>Barbeador Elétrico 4 Em 1</b>\n\nBarbeador Elétrico 4 Em 1 Para Mulheres Remoção De Pelos Corporais feminino/aparador de pelos do nariz e sobrancelhas\n\n💰 De <s>R$ 50,71</s> por <b>R$ 34,99</b> (-31%)\n⭐ 4,8 · +16 mil vendidos"
+   },
+   "reel": "18082101440738043",
+   "story": "18102411617669781",
+   "facebook": "1807124297026195"
   }
  ]
 }
