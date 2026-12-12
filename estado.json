@@ -1,5 +1,5 @@
 {
- "contador": 81,
+ "contador": 82,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -243,7 +243,10 @@
   "tg | 2026-12-11 15:00 | Kit 12 Marmitas Potes 800ml",
   "ig | 2026-12-11 20:00 | Carregador Portátil 5000Mah/10000Mah",
   "fb | 2026-12-11 20:00 | Carregador Portátil 5000Mah/10000Mah",
-  "tg | 2026-12-11 20:00 | Carregador Portátil 5000Mah/10000Mah"
+  "tg | 2026-12-11 20:00 | Carregador Portátil 5000Mah/10000Mah",
+  "ig | 2026-12-12 11:00 | Whey Core 70% de Proteína",
+  "fb | 2026-12-12 11:00 | Whey Core 70% de Proteína",
+  "tg | 2026-12-12 11:00 | Whey Core 70% de Proteína"
  ],
  "publicados": [
   {
@@ -2238,6 +2241,31 @@
    "reel": "18143624788724845",
    "story": "18150864844586562",
    "facebook": "3020522398322160"
+  },
+  {
+   "numero": 82,
+   "chave": "2026-12-12 11:00 | Whey Core 70% de Proteína",
+   "em": "2026-12-12T11:01:36.530863-03:00",
+   "produto": "Whey Core 70% de Proteína",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/BW0jR5wUc",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ma-mqrtpomr4hdv7c",
+   "preco": "R$ 73,90",
+   "item": {
+    "produto": "Whey Core 70% de Proteína",
+    "loja": "Shopee",
+    "itemId": "54861999742",
+    "comissao": 13.3,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ma-mqrtpomr4hdv7c",
+    "video": "",
+    "link": "https://s.shopee.com.br/BW0jR5wUc",
+    "link_tg": "https://s.shopee.com.br/9KkFeHWZ4g",
+    "preco": "R$ 73,90",
+    "texto": "🧡 <b>Whey Core 70% de Proteína</b>\n\nWhey Core 70% de Proteína Concentrada -   900g - Soldiers Nutrition\n\n💰 De <s>R$ 99,86</s> por <b>R$ 73,90</b> (-26%)\n⭐ 4,9 · +7 mil vendidos"
+   },
+   "reel": "18101298995669170",
+   "story": "18118549835136812",
+   "facebook": "3454097988119964"
   }
  ]
 }
