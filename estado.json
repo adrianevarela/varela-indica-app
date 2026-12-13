@@ -1,5 +1,5 @@
 {
- "contador": 84,
+ "contador": 85,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -252,7 +252,10 @@
   "tg | 2026-12-12 15:00 | Barbeador Elétrico 4 Em 1",
   "ig | 2026-12-12 20:00 | TOMI MITO LIVE Bolsa Transversal",
   "fb | 2026-12-12 20:00 | TOMI MITO LIVE Bolsa Transversal",
-  "tg | 2026-12-12 20:00 | TOMI MITO LIVE Bolsa Transversal"
+  "tg | 2026-12-12 20:00 | TOMI MITO LIVE Bolsa Transversal",
+  "ig | 2026-12-13 11:00 | Garrafa Térmica WATERSY 500ml - 48h",
+  "fb | 2026-12-13 11:00 | Garrafa Térmica WATERSY 500ml - 48h",
+  "tg | 2026-12-13 11:00 | Garrafa Térmica WATERSY 500ml - 48h"
  ],
  "publicados": [
   {
@@ -2322,6 +2325,31 @@
    "reel": "18072176504511664",
    "story": "17871144231677229",
    "facebook": "1506830404918023"
+  },
+  {
+   "numero": 85,
+   "chave": "2026-12-13 11:00 | Garrafa Térmica WATERSY 500ml - 48h",
+   "em": "2026-12-13T11:01:27.396182-03:00",
+   "produto": "Garrafa Térmica WATERSY 500ml - 48h",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/LpSWbWodK",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
+   "preco": "R$ 27,98",
+   "item": {
+    "produto": "Garrafa Térmica WATERSY 500ml - 48h",
+    "loja": "Shopee",
+    "itemId": "22099191110",
+    "comissao": 3.64,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
+    "video": "",
+    "link": "https://s.shopee.com.br/LpSWbWodK",
+    "link_tg": "https://s.shopee.com.br/20xgVfQbpD",
+    "preco": "R$ 27,98",
+    "texto": "🧡 <b>Garrafa Térmica WATERSY 500ml - 48h</b>\n\nGarrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️\n\n💰 De <s>R$ 116,58</s> por <b>R$ 27,98</b> (-76%)\n⭐ 5,0 · +5 mil vendidos"
+   },
+   "reel": "18103773857437667",
+   "story": "18461362456122432",
+   "facebook": "1881488266196466"
   }
  ]
 }
