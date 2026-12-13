@@ -1,5 +1,5 @@
 {
- "contador": 86,
+ "contador": 87,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -258,7 +258,10 @@
   "tg | 2026-12-13 11:00 | Garrafa Térmica WATERSY 500ml - 48h",
   "ig | 2026-12-13 15:00 | Panela De Pressão Fechamento Externo",
   "fb | 2026-12-13 15:00 | Panela De Pressão Fechamento Externo",
-  "tg | 2026-12-13 15:00 | Panela De Pressão Fechamento Externo"
+  "tg | 2026-12-13 15:00 | Panela De Pressão Fechamento Externo",
+  "ig | 2026-12-13 20:00 | Kit Coala Coleção de Lançamentos",
+  "fb | 2026-12-13 20:00 | Kit Coala Coleção de Lançamentos",
+  "tg | 2026-12-13 20:00 | Kit Coala Coleção de Lançamentos"
  ],
  "publicados": [
   {
@@ -2378,6 +2381,31 @@
    "reel": "18510120262101619",
    "story": "17931922842428178",
    "facebook": "1149956031178593"
+  },
+  {
+   "numero": 87,
+   "chave": "2026-12-13 20:00 | Kit Coala Coleção de Lançamentos",
+   "em": "2026-12-13T20:01:56.725029-03:00",
+   "produto": "Kit Coala Coleção de Lançamentos",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/LpSWgdFfz",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820l6-mts5kylhkpoh2a",
+   "preco": "R$ 29,90",
+   "item": {
+    "produto": "Kit Coala Coleção de Lançamentos",
+    "loja": "Shopee",
+    "itemId": "58269531963",
+    "comissao": 3.89,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820l6-mts5kylhkpoh2a",
+    "video": "",
+    "link": "https://s.shopee.com.br/LpSWgdFfz",
+    "link_tg": "https://s.shopee.com.br/1LhziWZRf4",
+    "preco": "R$ 29,90",
+    "texto": "🧡 <b>Kit Coala Coleção de Lançamentos</b>\n\nKit Coala Coleção de Lançamentos - Limpadores Perfumados Coala 500ml\n\n💰 De <s>R$ 59,80</s> por <b>R$ 29,90</b> (-50%)\n⭐ 4,9 · +11 mil vendidos"
+   },
+   "reel": "18110541134634861",
+   "story": "18103369259399955",
+   "facebook": "1187098700401798"
   }
  ]
 }
