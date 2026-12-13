@@ -1,5 +1,5 @@
 {
- "contador": 85,
+ "contador": 86,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -255,7 +255,10 @@
   "tg | 2026-12-12 20:00 | TOMI MITO LIVE Bolsa Transversal",
   "ig | 2026-12-13 11:00 | Garrafa Térmica WATERSY 500ml - 48h",
   "fb | 2026-12-13 11:00 | Garrafa Térmica WATERSY 500ml - 48h",
-  "tg | 2026-12-13 11:00 | Garrafa Térmica WATERSY 500ml - 48h"
+  "tg | 2026-12-13 11:00 | Garrafa Térmica WATERSY 500ml - 48h",
+  "ig | 2026-12-13 15:00 | Panela De Pressão Fechamento Externo",
+  "fb | 2026-12-13 15:00 | Panela De Pressão Fechamento Externo",
+  "tg | 2026-12-13 15:00 | Panela De Pressão Fechamento Externo"
  ],
  "publicados": [
   {
@@ -2350,6 +2353,31 @@
    "reel": "18103773857437667",
    "story": "18461362456122432",
    "facebook": "1881488266196466"
+  },
+  {
+   "numero": 86,
+   "chave": "2026-12-13 15:00 | Panela De Pressão Fechamento Externo",
+   "em": "2026-12-13T15:01:53.528933-03:00",
+   "produto": "Panela De Pressão Fechamento Externo",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/LpSWfrCP7",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820le-mo9nab0ho2klbf",
+   "preco": "R$ 139,90",
+   "item": {
+    "produto": "Panela De Pressão Fechamento Externo",
+    "loja": "Shopee",
+    "itemId": "19975160032",
+    "comissao": 13.99,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820le-mo9nab0ho2klbf",
+    "video": "",
+    "link": "https://s.shopee.com.br/LpSWfrCP7",
+    "link_tg": "https://s.shopee.com.br/5VXYgAbaLd",
+    "preco": "R$ 139,90",
+    "texto": "🧡 <b>Panela De Pressão Fechamento Externo</b>\n\nPanela De Pressão Fechamento Externo Antiaderente 4,5L Nacional\n\n💰 De <s>R$ 186,53</s> por <b>R$ 139,90</b> (-25%)\n⭐ 4,9 · +9 mil vendidos"
+   },
+   "reel": "18510120262101619",
+   "story": "17931922842428178",
+   "facebook": "1149956031178593"
   }
  ]
 }
