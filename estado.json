@@ -1,5 +1,5 @@
 {
- "contador": 88,
+ "contador": 89,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -264,7 +264,9 @@
   "tg | 2026-12-13 20:00 | Kit Coala Coleção de Lançamentos",
   "ig | 2026-12-14 11:00 | Numbuzin No.9 NAD Bio Lifting Eye",
   "fb | 2026-12-14 11:00 | Numbuzin No.9 NAD Bio Lifting Eye",
-  "tg | 2026-12-14 11:00 | Numbuzin No.9 NAD Bio Lifting Eye"
+  "tg | 2026-12-14 11:00 | Numbuzin No.9 NAD Bio Lifting Eye",
+  "fb | 2026-12-14 15:00 | Micro-ondas Philco 33L Pintura Limpa",
+  "tg | 2026-12-14 15:00 | Micro-ondas Philco 33L Pintura Limpa"
  ],
  "publicados": [
   {
@@ -2434,6 +2436,29 @@
    "reel": "18363859558172474",
    "story": "18131468288491679",
    "facebook": "2183609028953470"
+  },
+  {
+   "numero": 89,
+   "chave": "2026-12-14 15:00 | Micro-ondas Philco 33L Pintura Limpa",
+   "em": "2026-12-14T15:01:40.558794-03:00",
+   "produto": "Micro-ondas Philco 33L Pintura Limpa",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/5LEA4j8kJU",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-825a6-mudikibarg1x39",
+   "preco": "R$ 499,90",
+   "item": {
+    "produto": "Micro-ondas Philco 33L Pintura Limpa",
+    "loja": "Shopee",
+    "itemId": "21297874783",
+    "comissao": 15.0,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-825a6-mudikibarg1x39",
+    "video": "",
+    "link": "https://s.shopee.com.br/5LEA4j8kJU",
+    "link_tg": "https://s.shopee.com.br/1qeHuILvtr",
+    "preco": "R$ 499,90",
+    "texto": "🧡 <b>Micro-ondas Philco 33L Pintura Limpa</b>\n\nMicro-ondas Philco 33L Pintura Limpa Fácil PM36\n\n💰 De <s>R$ 602,29</s> por <b>R$ 499,90</b> (-17%)\n⭐ 4,9 · +2 mil vendidos"
+   },
+   "facebook": "1811600679910902"
   }
  ]
 }
