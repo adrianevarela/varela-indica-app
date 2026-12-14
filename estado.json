@@ -1,5 +1,5 @@
 {
- "contador": 89,
+ "contador": 90,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -266,7 +266,11 @@
   "fb | 2026-12-14 11:00 | Numbuzin No.9 NAD Bio Lifting Eye",
   "tg | 2026-12-14 11:00 | Numbuzin No.9 NAD Bio Lifting Eye",
   "fb | 2026-12-14 15:00 | Micro-ondas Philco 33L Pintura Limpa",
-  "tg | 2026-12-14 15:00 | Micro-ondas Philco 33L Pintura Limpa"
+  "tg | 2026-12-14 15:00 | Micro-ondas Philco 33L Pintura Limpa",
+  "ig | 2026-12-14 15:00 | Micro-ondas Philco 33L Pintura Limpa",
+  "ig | 2026-12-14 20:00 | Rack para TV até 40 Polegadas Retrô",
+  "fb | 2026-12-14 20:00 | Rack para TV até 40 Polegadas Retrô",
+  "tg | 2026-12-14 20:00 | Rack para TV até 40 Polegadas Retrô"
  ],
  "publicados": [
   {
@@ -2459,6 +2463,31 @@
     "texto": "🧡 <b>Micro-ondas Philco 33L Pintura Limpa</b>\n\nMicro-ondas Philco 33L Pintura Limpa Fácil PM36\n\n💰 De <s>R$ 602,29</s> por <b>R$ 499,90</b> (-17%)\n⭐ 4,9 · +2 mil vendidos"
    },
    "facebook": "1811600679910902"
+  },
+  {
+   "numero": 90,
+   "chave": "2026-12-14 20:00 | Rack para TV até 40 Polegadas Retrô",
+   "em": "2026-12-14T20:01:37.514582-03:00",
+   "produto": "Rack para TV até 40 Polegadas Retrô",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/60TqrynJuc",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m1-mmbpklpqy6me41",
+   "preco": "R$ 92,90",
+   "item": {
+    "produto": "Rack para TV até 40 Polegadas Retrô",
+    "loja": "Shopee",
+    "itemId": "19897474356",
+    "comissao": 7.43,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820m1-mmbpklpqy6me41",
+    "video": "",
+    "link": "https://s.shopee.com.br/60TqrynJuc",
+    "link_tg": "https://s.shopee.com.br/5fr0TMoaaa",
+    "preco": "R$ 92,90",
+    "texto": "🧡 <b>Rack para TV até 40 Polegadas Retrô</b>\n\nRack para TV até 40 Polegadas Retrô Moderno para Sala e Quarto Compacto Noruega\n\n💰 De <s>R$ 130,85</s> por <b>R$ 92,90</b> (-29%)\n⭐ 4,7 · +3 mil vendidos"
+   },
+   "reel": "17923833048467056",
+   "story": "17914259697605939",
+   "facebook": "1646085533337076"
   }
  ]
 }
