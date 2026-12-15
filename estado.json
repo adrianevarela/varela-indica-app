@@ -1,5 +1,5 @@
 {
- "contador": 92,
+ "contador": 93,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -276,7 +276,10 @@
   "tg | 2026-12-15 11:00 | 2026 Novo Q71 Fones de ouvido",
   "ig | 2026-12-15 15:00 | Hilee Garrafa Térmica 304 Inox Free",
   "fb | 2026-12-15 15:00 | Hilee Garrafa Térmica 304 Inox Free",
-  "tg | 2026-12-15 15:00 | Hilee Garrafa Térmica 304 Inox Free"
+  "tg | 2026-12-15 15:00 | Hilee Garrafa Térmica 304 Inox Free",
+  "ig | 2026-12-15 20:00 | Creatina Monohidratada Pura 300g",
+  "fb | 2026-12-15 20:00 | Creatina Monohidratada Pura 300g",
+  "tg | 2026-12-15 20:00 | Creatina Monohidratada Pura 300g"
  ],
  "publicados": [
   {
@@ -2544,6 +2547,31 @@
    "reel": "18034074092872341",
    "story": "18119777444464582",
    "facebook": "1505315034900554"
+  },
+  {
+   "numero": 93,
+   "chave": "2026-12-15 20:00 | Creatina Monohidratada Pura 300g",
+   "em": "2026-12-15T20:01:28.458172-03:00",
+   "produto": "Creatina Monohidratada Pura 300g",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/BW5W8jyqr",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820l8-ms0du9lcw8p1d3",
+   "preco": "R$ 39,90",
+   "item": {
+    "produto": "Creatina Monohidratada Pura 300g",
+    "loja": "Shopee",
+    "itemId": "18699254225",
+    "comissao": 12.37,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820l8-ms0du9lcw8p1d3",
+    "video": "",
+    "link": "https://s.shopee.com.br/BW5W8jyqr",
+    "link_tg": "https://s.shopee.com.br/3LT7HxXzgS",
+    "preco": "R$ 39,90",
+    "texto": "🧡 <b>Creatina Monohidratada Pura 300g</b>\n\nCreatina Monohidratada Pura 300g Dark Lab - 100% Pura\n\n💰 De <s>R$ 75,28</s> por <b>R$ 39,90</b> (-47%)\n⭐ 4,9 · +4 mil vendidos"
+   },
+   "reel": "17970644801984657",
+   "story": "18139617316660904",
+   "facebook": "1160159580104417"
   }
  ]
 }
