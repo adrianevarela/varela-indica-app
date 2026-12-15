@@ -1,5 +1,5 @@
 {
- "contador": 90,
+ "contador": 91,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -270,7 +270,10 @@
   "ig | 2026-12-14 15:00 | Micro-ondas Philco 33L Pintura Limpa",
   "ig | 2026-12-14 20:00 | Rack para TV até 40 Polegadas Retrô",
   "fb | 2026-12-14 20:00 | Rack para TV até 40 Polegadas Retrô",
-  "tg | 2026-12-14 20:00 | Rack para TV até 40 Polegadas Retrô"
+  "tg | 2026-12-14 20:00 | Rack para TV até 40 Polegadas Retrô",
+  "ig | 2026-12-15 11:00 | 2026 Novo Q71 Fones de ouvido",
+  "fb | 2026-12-15 11:00 | 2026 Novo Q71 Fones de ouvido",
+  "tg | 2026-12-15 11:00 | 2026 Novo Q71 Fones de ouvido"
  ],
  "publicados": [
   {
@@ -2488,6 +2491,31 @@
    "reel": "17923833048467056",
    "story": "17914259697605939",
    "facebook": "1646085533337076"
+  },
+  {
+   "numero": 91,
+   "chave": "2026-12-15 11:00 | 2026 Novo Q71 Fones de ouvido",
+   "em": "2026-12-15T11:01:36.523119-03:00",
+   "produto": "2026 Novo Q71 Fones de ouvido",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/3g5xgYSjIe",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lx-mwftt60zd69t90",
+   "preco": "R$ 42,80",
+   "item": {
+    "produto": "2026 Novo Q71 Fones de ouvido",
+    "loja": "Shopee",
+    "itemId": "58203749906",
+    "comissao": 5.56,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lx-mwftt60zd69t90",
+    "video": "",
+    "link": "https://s.shopee.com.br/3g5xgYSjIe",
+    "link_tg": "https://s.shopee.com.br/3B9h5dUdJd",
+    "preco": "R$ 42,80",
+    "texto": "🧡 <b>2026 Novo Q71 Fones de ouvido</b>\n\n2026 Novo Q71 Fones de ouvido Bluetooth sem fio OWS fones de ouvido esportivos com clipe\n\n💰 De <s>R$ 147,59</s> por <b>R$ 42,80</b> (-71%)\n⭐ 4,8 · +2 mil vendidos"
+   },
+   "reel": "18172642969474724",
+   "story": "18148144468609987",
+   "facebook": "1494084882698119"
   }
  ]
 }
