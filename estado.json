@@ -1,5 +1,5 @@
 {
- "contador": 91,
+ "contador": 92,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -273,7 +273,10 @@
   "tg | 2026-12-14 20:00 | Rack para TV até 40 Polegadas Retrô",
   "ig | 2026-12-15 11:00 | 2026 Novo Q71 Fones de ouvido",
   "fb | 2026-12-15 11:00 | 2026 Novo Q71 Fones de ouvido",
-  "tg | 2026-12-15 11:00 | 2026 Novo Q71 Fones de ouvido"
+  "tg | 2026-12-15 11:00 | 2026 Novo Q71 Fones de ouvido",
+  "ig | 2026-12-15 15:00 | Hilee Garrafa Térmica 304 Inox Free",
+  "fb | 2026-12-15 15:00 | Hilee Garrafa Térmica 304 Inox Free",
+  "tg | 2026-12-15 15:00 | Hilee Garrafa Térmica 304 Inox Free"
  ],
  "publicados": [
   {
@@ -2516,6 +2519,31 @@
    "reel": "18172642969474724",
    "story": "18148144468609987",
    "facebook": "1494084882698119"
+  },
+  {
+   "numero": 92,
+   "chave": "2026-12-15 15:00 | Hilee Garrafa Térmica 304 Inox Free",
+   "em": "2026-12-15T15:01:32.249773-03:00",
+   "produto": "Hilee Garrafa Térmica 304 Inox Free",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/1BOchxtMeb",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820mh-mod1j3vq2mf722",
+   "preco": "R$ 63,99",
+   "item": {
+    "produto": "Hilee Garrafa Térmica 304 Inox Free",
+    "loja": "Shopee",
+    "itemId": "58210841827",
+    "comissao": 8.32,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820mh-mod1j3vq2mf722",
+    "video": "",
+    "link": "https://s.shopee.com.br/1BOchxtMeb",
+    "link_tg": "https://s.shopee.com.br/80EwqWY5rf",
+    "preco": "R$ 63,99",
+    "texto": "🧡 <b>Hilee Garrafa Térmica 304 Inox Free</b>\n\nHilee Garrafa Térmica 304 Inox Free Sip com Canudo, Tampa Dupla, Anti Vazamento, Portátil\n\n💰 De <s>R$ 79,00</s> por <b>R$ 63,99</b> (-19%)\n⭐ 4,9 · +3 mil vendidos"
+   },
+   "reel": "18034074092872341",
+   "story": "18119777444464582",
+   "facebook": "1505315034900554"
   }
  ]
 }
