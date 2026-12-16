@@ -1,5 +1,5 @@
 {
- "contador": 94,
+ "contador": 95,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -282,7 +282,10 @@
   "tg | 2026-12-15 20:00 | Creatina Monohidratada Pura 300g",
   "ig | 2026-12-16 11:00 | Creatina Monohidratada Pura 1kg,",
   "fb | 2026-12-16 11:00 | Creatina Monohidratada Pura 1kg,",
-  "tg | 2026-12-16 11:00 | Creatina Monohidratada Pura 1kg,"
+  "tg | 2026-12-16 11:00 | Creatina Monohidratada Pura 1kg,",
+  "ig | 2026-12-16 15:00 | TWS Fones De Ouvido Bluetooth 5.3",
+  "fb | 2026-12-16 15:00 | TWS Fones De Ouvido Bluetooth 5.3",
+  "tg | 2026-12-16 15:00 | TWS Fones De Ouvido Bluetooth 5.3"
  ],
  "publicados": [
   {
@@ -2600,6 +2603,31 @@
    "reel": "18173493742467205",
    "story": "18104584781662499",
    "facebook": "1859720862030723"
+  },
+  {
+   "numero": 95,
+   "chave": "2026-12-16 15:00 | TWS Fones De Ouvido Bluetooth 5.3",
+   "em": "2026-12-16T15:01:44.318772-03:00",
+   "produto": "TWS Fones De Ouvido Bluetooth 5.3",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/4Vf6GwrCda",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820l4-mtg679xrc1z7f9",
+   "preco": "R$ 36,98",
+   "item": {
+    "produto": "TWS Fones De Ouvido Bluetooth 5.3",
+    "loja": "Shopee",
+    "itemId": "58267928915",
+    "comissao": 4.81,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820l4-mtg679xrc1z7f9",
+    "video": "",
+    "link": "https://s.shopee.com.br/4Vf6GwrCda",
+    "link_tg": "https://s.shopee.com.br/3LT8snzuDI",
+    "preco": "R$ 36,98",
+    "texto": "🧡 <b>TWS Fones De Ouvido Bluetooth 5.3</b>\n\nTWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle De Toque Pro4 Para Android &amp; iOS\n\n💰 De <s>R$ 73,96</s> por <b>R$ 36,98</b> (-50%)\n⭐ 4,7 · +5 mil vendidos"
+   },
+   "reel": "18000586611026805",
+   "story": "18128243584722900",
+   "facebook": "4779861622293332"
   }
  ]
 }
