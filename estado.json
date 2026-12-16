@@ -1,5 +1,5 @@
 {
- "contador": 95,
+ "contador": 96,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -285,7 +285,10 @@
   "tg | 2026-12-16 11:00 | Creatina Monohidratada Pura 1kg,",
   "ig | 2026-12-16 15:00 | TWS Fones De Ouvido Bluetooth 5.3",
   "fb | 2026-12-16 15:00 | TWS Fones De Ouvido Bluetooth 5.3",
-  "tg | 2026-12-16 15:00 | TWS Fones De Ouvido Bluetooth 5.3"
+  "tg | 2026-12-16 15:00 | TWS Fones De Ouvido Bluetooth 5.3",
+  "ig | 2026-12-16 20:00 | Kit Percarbonato Calisul 1kg + Preto",
+  "fb | 2026-12-16 20:00 | Kit Percarbonato Calisul 1kg + Preto",
+  "tg | 2026-12-16 20:00 | Kit Percarbonato Calisul 1kg + Preto"
  ],
  "publicados": [
   {
@@ -2628,6 +2631,31 @@
    "reel": "18000586611026805",
    "story": "18128243584722900",
    "facebook": "4779861622293332"
+  },
+  {
+   "numero": 96,
+   "chave": "2026-12-16 20:00 | Kit Percarbonato Calisul 1kg + Preto",
+   "em": "2026-12-16T20:01:30.135774-03:00",
+   "produto": "Kit Percarbonato Calisul 1kg + Preto",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/6L6kSKsY7u",
+   "foto": "https://cf.shopee.com.br/file/br-11134224-820lo-mqgoorrxo9oj8f",
+   "preco": "R$ 39,99",
+   "item": {
+    "produto": "Kit Percarbonato Calisul 1kg + Preto",
+    "loja": "Shopee",
+    "itemId": "58213989057",
+    "comissao": 3.6,
+    "foto": "https://cf.shopee.com.br/file/br-11134224-820lo-mqgoorrxo9oj8f",
+    "video": "",
+    "link": "https://s.shopee.com.br/6L6kSKsY7u",
+    "link_tg": "https://s.shopee.com.br/5qATrPuS8t",
+    "preco": "R$ 39,99",
+    "texto": "🧡 <b>Kit Percarbonato Calisul 1kg + Preto</b>\n\nKit Percarbonato Calisul 1kg + Preto Intenso 1kg Tira Manchas Sem Cloro Roupas Brancas Pretas Coloridas\n\n💰 De <s>R$ 49,99</s> por <b>R$ 39,99</b> (-20%)\n⭐ 4,9 · +10 mil vendidos"
+   },
+   "reel": "18161204512521029",
+   "story": "18657551752021320",
+   "facebook": "1826072152025204"
   }
  ]
 }
