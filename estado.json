@@ -1,5 +1,5 @@
 {
- "contador": 93,
+ "contador": 94,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -279,7 +279,10 @@
   "tg | 2026-12-15 15:00 | Hilee Garrafa Térmica 304 Inox Free",
   "ig | 2026-12-15 20:00 | Creatina Monohidratada Pura 300g",
   "fb | 2026-12-15 20:00 | Creatina Monohidratada Pura 300g",
-  "tg | 2026-12-15 20:00 | Creatina Monohidratada Pura 300g"
+  "tg | 2026-12-15 20:00 | Creatina Monohidratada Pura 300g",
+  "ig | 2026-12-16 11:00 | Creatina Monohidratada Pura 1kg,",
+  "fb | 2026-12-16 11:00 | Creatina Monohidratada Pura 1kg,",
+  "tg | 2026-12-16 11:00 | Creatina Monohidratada Pura 1kg,"
  ],
  "publicados": [
   {
@@ -2572,6 +2575,31 @@
    "reel": "17970644801984657",
    "story": "18139617316660904",
    "facebook": "1160159580104417"
+  },
+  {
+   "numero": 94,
+   "chave": "2026-12-16 11:00 | Creatina Monohidratada Pura 1kg,",
+   "em": "2026-12-16T11:01:39.216417-03:00",
+   "produto": "Creatina Monohidratada Pura 1kg,",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/1BOeInzPpz",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ld-ms0e8jfsnb45e1",
+   "preco": "R$ 32,90",
+   "item": {
+    "produto": "Creatina Monohidratada Pura 1kg,",
+    "loja": "Shopee",
+    "itemId": "22092998564",
+    "comissao": 10.2,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ld-ms0e8jfsnb45e1",
+    "video": "",
+    "link": "https://s.shopee.com.br/1BOeInzPpz",
+    "link_tg": "https://s.shopee.com.br/5fr3f4mgQj",
+    "preco": "R$ 32,90",
+    "texto": "🧡 <b>Creatina Monohidratada Pura 1kg,</b>\n\nCreatina Monohidratada Pura 1kg, 500g, 600, 300g, 300g Refil e 150g - Dark Lab\n\n💰 De <s>R$ 88,92</s> por <b>R$ 32,90</b> (-63%)\n⭐ 4,9 · +11 mil vendidos"
+   },
+   "reel": "18173493742467205",
+   "story": "18104584781662499",
+   "facebook": "1859720862030723"
   }
  ]
 }
