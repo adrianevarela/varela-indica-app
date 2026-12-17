@@ -1,5 +1,5 @@
 {
- "contador": 97,
+ "contador": 98,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -291,7 +291,9 @@
   "tg | 2026-12-16 20:00 | Kit Percarbonato Calisul 1kg + Preto",
   "ig | 2026-12-17 11:00 | Arranhador Para Gatos Poste",
   "fb | 2026-12-17 11:00 | Arranhador Para Gatos Poste",
-  "tg | 2026-12-17 11:00 | Arranhador Para Gatos Poste"
+  "tg | 2026-12-17 11:00 | Arranhador Para Gatos Poste",
+  "fb | 2026-12-17 15:00 | Pré Treino Diabo Verde Pre-Workout",
+  "tg | 2026-12-17 15:00 | Pré Treino Diabo Verde Pre-Workout"
  ],
  "publicados": [
   {
@@ -2684,6 +2686,29 @@
    "reel": "18175586005463937",
    "story": "17899345158684296",
    "facebook": "2420415118726853"
+  },
+  {
+   "numero": 98,
+   "chave": "2026-12-17 15:00 | Pré Treino Diabo Verde Pre-Workout",
+   "em": "2026-12-17T15:01:29.281405-03:00",
+   "produto": "Pré Treino Diabo Verde Pre-Workout",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/4qHyGSGhbx",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi9otpx56woy4a",
+   "preco": "R$ 39,90",
+   "item": {
+    "produto": "Pré Treino Diabo Verde Pre-Workout",
+    "loja": "Shopee",
+    "itemId": "23098028068",
+    "comissao": 10.37,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi9otpx56woy4a",
+    "video": "",
+    "link": "https://s.shopee.com.br/4qHyGSGhbx",
+    "link_tg": "https://s.shopee.com.br/8fUgpV22Xq",
+    "preco": "R$ 39,90",
+    "texto": "🧡 <b>Pré Treino Diabo Verde Pre-Workout</b>\n\nPré Treino Diabo Verde Pre-Workout 150g - FTW\n\n💰 De <s>R$ 68,79</s> por <b>R$ 39,90</b> (-42%)\n⭐ 4,9 · +5 mil vendidos"
+   },
+   "facebook": "1674273717409104"
   }
  ]
 }
