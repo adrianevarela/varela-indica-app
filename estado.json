@@ -1,5 +1,5 @@
 {
- "contador": 96,
+ "contador": 97,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -288,7 +288,10 @@
   "tg | 2026-12-16 15:00 | TWS Fones De Ouvido Bluetooth 5.3",
   "ig | 2026-12-16 20:00 | Kit Percarbonato Calisul 1kg + Preto",
   "fb | 2026-12-16 20:00 | Kit Percarbonato Calisul 1kg + Preto",
-  "tg | 2026-12-16 20:00 | Kit Percarbonato Calisul 1kg + Preto"
+  "tg | 2026-12-16 20:00 | Kit Percarbonato Calisul 1kg + Preto",
+  "ig | 2026-12-17 11:00 | Arranhador Para Gatos Poste",
+  "fb | 2026-12-17 11:00 | Arranhador Para Gatos Poste",
+  "tg | 2026-12-17 11:00 | Arranhador Para Gatos Poste"
  ],
  "publicados": [
   {
@@ -2656,6 +2659,31 @@
    "reel": "18161204512521029",
    "story": "18657551752021320",
    "facebook": "1826072152025204"
+  },
+  {
+   "numero": 97,
+   "chave": "2026-12-17 11:00 | Arranhador Para Gatos Poste",
+   "em": "2026-12-17T11:01:55.143948-03:00",
+   "produto": "Arranhador Para Gatos Poste",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/20xmtENQLz",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhro7dplle6b02",
+   "preco": "R$ 31,60",
+   "item": {
+    "produto": "Arranhador Para Gatos Poste",
+    "loja": "Shopee",
+    "itemId": "28338734033",
+    "comissao": 5.37,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhro7dplle6b02",
+    "video": "",
+    "link": "https://s.shopee.com.br/20xmtENQLz",
+    "link_tg": "https://s.shopee.com.br/9KkNchve2r",
+    "preco": "R$ 31,60",
+    "texto": "🧡 <b>Arranhador Para Gatos Poste</b>\n\nArranhador Para Gatos Poste Brinquedo Bolinha Interativo\n\n💰 De <s>R$ 40,00</s> por <b>R$ 31,60</b> (-21%)\n⭐ 4,9 · +3 mil vendidos"
+   },
+   "reel": "18175586005463937",
+   "story": "17899345158684296",
+   "facebook": "2420415118726853"
   }
  ]
 }
