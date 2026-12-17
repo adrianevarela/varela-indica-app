@@ -1,5 +1,5 @@
 {
- "contador": 98,
+ "contador": 99,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -294,7 +294,10 @@
   "tg | 2026-12-17 11:00 | Arranhador Para Gatos Poste",
   "fb | 2026-12-17 15:00 | Pré Treino Diabo Verde Pre-Workout",
   "tg | 2026-12-17 15:00 | Pré Treino Diabo Verde Pre-Workout",
-  "ig | 2026-12-17 15:00 | Pré Treino Diabo Verde Pre-Workout"
+  "ig | 2026-12-17 15:00 | Pré Treino Diabo Verde Pre-Workout",
+  "ig | 2026-12-17 20:00 | Kit 10 Placas 3D Tijolo Branco",
+  "fb | 2026-12-17 20:00 | Kit 10 Placas 3D Tijolo Branco",
+  "tg | 2026-12-17 20:00 | Kit 10 Placas 3D Tijolo Branco"
  ],
  "publicados": [
   {
@@ -2712,6 +2715,31 @@
    "facebook": "1674273717409104",
    "reel": "17960541828299789",
    "story": "18183682417379785"
+  },
+  {
+   "numero": 99,
+   "chave": "2026-12-17 20:00 | Kit 10 Placas 3D Tijolo Branco",
+   "em": "2026-12-17T20:01:59.828231-03:00",
+   "produto": "Kit 10 Placas 3D Tijolo Branco",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/3qPR4dkR1W",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lp-mukulk71og01f0",
+   "preco": "R$ 55,49",
+   "item": {
+    "produto": "Kit 10 Placas 3D Tijolo Branco",
+    "loja": "Shopee",
+    "itemId": "17387853361",
+    "comissao": 7.21,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lp-mukulk71og01f0",
+    "video": "",
+    "link": "https://s.shopee.com.br/3qPR4dkR1W",
+    "link_tg": "https://s.shopee.com.br/7pvZpzVHBO",
+    "preco": "R$ 55,49",
+    "texto": "🧡 <b>Kit 10 Placas 3D Tijolo Branco</b>\n\nKit 10 Placas 3D Tijolo Branco Adesivo Autocolante Decoração Quarto Sala Banheiro\n\n💰 De <s>R$ 89,50</s> por <b>R$ 55,49</b> (-38%)\n⭐ 4,9 · +1 mil vendidos"
+   },
+   "reel": "18116020043525422",
+   "story": "18109087943034220",
+   "facebook": "1898614994891473"
   }
  ]
 }
