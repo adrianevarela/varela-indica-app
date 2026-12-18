@@ -1,5 +1,5 @@
 {
- "contador": 100,
+ "contador": 101,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -300,7 +300,10 @@
   "tg | 2026-12-17 20:00 | Kit 10 Placas 3D Tijolo Branco",
   "ig | 2026-12-18 11:00 | Kit Limpador de Máquina de Lavar",
   "fb | 2026-12-18 11:00 | Kit Limpador de Máquina de Lavar",
-  "tg | 2026-12-18 11:00 | Kit Limpador de Máquina de Lavar"
+  "tg | 2026-12-18 11:00 | Kit Limpador de Máquina de Lavar",
+  "ig | 2026-12-18 15:00 | Cortina PREMIUM 3,00x2,50",
+  "fb | 2026-12-18 15:00 | Cortina PREMIUM 3,00x2,50",
+  "tg | 2026-12-18 15:00 | Cortina PREMIUM 3,00x2,50"
  ],
  "publicados": [
   {
@@ -2768,6 +2771,31 @@
    "reel": "18075031604610387",
    "story": "18082366967761885",
    "facebook": "1559148376034057"
+  },
+  {
+   "numero": 101,
+   "chave": "2026-12-18 15:00 | Cortina PREMIUM 3,00x2,50",
+   "em": "2026-12-18T15:01:33.845191-03:00",
+   "produto": "Cortina PREMIUM 3,00x2,50",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/8AYRcFERMP",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820l8-mp5iog93d5hibf",
+   "preco": "R$ 42,49",
+   "item": {
+    "produto": "Cortina PREMIUM 3,00x2,50",
+    "loja": "Shopee",
+    "itemId": "53261778320",
+    "comissao": 5.52,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820l8-mp5iog93d5hibf",
+    "video": "",
+    "link": "https://s.shopee.com.br/8AYRcFERMP",
+    "link_tg": "https://s.shopee.com.br/6AnNEZQahc",
+    "preco": "R$ 42,49",
+    "texto": "🧡 <b>Cortina PREMIUM 3,00x2,50</b>\n\nCortina PREMIUM 3,00x2,50 - Decoração Para Quarto, Sala &amp; Escritório Janela Inteira Ótimo Caimento\n\n💰 De <s>R$ 49,99</s> por <b>R$ 42,49</b> (-15%)\n⭐ 4,7 · +9 mil vendidos"
+   },
+   "reel": "18069425438792487",
+   "story": "18086221622720947",
+   "facebook": "2073144727427865"
   }
  ]
 }
