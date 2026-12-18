@@ -1,5 +1,5 @@
 {
- "contador": 101,
+ "contador": 102,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -303,7 +303,10 @@
   "tg | 2026-12-18 11:00 | Kit Limpador de Máquina de Lavar",
   "ig | 2026-12-18 15:00 | Cortina PREMIUM 3,00x2,50",
   "fb | 2026-12-18 15:00 | Cortina PREMIUM 3,00x2,50",
-  "tg | 2026-12-18 15:00 | Cortina PREMIUM 3,00x2,50"
+  "tg | 2026-12-18 15:00 | Cortina PREMIUM 3,00x2,50",
+  "ig | 2026-12-18 20:00 | Extrato de Henna Pronto para Uso",
+  "fb | 2026-12-18 20:00 | Extrato de Henna Pronto para Uso",
+  "tg | 2026-12-18 20:00 | Extrato de Henna Pronto para Uso"
  ],
  "publicados": [
   {
@@ -2796,6 +2799,31 @@
    "reel": "18069425438792487",
    "story": "18086221622720947",
    "facebook": "2073144727427865"
+  },
+  {
+   "numero": 102,
+   "chave": "2026-12-18 20:00 | Extrato de Henna Pronto para Uso",
+   "em": "2026-12-18T20:01:35.547676-03:00",
+   "produto": "Extrato de Henna Pronto para Uso",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/3g62FyrhuC",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ls-msa9tarhtpmvac",
+   "preco": "R$ 22,90",
+   "item": {
+    "produto": "Extrato de Henna Pronto para Uso",
+    "loja": "Shopee",
+    "itemId": "22098760582",
+    "comissao": 2.98,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ls-msa9tarhtpmvac",
+    "video": "",
+    "link": "https://s.shopee.com.br/3g62FyrhuC",
+    "link_tg": "https://s.shopee.com.br/9fNFP0UnTk",
+    "preco": "R$ 22,90",
+    "texto": "🧡 <b>Extrato de Henna Pronto para Uso</b>\n\nExtrato de Henna Pronto para Uso Desing Sobrancelha Henna Castanho Claro 15g Pigmento Dura Até 24h Na Pele\n\n💰 De <s>R$ 34,70</s> por <b>R$ 22,90</b> (-34%)\n⭐ 4,8 · +3 mil vendidos"
+   },
+   "reel": "18654845431005945",
+   "story": "18080296397777580",
+   "facebook": "1187601437181746"
   }
  ]
 }
