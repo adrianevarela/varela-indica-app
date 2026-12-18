@@ -1,5 +1,5 @@
 {
- "contador": 99,
+ "contador": 100,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -297,7 +297,10 @@
   "ig | 2026-12-17 15:00 | Pré Treino Diabo Verde Pre-Workout",
   "ig | 2026-12-17 20:00 | Kit 10 Placas 3D Tijolo Branco",
   "fb | 2026-12-17 20:00 | Kit 10 Placas 3D Tijolo Branco",
-  "tg | 2026-12-17 20:00 | Kit 10 Placas 3D Tijolo Branco"
+  "tg | 2026-12-17 20:00 | Kit 10 Placas 3D Tijolo Branco",
+  "ig | 2026-12-18 11:00 | Kit Limpador de Máquina de Lavar",
+  "fb | 2026-12-18 11:00 | Kit Limpador de Máquina de Lavar",
+  "tg | 2026-12-18 11:00 | Kit Limpador de Máquina de Lavar"
  ],
  "publicados": [
   {
@@ -2740,6 +2743,31 @@
    "reel": "18116020043525422",
    "story": "18109087943034220",
    "facebook": "1898614994891473"
+  },
+  {
+   "numero": 100,
+   "chave": "2026-12-18 11:00 | Kit Limpador de Máquina de Lavar",
+   "em": "2026-12-18T11:01:35.029116-03:00",
+   "produto": "Kit Limpador de Máquina de Lavar",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/3B9lf3KH9C",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820l4-mqvdjd6zj3ltb1",
+   "preco": "R$ 22,59",
+   "item": {
+    "produto": "Kit Limpador de Máquina de Lavar",
+    "loja": "Shopee",
+    "itemId": "22299440381",
+    "comissao": 2.94,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820l4-mqvdjd6zj3ltb1",
+    "video": "",
+    "link": "https://s.shopee.com.br/3B9lf3KH9C",
+    "link_tg": "https://s.shopee.com.br/2BHETDNjs5",
+    "preco": "R$ 22,59",
+    "texto": "🧡 <b>Kit Limpador de Máquina de Lavar</b>\n\nKit Limpador de Máquina de Lavar Roupa Efervescente, Pastilha Sólida para Limpeza Completa\n\n💰 De <s>R$ 50,20</s> por <b>R$ 22,59</b> (-55%)\n⭐ 4,9 · +7 mil vendidos"
+   },
+   "reel": "18075031604610387",
+   "story": "18082366967761885",
+   "facebook": "1559148376034057"
   }
  ]
 }
