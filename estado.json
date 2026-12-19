@@ -1,5 +1,5 @@
 {
- "contador": 103,
+ "contador": 104,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -309,7 +309,10 @@
   "tg | 2026-12-18 20:00 | Extrato de Henna Pronto para Uso",
   "ig | 2026-12-19 11:00 | Luvas Eletrostáticas Para Remoção",
   "fb | 2026-12-19 11:00 | Luvas Eletrostáticas Para Remoção",
-  "tg | 2026-12-19 11:00 | Luvas Eletrostáticas Para Remoção"
+  "tg | 2026-12-19 11:00 | Luvas Eletrostáticas Para Remoção",
+  "ig | 2026-12-19 15:00 | Óleo Finalizador Óleo",
+  "fb | 2026-12-19 15:00 | Óleo Finalizador Óleo",
+  "tg | 2026-12-19 15:00 | Óleo Finalizador Óleo"
  ],
  "publicados": [
   {
@@ -2852,6 +2855,31 @@
    "reel": "18118726687871639",
    "story": "17936430699164627",
    "facebook": "1863216098270489"
+  },
+  {
+   "numero": 104,
+   "chave": "2026-12-19 15:00 | Óleo Finalizador Óleo",
+   "em": "2026-12-19T15:01:55.961864-03:00",
+   "produto": "Óleo Finalizador Óleo",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/3g63jMhzk4",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+   "preco": "R$ 36,90",
+   "item": {
+    "produto": "Óleo Finalizador Óleo",
+    "loja": "Shopee",
+    "itemId": "58212716558",
+    "comissao": 9.59,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+    "video": "",
+    "link": "https://s.shopee.com.br/3g63jMhzk4",
+    "link_tg": "https://s.shopee.com.br/4LLkWafSOG",
+    "preco": "R$ 36,90",
+    "texto": "🧡 <b>Óleo Finalizador Óleo</b>\n\nÓleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L&#x27;Oréal Paris Elseve 100ml\n\n💰 De <s>R$ 60,49</s> por <b>R$ 36,90</b> (-39%)\n⭐ 4,9 · +31 mil vendidos"
+   },
+   "reel": "18121342973602212",
+   "story": "18043419299896321",
+   "facebook": "5215759945317634"
   }
  ]
 }
