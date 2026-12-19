@@ -1,5 +1,5 @@
 {
- "contador": 104,
+ "contador": 105,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -312,7 +312,10 @@
   "tg | 2026-12-19 11:00 | Luvas Eletrostáticas Para Remoção",
   "ig | 2026-12-19 15:00 | Óleo Finalizador Óleo",
   "fb | 2026-12-19 15:00 | Óleo Finalizador Óleo",
-  "tg | 2026-12-19 15:00 | Óleo Finalizador Óleo"
+  "tg | 2026-12-19 15:00 | Óleo Finalizador Óleo",
+  "ig | 2026-12-19 20:00 | Organizador Móvel Com 4 Prateleiras",
+  "fb | 2026-12-19 20:00 | Organizador Móvel Com 4 Prateleiras",
+  "tg | 2026-12-19 20:00 | Organizador Móvel Com 4 Prateleiras"
  ],
  "publicados": [
   {
@@ -2880,6 +2883,31 @@
    "reel": "18121342973602212",
    "story": "18043419299896321",
    "facebook": "5215759945317634"
+  },
+  {
+   "numero": 105,
+   "chave": "2026-12-19 20:00 | Organizador Móvel Com 4 Prateleiras",
+   "em": "2026-12-19T20:01:34.602094-03:00",
+   "produto": "Organizador Móvel Com 4 Prateleiras",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/6VQF6ZojqK",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lx-mrpvpm4qg3k65b",
+   "preco": "R$ 42,97",
+   "item": {
+    "produto": "Organizador Móvel Com 4 Prateleiras",
+    "loja": "Shopee",
+    "itemId": "23897335313",
+    "comissao": 3.44,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lx-mrpvpm4qg3k65b",
+    "video": "",
+    "link": "https://s.shopee.com.br/6VQF6ZojqK",
+    "link_tg": "https://s.shopee.com.br/7KzM66l9al",
+    "preco": "R$ 42,97",
+    "texto": "🧡 <b>Organizador Móvel Com 4 Prateleiras</b>\n\nOrganizador Móvel Com 4 Prateleiras Para Diversos Itens Com Rodinha\n\n💰 De <s>R$ 252,76</s> por <b>R$ 42,97</b> (-83%)\n⭐ 4,8 · +4 mil vendidos"
+   },
+   "reel": "17978570829188341",
+   "story": "18503727487129512",
+   "facebook": "2339933490123037"
   }
  ]
 }
