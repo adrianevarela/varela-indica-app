@@ -1,5 +1,5 @@
 {
- "contador": 102,
+ "contador": 103,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -306,7 +306,10 @@
   "tg | 2026-12-18 15:00 | Cortina PREMIUM 3,00x2,50",
   "ig | 2026-12-18 20:00 | Extrato de Henna Pronto para Uso",
   "fb | 2026-12-18 20:00 | Extrato de Henna Pronto para Uso",
-  "tg | 2026-12-18 20:00 | Extrato de Henna Pronto para Uso"
+  "tg | 2026-12-18 20:00 | Extrato de Henna Pronto para Uso",
+  "ig | 2026-12-19 11:00 | Luvas Eletrostáticas Para Remoção",
+  "fb | 2026-12-19 11:00 | Luvas Eletrostáticas Para Remoção",
+  "tg | 2026-12-19 11:00 | Luvas Eletrostáticas Para Remoção"
  ],
  "publicados": [
   {
@@ -2824,6 +2827,31 @@
    "reel": "18654845431005945",
    "story": "18080296397777580",
    "facebook": "1187601437181746"
+  },
+  {
+   "numero": 103,
+   "chave": "2026-12-19 11:00 | Luvas Eletrostáticas Para Remoção",
+   "em": "2026-12-19T11:01:49.549104-03:00",
+   "produto": "Luvas Eletrostáticas Para Remoção",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/6q35VBEGw3",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8261v-mmasjrm7uzup99",
+   "preco": "R$ 12,40",
+   "item": {
+    "produto": "Luvas Eletrostáticas Para Remoção",
+    "loja": "Shopee",
+    "itemId": "58207714861",
+    "comissao": 3.47,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-8261v-mmasjrm7uzup99",
+    "video": "",
+    "link": "https://s.shopee.com.br/6q35VBEGw3",
+    "link_tg": "https://s.shopee.com.br/9KkQTm4p6x",
+    "preco": "R$ 12,40",
+    "texto": "🧡 <b>Luvas Eletrostáticas Para Remoção</b>\n\nLuvas Eletrostáticas Para Remoção De Pêlos De Animais De Estimação , Luva Removedora 2025 , Laváveis E Reu\n\n💰 De <s>R$ 24,80</s> por <b>R$ 12,40</b> (-50%)\n⭐ 4,8 · +6 mil vendidos"
+   },
+   "reel": "18118726687871639",
+   "story": "17936430699164627",
+   "facebook": "1863216098270489"
   }
  ]
 }
