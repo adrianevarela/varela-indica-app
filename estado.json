@@ -1,5 +1,5 @@
 {
- "contador": 106,
+ "contador": 107,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -318,7 +318,10 @@
   "tg | 2026-12-19 20:00 | Organizador Móvel Com 4 Prateleiras",
   "ig | 2026-12-20 11:00 | Etiquetas Adesivas 3x3, 4x4 ou 5x5cm",
   "fb | 2026-12-20 11:00 | Etiquetas Adesivas 3x3, 4x4 ou 5x5cm",
-  "tg | 2026-12-20 11:00 | Etiquetas Adesivas 3x3, 4x4 ou 5x5cm"
+  "tg | 2026-12-20 11:00 | Etiquetas Adesivas 3x3, 4x4 ou 5x5cm",
+  "ig | 2026-12-20 15:00 | Mochila feminina casual e versátil",
+  "fb | 2026-12-20 15:00 | Mochila feminina casual e versátil",
+  "tg | 2026-12-20 15:00 | Mochila feminina casual e versátil"
  ],
  "publicados": [
   {
@@ -2936,6 +2939,31 @@
    "reel": "18003054669061203",
    "story": "18137139580686436",
    "facebook": "1517176197019056"
+  },
+  {
+   "numero": 107,
+   "chave": "2026-12-20 15:00 | Mochila feminina casual e versátil",
+   "em": "2026-12-20T15:01:31.556068-03:00",
+   "produto": "Mochila feminina casual e versátil",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/8VBLPtyWA3",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m78ryz9a1t4i9a",
+   "preco": "R$ 59,00",
+   "item": {
+    "produto": "Mochila feminina casual e versátil",
+    "loja": "Shopee",
+    "itemId": "23993570865",
+    "comissao": 6.49,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m78ryz9a1t4i9a",
+    "video": "",
+    "link": "https://s.shopee.com.br/8VBLPtyWA3",
+    "link_tg": "https://s.shopee.com.br/1BOkgQQR2p",
+    "preco": "R$ 59,00",
+    "texto": "🧡 <b>Mochila feminina casual e versátil</b>\n\nMochila feminina casual e versátil leve e à prova d&#x27;água com grande capacidade para estudantes\n\n💰 De <s>R$ 159,46</s> por <b>R$ 59,00</b> (-63%)\n⭐ 4,8 · +1 mil vendidos"
+   },
+   "reel": "17985402441133451",
+   "story": "17877968520649321",
+   "facebook": "1613752407224289"
   }
  ]
 }
