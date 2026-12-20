@@ -1,44 +1,5 @@
 [
  {
-  "quando": "2026-12-12 11:00",
-  "produto": "Whey Core 70% de Proteína",
-  "loja": "Shopee",
-  "itemId": "54861999742",
-  "comissao": 13.3,
-  "foto": "https://cf.shopee.com.br/file/br-11134207-820ma-mqrtpomr4hdv7c",
-  "video": "",
-  "link": "https://s.shopee.com.br/BW0jR5wUc",
-  "link_tg": "https://s.shopee.com.br/9KkFeHWZ4g",
-  "preco": "R$ 73,90",
-  "texto": "🧡 <b>Whey Core 70% de Proteína</b>\n\nWhey Core 70% de Proteína Concentrada -   900g - Soldiers Nutrition\n\n💰 De <s>R$ 99,86</s> por <b>R$ 73,90</b> (-26%)\n⭐ 4,9 · +7 mil vendidos"
- },
- {
-  "quando": "2026-12-12 15:00",
-  "produto": "Barbeador Elétrico 4 Em 1",
-  "loja": "Shopee",
-  "itemId": "58265243935",
-  "comissao": 2.45,
-  "foto": "https://cf.shopee.com.br/file/sg-11134201-8257y-mr95fdmnjhtu54",
-  "video": "",
-  "link": "https://s.shopee.com.br/8KriSRsJbI",
-  "link_tg": "https://s.shopee.com.br/7KzBGc0B0w",
-  "preco": "R$ 34,99",
-  "texto": "🧡 <b>Barbeador Elétrico 4 Em 1</b>\n\nBarbeador Elétrico 4 Em 1 Para Mulheres Remoção De Pelos Corporais feminino/aparador de pelos do nariz e sobrancelhas\n\n💰 De <s>R$ 50,71</s> por <b>R$ 34,99</b> (-31%)\n⭐ 4,8 · +16 mil vendidos"
- },
- {
-  "quando": "2026-12-12 20:00",
-  "produto": "TOMI MITO LIVE Bolsa Transversal",
-  "loja": "Shopee",
-  "itemId": "49270125266",
-  "comissao": 5.17,
-  "foto": "https://cf.shopee.com.br/file/sg-11134201-825al-muvd32gtrkzq4d",
-  "video": "",
-  "link": "https://s.shopee.com.br/W8r84Pmr2",
-  "link_tg": "https://s.shopee.com.br/AAJMdppKbX",
-  "preco": "R$ 64,67",
-  "texto": "🧡 <b>TOMI MITO LIVE Bolsa Transversal</b>\n\nTOMI MITO LIVE Bolsa Transversal Feminina Vintage Couro PU Compacta e Organizada para Uso Diário TM9176 \n\n💰 De <s>R$ 129,34</s> por <b>R$ 64,67</b> (-50%)\n⭐ 4,9 · +1 mil vendidos"
- },
- {
   "quando": "2026-12-13 11:00",
   "produto": "Garrafa Térmica WATERSY 500ml - 48h",
   "loja": "Shopee",
@@ -427,5 +388,44 @@
   "link_tg": "https://s.shopee.com.br/8fUonzpUQX",
   "preco": "R$ 69,99",
   "texto": "🧡 <b>Lustre Pendente Luminaria De Teto</b>\n\nLustre Pendente Luminaria De Teto Led Moderna Quadrada Quarto Dourado Sala Corredor Mesa Jantar 22w 127/220v\n\n💰 De <s>R$ 179,46</s> por <b>R$ 69,99</b> (-61%)\n⭐ 4,8 · +2 mil vendidos"
+ },
+ {
+  "quando": "2026-12-23 11:00",
+  "produto": "Caneta de Sobrancelha Fio a Fio 4",
+  "loja": "Shopee",
+  "itemId": "23698311645",
+  "comissao": 1.98,
+  "foto": "https://cf.shopee.com.br/file/br-11134211-820l8-ms8njpxdznrb76",
+  "video": "",
+  "link": "https://s.shopee.com.br/70McPmWGpz",
+  "link_tg": "https://s.shopee.com.br/6L6vcYYoBv",
+  "preco": "R$ 17,98",
+  "texto": "🧡 <b>Caneta de Sobrancelha Fio a Fio 4</b>\n\nCaneta de Sobrancelha Fio a Fio 4 Pontas maquiagem À Prova D&#x27;Água Preenche Falhas Natural Maquiagem\n\n💰 De <s>R$ 89,90</s> por <b>R$ 17,98</b> (-80%)\n⭐ 4,7 · +11 mil vendidos"
+ },
+ {
+  "quando": "2026-12-23 15:00",
+  "produto": "Kit 2 Saco Lavar Tenis Sapato",
+  "loja": "Shopee",
+  "itemId": "55359781665",
+  "comissao": 4.67,
+  "foto": "https://cf.shopee.com.br/file/br-11134207-820ly-mwc5gjd4jn5uac",
+  "video": "",
+  "link": "https://s.shopee.com.br/5LEOQkObmj",
+  "link_tg": "https://s.shopee.com.br/2LamrEaRU5",
+  "preco": "R$ 35,90",
+  "texto": "🧡 <b>Kit 2 Saco Lavar Tenis Sapato</b>\n\nKit 2 Saco Lavar Tenis Sapato Maquina Lavar Roupas Protege Nao Danifica Lavagem Sapato Lavanderia\n\n💰 De <s>R$ 81,59</s> por <b>R$ 35,90</b> (-56%)\n⭐ 4,9 · +4 mil vendidos"
+ },
+ {
+  "quando": "2026-12-23 20:00",
+  "produto": "Kit Waxy Whey 900g + BCAA 4,5g 100g",
+  "loja": "Shopee",
+  "itemId": "23199363095",
+  "comissao": 10.39,
+  "foto": "https://cf.shopee.com.br/file/br-11134207-820m0-mldo0o8xvsp0f8",
+  "video": "",
+  "link": "https://s.shopee.com.br/3VmkFO9Wuw",
+  "link_tg": "https://s.shopee.com.br/6AnVQI3mDi",
+  "preco": "R$ 79,90",
+  "texto": "🧡 <b>Kit Waxy Whey 900g + BCAA 4,5g 100g</b>\n\nKit Waxy Whey 900g + BCAA 4,5g 100g + Power Creatina 100g + Coqueteleira 600ml - Bodybuilders\n\n💰 De <s>R$ 128,87</s> por <b>R$ 79,90</b> (-38%)\n⭐ 4,8 · +2 mil vendidos"
  }
 ]
