@@ -1,5 +1,5 @@
 {
- "contador": 107,
+ "contador": 108,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -321,7 +321,10 @@
   "tg | 2026-12-20 11:00 | Etiquetas Adesivas 3x3, 4x4 ou 5x5cm",
   "ig | 2026-12-20 15:00 | Mochila feminina casual e versátil",
   "fb | 2026-12-20 15:00 | Mochila feminina casual e versátil",
-  "tg | 2026-12-20 15:00 | Mochila feminina casual e versátil"
+  "tg | 2026-12-20 15:00 | Mochila feminina casual e versátil",
+  "ig | 2026-12-20 20:00 | Fone de Ouvido Sem Fio PRO5 airpods",
+  "fb | 2026-12-20 20:00 | Fone de Ouvido Sem Fio PRO5 airpods",
+  "tg | 2026-12-20 20:00 | Fone de Ouvido Sem Fio PRO5 airpods"
  ],
  "publicados": [
   {
@@ -2964,6 +2967,31 @@
    "reel": "17985402441133451",
    "story": "17877968520649321",
    "facebook": "1613752407224289"
+  },
+  {
+   "numero": 108,
+   "chave": "2026-12-20 20:00 | Fone de Ouvido Sem Fio PRO5 airpods",
+   "em": "2026-12-20T20:01:57.897555-03:00",
+   "produto": "Fone de Ouvido Sem Fio PRO5 airpods",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/W93tCkR1S",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m712dqkqe0xc50",
+   "preco": "R$ 42,98",
+   "item": {
+    "produto": "Fone de Ouvido Sem Fio PRO5 airpods",
+    "loja": "Shopee",
+    "itemId": "22792809253",
+    "comissao": 3.44,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-m712dqkqe0xc50",
+    "video": "",
+    "link": "https://s.shopee.com.br/W93tCkR1S",
+    "link_tg": "https://s.shopee.com.br/3VmfSiZ5C8",
+    "preco": "R$ 42,98",
+    "texto": "🧡 <b>Fone de Ouvido Sem Fio PRO5 airpods</b>\n\nFone de Ouvido Sem Fio  PRO5 airpods Com Cancelamento De Ruído Bluetooth Pop-Up para iOS e Android\n\n💰 De <s>R$ 238,78</s> por <b>R$ 42,98</b> (-82%)\n⭐ 4,7 · +6 mil vendidos"
+   },
+   "reel": "17959798476037635",
+   "story": "18019179014968044",
+   "facebook": "1507498331287604"
   }
  ]
 }
