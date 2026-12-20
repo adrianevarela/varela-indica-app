@@ -1,5 +1,5 @@
 {
- "contador": 105,
+ "contador": 106,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -315,7 +315,10 @@
   "tg | 2026-12-19 15:00 | Óleo Finalizador Óleo",
   "ig | 2026-12-19 20:00 | Organizador Móvel Com 4 Prateleiras",
   "fb | 2026-12-19 20:00 | Organizador Móvel Com 4 Prateleiras",
-  "tg | 2026-12-19 20:00 | Organizador Móvel Com 4 Prateleiras"
+  "tg | 2026-12-19 20:00 | Organizador Móvel Com 4 Prateleiras",
+  "ig | 2026-12-20 11:00 | Etiquetas Adesivas 3x3, 4x4 ou 5x5cm",
+  "fb | 2026-12-20 11:00 | Etiquetas Adesivas 3x3, 4x4 ou 5x5cm",
+  "tg | 2026-12-20 11:00 | Etiquetas Adesivas 3x3, 4x4 ou 5x5cm"
  ],
  "publicados": [
   {
@@ -2908,6 +2911,31 @@
    "reel": "17978570829188341",
    "story": "18503727487129512",
    "facebook": "2339933490123037"
+  },
+  {
+   "numero": 106,
+   "chave": "2026-12-20 11:00 | Etiquetas Adesivas 3x3, 4x4 ou 5x5cm",
+   "em": "2026-12-20T11:01:34.163635-03:00",
+   "produto": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/8KrvDaH5Qu",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ls-mlzbvg8xfzt360",
+   "preco": "R$ 12,33",
+   "item": {
+    "produto": "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm",
+    "loja": "Shopee",
+    "itemId": "58204437244",
+    "comissao": 1.97,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ls-mlzbvg8xfzt360",
+    "video": "",
+    "link": "https://s.shopee.com.br/8KrvDaH5Qu",
+    "link_tg": "https://s.shopee.com.br/6fjhEWNQpV",
+    "preco": "R$ 12,33",
+    "texto": "🧡 <b>Etiquetas Adesivas 3x3, 4x4 ou 5x5cm</b>\n\nEtiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte\n\n💰 De <s>R$ 21,26</s> por <b>R$ 12,33</b> (-42%)\n⭐ 4,9 · +7 mil vendidos"
+   },
+   "reel": "18003054669061203",
+   "story": "18137139580686436",
+   "facebook": "1517176197019056"
   }
  ]
 }
