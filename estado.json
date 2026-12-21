@@ -1,5 +1,5 @@
 {
- "contador": 110,
+ "contador": 111,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -330,7 +330,10 @@
   "tg | 2026-12-21 11:00 | Bicicleta Bike Criança 2 A 5 Anos",
   "ig | 2026-12-21 15:00 | Principia Kit Essencial GL-03 + CH",
   "fb | 2026-12-21 15:00 | Principia Kit Essencial GL-03 + CH",
-  "tg | 2026-12-21 15:00 | Principia Kit Essencial GL-03 + CH"
+  "tg | 2026-12-21 15:00 | Principia Kit Essencial GL-03 + CH",
+  "ig | 2026-12-21 20:00 | Base Sabão Líquido Faz 20L – Kit",
+  "fb | 2026-12-21 20:00 | Base Sabão Líquido Faz 20L – Kit",
+  "tg | 2026-12-21 20:00 | Base Sabão Líquido Faz 20L – Kit"
  ],
  "publicados": [
   {
@@ -3048,6 +3051,31 @@
    "reel": "18121072337109113",
    "story": "17906582283655389",
    "facebook": "1840691070495148"
+  },
+  {
+   "numero": 111,
+   "chave": "2026-12-21 20:00 | Base Sabão Líquido Faz 20L – Kit",
+   "em": "2026-12-21T20:01:32.096222-03:00",
+   "produto": "Base Sabão Líquido Faz 20L – Kit",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/115M50rQUv",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820li-mp3t5spg1berbf",
+   "preco": "R$ 59,99",
+   "item": {
+    "produto": "Base Sabão Líquido Faz 20L – Kit",
+    "loja": "Shopee",
+    "itemId": "58255902115",
+    "comissao": 6.6,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820li-mp3t5spg1berbf",
+    "video": "",
+    "link": "https://s.shopee.com.br/115M50rQUv",
+    "link_tg": "https://s.shopee.com.br/5VXlRHf2Q4",
+    "preco": "R$ 59,99",
+    "texto": "🧡 <b>Base Sabão Líquido Faz 20L – Kit</b>\n\nBase Sabão Líquido Faz 20L – Kit Blend Concentrado 2 Frascos – Fácil de Fazer\n\n💰 De <s>R$ 73,16</s> por <b>R$ 59,99</b> (-18%)\n⭐ 4,9 · +5 mil vendidos"
+   },
+   "reel": "18186630355437073",
+   "story": "18092480930309003",
+   "facebook": "2612179695976420"
   }
  ]
 }
