@@ -1,5 +1,5 @@
 {
- "contador": 109,
+ "contador": 110,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -327,7 +327,10 @@
   "tg | 2026-12-20 20:00 | Fone de Ouvido Sem Fio PRO5 airpods",
   "ig | 2026-12-21 11:00 | Bicicleta Bike Criança 2 A 5 Anos",
   "fb | 2026-12-21 11:00 | Bicicleta Bike Criança 2 A 5 Anos",
-  "tg | 2026-12-21 11:00 | Bicicleta Bike Criança 2 A 5 Anos"
+  "tg | 2026-12-21 11:00 | Bicicleta Bike Criança 2 A 5 Anos",
+  "ig | 2026-12-21 15:00 | Principia Kit Essencial GL-03 + CH",
+  "fb | 2026-12-21 15:00 | Principia Kit Essencial GL-03 + CH",
+  "tg | 2026-12-21 15:00 | Principia Kit Essencial GL-03 + CH"
  ],
  "publicados": [
   {
@@ -3020,6 +3023,31 @@
    "reel": "18122665853611470",
    "story": "18121206563137146",
    "facebook": "984850184706537"
+  },
+  {
+   "numero": 110,
+   "chave": "2026-12-21 15:00 | Principia Kit Essencial GL-03 + CH",
+   "em": "2026-12-21T15:01:37.166488-03:00",
+   "produto": "Principia Kit Essencial GL-03 + CH",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/1W1cfsvXw1",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820md-mseerrdpq0w615",
+   "preco": "R$ 163,08",
+   "item": {
+    "produto": "Principia Kit Essencial GL-03 + CH",
+    "loja": "Shopee",
+    "itemId": "23893966960",
+    "comissao": 27.72,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820md-mseerrdpq0w615",
+    "video": "",
+    "link": "https://s.shopee.com.br/1W1cfsvXw1",
+    "link_tg": "https://s.shopee.com.br/1qeT4UuHG7",
+    "preco": "R$ 163,08",
+    "texto": "🧡 <b>Principia Kit Essencial GL-03 + CH</b>\n\nPrincipia Kit Essencial GL-03 + CH + VC + PS-01 FPS 60 ou PS-05 FPS 70\n\n💰 De <s>R$ 232,97</s> por <b>R$ 163,08</b> (-30%)\n⭐ 4,9 · +4 mil vendidos"
+   },
+   "reel": "18121072337109113",
+   "story": "17906582283655389",
+   "facebook": "1840691070495148"
   }
  ]
 }
