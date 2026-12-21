@@ -1,5 +1,5 @@
 {
- "contador": 108,
+ "contador": 109,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -324,7 +324,10 @@
   "tg | 2026-12-20 15:00 | Mochila feminina casual e versátil",
   "ig | 2026-12-20 20:00 | Fone de Ouvido Sem Fio PRO5 airpods",
   "fb | 2026-12-20 20:00 | Fone de Ouvido Sem Fio PRO5 airpods",
-  "tg | 2026-12-20 20:00 | Fone de Ouvido Sem Fio PRO5 airpods"
+  "tg | 2026-12-20 20:00 | Fone de Ouvido Sem Fio PRO5 airpods",
+  "ig | 2026-12-21 11:00 | Bicicleta Bike Criança 2 A 5 Anos",
+  "fb | 2026-12-21 11:00 | Bicicleta Bike Criança 2 A 5 Anos",
+  "tg | 2026-12-21 11:00 | Bicicleta Bike Criança 2 A 5 Anos"
  ],
  "publicados": [
   {
@@ -2992,6 +2995,31 @@
    "reel": "17959798476037635",
    "story": "18019179014968044",
    "facebook": "1507498331287604"
+  },
+  {
+   "numero": 109,
+   "chave": "2026-12-21 11:00 | Bicicleta Bike Criança 2 A 5 Anos",
+   "em": "2026-12-21T11:01:35.178607-03:00",
+   "produto": "Bicicleta Bike Criança 2 A 5 Anos",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/3g67FrVlfW",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820mg-mui1t8w9z9j409",
+   "preco": "R$ 199,90",
+   "item": {
+    "produto": "Bicicleta Bike Criança 2 A 5 Anos",
+    "loja": "Shopee",
+    "itemId": "23892803207",
+    "comissao": 19.99,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820mg-mui1t8w9z9j409",
+    "video": "",
+    "link": "https://s.shopee.com.br/3g67FrVlfW",
+    "link_tg": "https://s.shopee.com.br/60U229MkQK",
+    "preco": "R$ 199,90",
+    "texto": "🧡 <b>Bicicleta Bike Criança 2 A 5 Anos</b>\n\nBicicleta Bike Criança 2 A 5 Anos Aro 12 Nathor Infantil Rosa C/ Rodinha Menina e Menino\n\n💰 De <s>R$ 399,80</s> por <b>R$ 199,90</b> (-50%)\n⭐ 4,9 · +1 mil vendidos"
+   },
+   "reel": "18122665853611470",
+   "story": "18121206563137146",
+   "facebook": "984850184706537"
   }
  ]
 }
