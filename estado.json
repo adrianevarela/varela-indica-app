@@ -1,5 +1,5 @@
 {
- "contador": 111,
+ "contador": 112,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -333,7 +333,10 @@
   "tg | 2026-12-21 15:00 | Principia Kit Essencial GL-03 + CH",
   "ig | 2026-12-21 20:00 | Base Sabão Líquido Faz 20L – Kit",
   "fb | 2026-12-21 20:00 | Base Sabão Líquido Faz 20L – Kit",
-  "tg | 2026-12-21 20:00 | Base Sabão Líquido Faz 20L – Kit"
+  "tg | 2026-12-21 20:00 | Base Sabão Líquido Faz 20L – Kit",
+  "ig | 2026-12-22 11:00 | INOVA Fone De Ouvido Sem Fio",
+  "fb | 2026-12-22 11:00 | INOVA Fone De Ouvido Sem Fio",
+  "tg | 2026-12-22 11:00 | INOVA Fone De Ouvido Sem Fio"
  ],
  "publicados": [
   {
@@ -3076,6 +3079,31 @@
    "reel": "18186630355437073",
    "story": "18092480930309003",
    "facebook": "2612179695976420"
+  },
+  {
+   "numero": 112,
+   "chave": "2026-12-22 11:00 | INOVA Fone De Ouvido Sem Fio",
+   "em": "2026-12-22T11:01:40.785624-03:00",
+   "produto": "INOVA Fone De Ouvido Sem Fio",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/5VXn27GMLY",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ll-mrfqrbaqnmkl53",
+   "preco": "R$ 49,27",
+   "item": {
+    "produto": "INOVA Fone De Ouvido Sem Fio",
+    "loja": "Shopee",
+    "itemId": "22694294672",
+    "comissao": 2.96,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ll-mrfqrbaqnmkl53",
+    "video": "",
+    "link": "https://s.shopee.com.br/5VXn27GMLY",
+    "link_tg": "https://s.shopee.com.br/5frDEQFj0d",
+    "preco": "R$ 49,27",
+    "texto": "🧡 <b>INOVA Fone De Ouvido Sem Fio</b>\n\nINOVA Fone De Ouvido Sem Fio Bluetooth TWS 5 .3 Original Com Cancelamento De Ruído E Longa Duração De Bateria\n\n💰 De <s>R$ 158,94</s> por <b>R$ 49,27</b> (-69%)\n⭐ 4,9 · +3 mil vendidos"
+   },
+   "reel": "18089679764709469",
+   "story": "17962778532328838",
+   "facebook": "1757908862476653"
   }
  ]
 }
