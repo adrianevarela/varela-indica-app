@@ -1,5 +1,5 @@
 {
- "contador": 113,
+ "contador": 114,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -339,7 +339,10 @@
   "tg | 2026-12-22 11:00 | INOVA Fone De Ouvido Sem Fio",
   "fb | 2026-12-22 15:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
   "tg | 2026-12-22 15:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
-  "ig | 2026-12-22 15:00 | ROMANTIC CROWN Garrafa Térmica 800ml"
+  "ig | 2026-12-22 15:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
+  "ig | 2026-12-22 20:00 | Lustre Pendente Luminaria De Teto",
+  "fb | 2026-12-22 20:00 | Lustre Pendente Luminaria De Teto",
+  "tg | 2026-12-22 20:00 | Lustre Pendente Luminaria De Teto"
  ],
  "publicados": [
   {
@@ -3132,6 +3135,31 @@
    "facebook": "1182619817599139",
    "reel": "18105855476436730",
    "story": "18032293589927389"
+  },
+  {
+   "numero": 114,
+   "chave": "2026-12-22 20:00 | Lustre Pendente Luminaria De Teto",
+   "em": "2026-12-22T20:01:33.762511-03:00",
+   "produto": "Lustre Pendente Luminaria De Teto",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/2BHL43Dp1h",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m0-mri8vcm5o9on91",
+   "preco": "R$ 69,99",
+   "item": {
+    "produto": "Lustre Pendente Luminaria De Teto",
+    "loja": "Shopee",
+    "itemId": "58215693918",
+    "comissao": 4.9,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820m0-mri8vcm5o9on91",
+    "video": "",
+    "link": "https://s.shopee.com.br/2BHL43Dp1h",
+    "link_tg": "https://s.shopee.com.br/8fUonzpUQX",
+    "preco": "R$ 69,99",
+    "texto": "🧡 <b>Lustre Pendente Luminaria De Teto</b>\n\nLustre Pendente Luminaria De Teto Led Moderna Quadrada Quarto Dourado Sala Corredor Mesa Jantar 22w 127/220v\n\n💰 De <s>R$ 179,46</s> por <b>R$ 69,99</b> (-61%)\n⭐ 4,8 · +2 mil vendidos"
+   },
+   "reel": "18119390083843302",
+   "story": "17920715907658001",
+   "facebook": "1134966582871562"
   }
  ]
 }
