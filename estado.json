@@ -1,5 +1,5 @@
 {
- "contador": 116,
+ "contador": 117,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -348,7 +348,10 @@
   "tg | 2026-12-23 11:00 | Caneta de Sobrancelha Fio a Fio 4",
   "ig | 2026-12-23 15:00 | Kit 2 Saco Lavar Tenis Sapato",
   "fb | 2026-12-23 15:00 | Kit 2 Saco Lavar Tenis Sapato",
-  "tg | 2026-12-23 15:00 | Kit 2 Saco Lavar Tenis Sapato"
+  "tg | 2026-12-23 15:00 | Kit 2 Saco Lavar Tenis Sapato",
+  "ig | 2026-12-23 20:00 | Kit Waxy Whey 900g + BCAA 4,5g 100g",
+  "fb | 2026-12-23 20:00 | Kit Waxy Whey 900g + BCAA 4,5g 100g",
+  "tg | 2026-12-23 20:00 | Kit Waxy Whey 900g + BCAA 4,5g 100g"
  ],
  "publicados": [
   {
@@ -3216,6 +3219,31 @@
    "reel": "18147658954619022",
    "story": "18117555398235425",
    "facebook": "40840208305626025"
+  },
+  {
+   "numero": 117,
+   "chave": "2026-12-23 20:00 | Kit Waxy Whey 900g + BCAA 4,5g 100g",
+   "em": "2026-12-23T20:01:41.049259-03:00",
+   "produto": "Kit Waxy Whey 900g + BCAA 4,5g 100g",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/3VmkFO9Wuw",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m0-mldo0o8xvsp0f8",
+   "preco": "R$ 79,90",
+   "item": {
+    "produto": "Kit Waxy Whey 900g + BCAA 4,5g 100g",
+    "loja": "Shopee",
+    "itemId": "23199363095",
+    "comissao": 10.39,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820m0-mldo0o8xvsp0f8",
+    "video": "",
+    "link": "https://s.shopee.com.br/3VmkFO9Wuw",
+    "link_tg": "https://s.shopee.com.br/6AnVQI3mDi",
+    "preco": "R$ 79,90",
+    "texto": "🧡 <b>Kit Waxy Whey 900g + BCAA 4,5g 100g</b>\n\nKit Waxy Whey 900g + BCAA 4,5g 100g + Power Creatina 100g + Coqueteleira 600ml - Bodybuilders\n\n💰 De <s>R$ 128,87</s> por <b>R$ 79,90</b> (-38%)\n⭐ 4,8 · +2 mil vendidos"
+   },
+   "reel": "18123574651790041",
+   "story": "18141799381709060",
+   "facebook": "2177811279512092"
   }
  ]
 }
