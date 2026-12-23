@@ -1,5 +1,5 @@
 {
- "contador": 114,
+ "contador": 115,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -342,7 +342,10 @@
   "ig | 2026-12-22 15:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
   "ig | 2026-12-22 20:00 | Lustre Pendente Luminaria De Teto",
   "fb | 2026-12-22 20:00 | Lustre Pendente Luminaria De Teto",
-  "tg | 2026-12-22 20:00 | Lustre Pendente Luminaria De Teto"
+  "tg | 2026-12-22 20:00 | Lustre Pendente Luminaria De Teto",
+  "ig | 2026-12-23 11:00 | Caneta de Sobrancelha Fio a Fio 4",
+  "fb | 2026-12-23 11:00 | Caneta de Sobrancelha Fio a Fio 4",
+  "tg | 2026-12-23 11:00 | Caneta de Sobrancelha Fio a Fio 4"
  ],
  "publicados": [
   {
@@ -3160,6 +3163,31 @@
    "reel": "18119390083843302",
    "story": "17920715907658001",
    "facebook": "1134966582871562"
+  },
+  {
+   "numero": 115,
+   "chave": "2026-12-23 11:00 | Caneta de Sobrancelha Fio a Fio 4",
+   "em": "2026-12-23T11:01:56.739414-03:00",
+   "produto": "Caneta de Sobrancelha Fio a Fio 4",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/70McPmWGpz",
+   "foto": "https://cf.shopee.com.br/file/br-11134211-820l8-ms8njpxdznrb76",
+   "preco": "R$ 17,98",
+   "item": {
+    "produto": "Caneta de Sobrancelha Fio a Fio 4",
+    "loja": "Shopee",
+    "itemId": "23698311645",
+    "comissao": 1.98,
+    "foto": "https://cf.shopee.com.br/file/br-11134211-820l8-ms8njpxdznrb76",
+    "video": "",
+    "link": "https://s.shopee.com.br/70McPmWGpz",
+    "link_tg": "https://s.shopee.com.br/6L6vcYYoBv",
+    "preco": "R$ 17,98",
+    "texto": "🧡 <b>Caneta de Sobrancelha Fio a Fio 4</b>\n\nCaneta de Sobrancelha Fio a Fio 4 Pontas maquiagem À Prova D&#x27;Água Preenche Falhas Natural Maquiagem\n\n💰 De <s>R$ 89,90</s> por <b>R$ 17,98</b> (-80%)\n⭐ 4,7 · +11 mil vendidos"
+   },
+   "reel": "17959930956343749",
+   "story": "17997702630118438",
+   "facebook": "1487621476170544"
   }
  ]
 }
