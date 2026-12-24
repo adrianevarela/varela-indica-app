@@ -1,5 +1,5 @@
 {
- "contador": 117,
+ "contador": 118,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -351,7 +351,10 @@
   "tg | 2026-12-23 15:00 | Kit 2 Saco Lavar Tenis Sapato",
   "ig | 2026-12-23 20:00 | Kit Waxy Whey 900g + BCAA 4,5g 100g",
   "fb | 2026-12-23 20:00 | Kit Waxy Whey 900g + BCAA 4,5g 100g",
-  "tg | 2026-12-23 20:00 | Kit Waxy Whey 900g + BCAA 4,5g 100g"
+  "tg | 2026-12-23 20:00 | Kit Waxy Whey 900g + BCAA 4,5g 100g",
+  "ig | 2026-12-24 11:00 | ROMANTIC CROWN Copo Térmico Inox",
+  "fb | 2026-12-24 11:00 | ROMANTIC CROWN Copo Térmico Inox",
+  "tg | 2026-12-24 11:00 | ROMANTIC CROWN Copo Térmico Inox"
  ],
  "publicados": [
   {
@@ -3244,6 +3247,31 @@
    "reel": "18123574651790041",
    "story": "18141799381709060",
    "facebook": "2177811279512092"
+  },
+  {
+   "numero": 118,
+   "chave": "2026-12-24 11:00 | ROMANTIC CROWN Copo Térmico Inox",
+   "em": "2026-12-24T11:01:36.223817-03:00",
+   "produto": "ROMANTIC CROWN Copo Térmico Inox",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/2BHOFmtVdn",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820mc-msz051f1n4lg47",
+   "preco": "R$ 59,99",
+   "item": {
+    "produto": "ROMANTIC CROWN Copo Térmico Inox",
+    "loja": "Shopee",
+    "itemId": "43133655210",
+    "comissao": 4.8,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820mc-msz051f1n4lg47",
+    "video": "",
+    "link": "https://s.shopee.com.br/2BHOFmtVdn",
+    "link_tg": "https://s.shopee.com.br/9AR8aeTCkT",
+    "preco": "R$ 59,99",
+    "texto": "🧡 <b>ROMANTIC CROWN Copo Térmico Inox</b>\n\nROMANTIC CROWN Copo Térmico Inox 1200ml com Bico Flip e Alça Garrafa Térmica para Viagem e Carro\n\n💰 De <s>R$ 99,98</s> por <b>R$ 59,99</b> (-40%)\n⭐ 5,0 · +1 mil vendidos"
+   },
+   "reel": "18124324552788395",
+   "story": "18441982087148884",
+   "facebook": "2636874813478716"
   }
  ]
 }
