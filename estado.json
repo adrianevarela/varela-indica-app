@@ -1,5 +1,5 @@
 {
- "contador": 118,
+ "contador": 119,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -354,7 +354,10 @@
   "tg | 2026-12-23 20:00 | Kit Waxy Whey 900g + BCAA 4,5g 100g",
   "ig | 2026-12-24 11:00 | ROMANTIC CROWN Copo Térmico Inox",
   "fb | 2026-12-24 11:00 | ROMANTIC CROWN Copo Térmico Inox",
-  "tg | 2026-12-24 11:00 | ROMANTIC CROWN Copo Térmico Inox"
+  "tg | 2026-12-24 11:00 | ROMANTIC CROWN Copo Térmico Inox",
+  "ig | 2026-12-24 15:00 | Tapete Peludo, Felpudo De Sala",
+  "fb | 2026-12-24 15:00 | Tapete Peludo, Felpudo De Sala",
+  "tg | 2026-12-24 15:00 | Tapete Peludo, Felpudo De Sala"
  ],
  "publicados": [
   {
@@ -3272,6 +3275,31 @@
    "reel": "18124324552788395",
    "story": "18441982087148884",
    "facebook": "2636874813478716"
+  },
+  {
+   "numero": 119,
+   "chave": "2026-12-24 15:00 | Tapete Peludo, Felpudo De Sala",
+   "em": "2026-12-24T15:01:39.413805-03:00",
+   "produto": "Tapete Peludo, Felpudo De Sala",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/2VuEeQj2t2",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ln-mui8rm4lju2r41",
+   "preco": "R$ 36,90",
+   "item": {
+    "produto": "Tapete Peludo, Felpudo De Sala",
+    "loja": "Shopee",
+    "itemId": "11249524489",
+    "comissao": 4.8,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ln-mui8rm4lju2r41",
+    "video": "",
+    "link": "https://s.shopee.com.br/2VuEeQj2t2",
+    "link_tg": "https://s.shopee.com.br/4B2SdUcHwQ",
+    "preco": "R$ 36,90",
+    "texto": "🧡 <b>Tapete Peludo, Felpudo De Sala</b>\n\nTapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0,60 / 2,00 X 0,60 / 1,00 X 1,50 / 2,00 X 1,50 / 2,00 X 2,50\n\n💰 De <s>R$ 72,35</s> por <b>R$ 36,90</b> (-49%)\n⭐ 4,8 · +6 mil vendidos"
+   },
+   "reel": "18108465986532622",
+   "story": "18122662637114043",
+   "facebook": "1953726542674562"
   }
  ]
 }
