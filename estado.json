@@ -1,5 +1,5 @@
 {
- "contador": 122,
+ "contador": 123,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -366,7 +366,10 @@
   "tg | 2026-12-25 11:00 | Pula Pula Cama Elástica Infantil",
   "ig | 2026-12-25 15:00 | Renova Granito Mármore Realça Cor",
   "fb | 2026-12-25 15:00 | Renova Granito Mármore Realça Cor",
-  "tg | 2026-12-25 15:00 | Renova Granito Mármore Realça Cor"
+  "tg | 2026-12-25 15:00 | Renova Granito Mármore Realça Cor",
+  "ig | 2026-12-25 20:00 | Fritadeira Air Fryer Itatiaia 3,5",
+  "fb | 2026-12-25 20:00 | Fritadeira Air Fryer Itatiaia 3,5",
+  "tg | 2026-12-25 20:00 | Fritadeira Air Fryer Itatiaia 3,5"
  ],
  "publicados": [
   {
@@ -3384,6 +3387,31 @@
    "reel": "18111289982201366",
    "story": "18087676481414370",
    "facebook": "1533009612046970"
+  },
+  {
+   "numero": 123,
+   "chave": "2026-12-25 20:00 | Fritadeira Air Fryer Itatiaia 3,5",
+   "em": "2026-12-25T20:01:32.039784-03:00",
+   "produto": "Fritadeira Air Fryer Itatiaia 3,5",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/1gL9Fnv7bK",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
+   "preco": "R$ 179,87",
+   "item": {
+    "produto": "Fritadeira Air Fryer Itatiaia 3,5",
+    "loja": "Shopee",
+    "itemId": "57205646686",
+    "comissao": 12.59,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
+    "video": "",
+    "link": "https://s.shopee.com.br/1gL9Fnv7bK",
+    "link_tg": "https://s.shopee.com.br/qm2GH2cnA",
+    "preco": "R$ 179,87",
+    "texto": "🧡 <b>Fritadeira Air Fryer Itatiaia 3,5</b>\n\nFritadeira Air Fryer Itatiaia 3,5 Litros 127V Sem Óleo\n\n💰 De <s>R$ 227,68</s> por <b>R$ 179,87</b> (-21%)\n⭐ 4,9 · +3 mil vendidos"
+   },
+   "reel": "18207714208388571",
+   "story": "18134830432854610",
+   "facebook": "2351684705675193"
   }
  ]
 }
