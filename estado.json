@@ -1,5 +1,5 @@
 {
- "contador": 121,
+ "contador": 122,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -363,7 +363,10 @@
   "tg | 2026-12-24 20:00 | Kit Toalhas de Banho Estampada",
   "ig | 2026-12-25 11:00 | Pula Pula Cama Elástica Infantil",
   "fb | 2026-12-25 11:00 | Pula Pula Cama Elástica Infantil",
-  "tg | 2026-12-25 11:00 | Pula Pula Cama Elástica Infantil"
+  "tg | 2026-12-25 11:00 | Pula Pula Cama Elástica Infantil",
+  "ig | 2026-12-25 15:00 | Renova Granito Mármore Realça Cor",
+  "fb | 2026-12-25 15:00 | Renova Granito Mármore Realça Cor",
+  "tg | 2026-12-25 15:00 | Renova Granito Mármore Realça Cor"
  ],
  "publicados": [
   {
@@ -3356,6 +3359,31 @@
    "reel": "17872386393679899",
    "story": "18118844360241204",
    "facebook": "1796130411450295"
+  },
+  {
+   "numero": 122,
+   "chave": "2026-12-25 15:00 | Renova Granito Mármore Realça Cor",
+   "em": "2026-12-25T15:01:33.995244-03:00",
+   "produto": "Renova Granito Mármore Realça Cor",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/2gDgRd8pv9",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-824g0-mpsaf9c4hjb4c5",
+   "preco": "R$ 23,90",
+   "item": {
+    "produto": "Renova Granito Mármore Realça Cor",
+    "loja": "Shopee",
+    "itemId": "58212982407",
+    "comissao": 3.11,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-824g0-mpsaf9c4hjb4c5",
+    "video": "",
+    "link": "https://s.shopee.com.br/2gDgRd8pv9",
+    "link_tg": "https://s.shopee.com.br/8Ks3C2rfBE",
+    "preco": "R$ 23,90",
+    "texto": "🧡 <b>Renova Granito Mármore Realça Cor</b>\n\nRenova Granito Mármore Realça Cor Imediato Rock Star Revitalizador\n\n💰 De <s>R$ 39,83</s> por <b>R$ 23,90</b> (-40%)\n⭐ 4,8 · +4 mil vendidos"
+   },
+   "reel": "18111289982201366",
+   "story": "18087676481414370",
+   "facebook": "1533009612046970"
   }
  ]
 }
