@@ -1,5 +1,5 @@
 {
- "contador": 120,
+ "contador": 121,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -360,7 +360,10 @@
   "tg | 2026-12-24 15:00 | Tapete Peludo, Felpudo De Sala",
   "ig | 2026-12-24 20:00 | Kit Toalhas de Banho Estampada",
   "fb | 2026-12-24 20:00 | Kit Toalhas de Banho Estampada",
-  "tg | 2026-12-24 20:00 | Kit Toalhas de Banho Estampada"
+  "tg | 2026-12-24 20:00 | Kit Toalhas de Banho Estampada",
+  "ig | 2026-12-25 11:00 | Pula Pula Cama Elástica Infantil",
+  "fb | 2026-12-25 11:00 | Pula Pula Cama Elástica Infantil",
+  "tg | 2026-12-25 11:00 | Pula Pula Cama Elástica Infantil"
  ],
  "publicados": [
   {
@@ -3328,6 +3331,31 @@
    "reel": "18192806788413122",
    "story": "17987757993131016",
    "facebook": "1037848905488499"
+  },
+  {
+   "numero": 121,
+   "chave": "2026-12-25 11:00 | Pula Pula Cama Elástica Infantil",
+   "em": "2026-12-25T11:01:44.811121-03:00",
+   "produto": "Pula Pula Cama Elástica Infantil",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/5qAiDQX89V",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg40yi2rfmrr36",
+   "preco": "R$ 299,00",
+   "item": {
+    "produto": "Pula Pula Cama Elástica Infantil",
+    "loja": "Shopee",
+    "itemId": "23499041286",
+    "comissao": 35.88,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg40yi2rfmrr36",
+    "video": "",
+    "link": "https://s.shopee.com.br/5qAiDQX89V",
+    "link_tg": "https://s.shopee.com.br/8VBTOKMdRC",
+    "preco": "R$ 299,00",
+    "texto": "🧡 <b>Pula Pula Cama Elástica Infantil</b>\n\nPula Pula Cama Elástica Infantil Trampolim Playground Desmontável Eloria 1,20 altura X 1,40 largura x 1,40 diâmetro\n\n💰 De <s>R$ 398,67</s> por <b>R$ 299,00</b> (-25%)\n⭐ 4,9 · +1 mil vendidos"
+   },
+   "reel": "17872386393679899",
+   "story": "18118844360241204",
+   "facebook": "1796130411450295"
   }
  ]
 }
