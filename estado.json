@@ -1,5 +1,5 @@
 {
- "contador": 123,
+ "contador": 124,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -369,7 +369,9 @@
   "tg | 2026-12-25 15:00 | Renova Granito Mármore Realça Cor",
   "ig | 2026-12-25 20:00 | Fritadeira Air Fryer Itatiaia 3,5",
   "fb | 2026-12-25 20:00 | Fritadeira Air Fryer Itatiaia 3,5",
-  "tg | 2026-12-25 20:00 | Fritadeira Air Fryer Itatiaia 3,5"
+  "tg | 2026-12-25 20:00 | Fritadeira Air Fryer Itatiaia 3,5",
+  "ig | 2026-12-26 11:00 | Watersy Garrafa Térmica Portátil",
+  "fb | 2026-12-26 11:00 | Watersy Garrafa Térmica Portátil"
  ],
  "publicados": [
   {
@@ -3412,6 +3414,31 @@
    "reel": "18207714208388571",
    "story": "18134830432854610",
    "facebook": "2351684705675193"
+  },
+  {
+   "numero": 124,
+   "chave": "2026-12-26 11:00 | Watersy Garrafa Térmica Portátil",
+   "em": "2026-12-26T11:01:34.504718-03:00",
+   "produto": "Watersy Garrafa Térmica Portátil",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/5frJc22FoR",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lg-mvbay00lsiyq90",
+   "preco": "R$ 28,89",
+   "item": {
+    "produto": "Watersy Garrafa Térmica Portátil",
+    "loja": "Shopee",
+    "itemId": "58251693883",
+    "comissao": 3.76,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lg-mvbay00lsiyq90",
+    "video": "",
+    "link": "https://s.shopee.com.br/5frJc22FoR",
+    "link_tg": "https://s.shopee.com.br/5VXtPj3ETU",
+    "preco": "R$ 28,89",
+    "texto": "🧡 <b>Watersy Garrafa Térmica Portátil</b>\n\nWatersy Garrafa Térmica Portátil 532ml Aço Inox Sem BPA Presente para Viagem Trabalho\n\n💰 De <s>R$ 65,66</s> por <b>R$ 28,89</b> (-56%)\n⭐ 5,0 · +4 mil vendidos"
+   },
+   "reel": "18108328622374482",
+   "story": "18123422086792912",
+   "facebook": "1734493994861099"
   }
  ]
 }
