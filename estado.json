@@ -1,5 +1,5 @@
 {
- "contador": 125,
+ "contador": 126,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -375,7 +375,10 @@
   "tg | 2026-12-26 11:00 | Watersy Garrafa Térmica Portátil",
   "ig | 2026-12-26 15:00 | Kit Renovadores Gota de Colágeno",
   "fb | 2026-12-26 15:00 | Kit Renovadores Gota de Colágeno",
-  "tg | 2026-12-26 15:00 | Kit Renovadores Gota de Colágeno"
+  "tg | 2026-12-26 15:00 | Kit Renovadores Gota de Colágeno",
+  "ig | 2026-12-26 20:00 | Carregador de carro retrátil com luz",
+  "fb | 2026-12-26 20:00 | Carregador de carro retrátil com luz",
+  "tg | 2026-12-26 20:00 | Carregador de carro retrátil com luz"
  ],
  "publicados": [
   {
@@ -3468,6 +3471,31 @@
    "reel": "18025723805958264",
    "story": "18126447025981629",
    "facebook": "2692613957827878"
+  },
+  {
+   "numero": 126,
+   "chave": "2026-12-26 20:00 | Carregador de carro retrátil com luz",
+   "em": "2026-12-26T20:01:31.080695-03:00",
+   "produto": "Carregador de carro retrátil com luz",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/7KzXb6Zv4F",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
+   "preco": "R$ 39,88",
+   "item": {
+    "produto": "Carregador de carro retrátil com luz",
+    "loja": "Shopee",
+    "itemId": "20999580796",
+    "comissao": 4.79,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdmsrbntex15d7",
+    "video": "",
+    "link": "https://s.shopee.com.br/7KzXb6Zv4F",
+    "link_tg": "https://s.shopee.com.br/A00Im0PhOR",
+    "preco": "R$ 39,88",
+    "texto": "🧡 <b>Carregador de carro retrátil com luz</b>\n\nCarregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android\n\n💰 De <s>R$ 132,93</s> por <b>R$ 39,88</b> (-70%)\n⭐ 4,9 · +3 mil vendidos"
+   },
+   "reel": "17993943134878449",
+   "story": "18005886309030735",
+   "facebook": "1158048533785625"
   }
  ]
 }
