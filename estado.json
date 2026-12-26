@@ -1,5 +1,5 @@
 {
- "contador": 124,
+ "contador": 125,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -371,7 +371,11 @@
   "fb | 2026-12-25 20:00 | Fritadeira Air Fryer Itatiaia 3,5",
   "tg | 2026-12-25 20:00 | Fritadeira Air Fryer Itatiaia 3,5",
   "ig | 2026-12-26 11:00 | Watersy Garrafa Térmica Portátil",
-  "fb | 2026-12-26 11:00 | Watersy Garrafa Térmica Portátil"
+  "fb | 2026-12-26 11:00 | Watersy Garrafa Térmica Portátil",
+  "tg | 2026-12-26 11:00 | Watersy Garrafa Térmica Portátil",
+  "ig | 2026-12-26 15:00 | Kit Renovadores Gota de Colágeno",
+  "fb | 2026-12-26 15:00 | Kit Renovadores Gota de Colágeno",
+  "tg | 2026-12-26 15:00 | Kit Renovadores Gota de Colágeno"
  ],
  "publicados": [
   {
@@ -3439,6 +3443,31 @@
    "reel": "18108328622374482",
    "story": "18123422086792912",
    "facebook": "1734493994861099"
+  },
+  {
+   "numero": 125,
+   "chave": "2026-12-26 15:00 | Kit Renovadores Gota de Colágeno",
+   "em": "2026-12-26T15:01:35.520591-03:00",
+   "produto": "Kit Renovadores Gota de Colágeno",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/AAJiyJ2ir7",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lc-mume7ufalreo72",
+   "preco": "R$ 99,90",
+   "item": {
+    "produto": "Kit Renovadores Gota de Colágeno",
+    "loja": "Shopee",
+    "itemId": "58262387632",
+    "comissao": 20.98,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lc-mume7ufalreo72",
+    "video": "",
+    "link": "https://s.shopee.com.br/AAJiyJ2ir7",
+    "link_tg": "https://s.shopee.com.br/20y1FIYIG8",
+    "preco": "R$ 99,90",
+    "texto": "🧡 <b>Kit Renovadores Gota de Colágeno</b>\n\nKit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi\n\n💰 De <s>R$ 124,88</s> por <b>R$ 99,90</b> (-20%)\n⭐ 4,9 · +8 mil vendidos"
+   },
+   "reel": "18025723805958264",
+   "story": "18126447025981629",
+   "facebook": "2692613957827878"
   }
  ]
 }
