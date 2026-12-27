@@ -150,7 +150,7 @@
     <label>Preço agora (R$) *<input name="preco" required inputmode="decimal" placeholder="49,90"></label>
     <label>Preço antes (R$) — opcional<input name="antes" inputmode="decimal" placeholder="89,90"></label>
     <label>Link da foto — opcional<input name="foto" type="url" placeholder="https://...jpg"></label>
-    <label>Loja<select name="loja"><option>Shein</option><option>Mercado Livre</option><option>Amazon</option><option>Shopee</option><option>Outra</option></select></label>
+    <label>Loja<select name="loja"><option>Shein</option><option>Mercado Livre</option><option>Amazon</option><option>Outra</option></select></label>
     <label>Horário<select name="quando" id="sel-add-horario"></select></label>
     <div class="linha-botoes"><button class="btn2" value="cancelar" formnovalidate>Cancelar</button><button class="btn-add" value="ok" style="margin:0">Adicionar</button></div>
   </form></dialog>  <section id="aba-ganhos" hidden>
@@ -188,7 +188,7 @@ function linha(p, extra) {
   const d = desconto(p.texto);
   return `<a class="item ${extra.cls || ""}" href="${esc(p.link)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">
     ${p.foto ? `<img src="${esc(p.foto)}" alt="" loading="lazy">` : "<span></span>"}
-    <div><div class="nome">${esc(p.produto)}<span class="tag">${esc(p.loja || "Mercado Livre")}</span></div>
+    <div><div class="nome">${esc(p.produto)}${/shopee/i.test(p.loja || "") ? "" : `<span class="tag">${esc(p.loja || "Mercado Livre")}</span>`}</div>
       <div class="meta">${extra.meta}</div></div>
     <div class="dir"><div class="preco">${esc(p.preco || "")}</div>
       ${d ? `<div class="meta">-${d}%</div>` : ""}
@@ -205,7 +205,7 @@ function cartaoPost(p, m, feitos) {
   return `<div class="post">
     <img class="capa" src="${esc(m.capa || p.foto || it.foto || "")}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
     <div><div class="nome">nº ${p.numero} · ${esc(p.produto)}</div>
-      <div class="meta">${fmt(new Date(p.em))} · ${esc(p.preco || "")} <span class="tag">${esc(p.loja || "Mercado Livre")}</span></div>
+      <div class="meta">${fmt(new Date(p.em))} · ${esc(p.preco || "")} ${/shopee/i.test(p.loja || "") ? "" : `<span class="tag">${esc(p.loja || "Mercado Livre")}</span>`}</div>
       <div class="icones">${icone(p.reel, "Reels")}${icone(p.story, "Story")}${icone(p.facebook, "Facebook")}${icone(tg, "Telegram")}</div>
       ${m.apagado ? `<div class="meta">🗑️ Post apagado no Instagram.</div>` : nums ? `<div class="nums">${nums}</div>` : `<div class="meta">Métricas aparecem algumas horas depois do post.</div>`}
       ${m.story ? `<div class="meta">Story: ${num(m.story.alcance)} pessoas alcançadas · ${num(m.story.respostas)} respostas</div>` : ""}
@@ -229,9 +229,9 @@ function calendario(fila, publicados, agora) {
     for (const d of dias) {
       const k = `${chaveDiaP(d)} ${String(hora).padStart(2, "0")}:00`, s = porHorario[k];
       const t = new Date(k.replace(" ", "T") + ":00-03:00"), passou = t < agora;
-      const urgente = !passou && t - agora < 2 * 864e5;  // a Shopee preenche 3 dias a frente: vazio so preocupa se for logo
+      const urgente = !passou && t - agora < 2 * 864e5;  // o robô preenche 3 dias a frente: vazio so preocupa se for logo
       h += s ? `<div class="slot" title="${esc(s.nome)}">${s.foto ? `<img src="${esc(s.foto)}" alt="" loading="lazy">` : esc(s.nome.slice(0, 10))}${s.ok ? `<span class="ok">✓</span>` : ""}</div>`
-             : `<div class="slot ${urgente ? "vazio-slot" : ""}" title="${urgente ? "Horário vazio" : passou ? "" : "A Shopee preenche mais perto do dia"}">${urgente ? "vazio" : passou ? "" : "·"}</div>`;
+             : `<div class="slot ${urgente ? "vazio-slot" : ""}" title="${urgente ? "Horário vazio" : passou ? "" : "O robô preenche mais perto do dia"}">${urgente ? "vazio" : passou ? "" : "·"}</div>`;
     }
   }
   return h;
@@ -277,7 +277,7 @@ async function carregar() {
   // alertas
   const ultimo = proximos.length ? quando(proximos[proximos.length - 1].quando) : null;
   const diasFila = ultimo ? Math.max(0, Math.round((ultimo - agora) / 864e5 * 10) / 10) : 0;
-  if (!proximos.length || diasFila < 1) alertas.push("⚠️ A fila está acabando. Confira se o robô da Shopee rodou às 6h.");
+  if (!proximos.length || diasFila < 1) alertas.push("⚠️ A fila está acabando. Confira se o robô rodou às 6h.");
   postados.filter(p => new Date(p.em) > agora - 864e5 && (!p.reel || !p.facebook))
     .forEach(p => alertas.push(`⚠️ O post nº ${p.numero} (${esc(p.produto)}) não saiu ${!p.reel ? "no Instagram" : "no Facebook"}.`));
   document.getElementById("alertas").innerHTML = alertas.map(a => `<div class="alerta">${a}</div>`).join("");
@@ -347,7 +347,7 @@ async function carregar() {
       <button onclick='pular(${k})'>⏭ Pular</button>
       <button onclick='trocarHorario(${k})'>🕐 Trocar horário</button>
       <button onclick='postarAgora(${k})'>🚀 Postar agora</button></div></div>`;
-  }).join("") || `<div class="vazio">Fila vazia — o robô da Shopee preenche às 6h.</div>`;
+  }).join("") || `<div class="vazio">Fila vazia — o robô do robô preenche às 6h.</div>`;
 
   document.getElementById("postados").innerHTML = postados.slice(0, 30).map(p => cartaoPost(
     Object.assign({}, p, { foto: p.foto || (p.item || {}).foto }), mp[p.numero] || {}, feitos)).join("")
@@ -413,7 +413,7 @@ function horariosVazios(itens, incluir) {
 const opcoes = l => l.map(k => `<option value="${k}">${fmt(quando(k))}</option>`).join("");
 
 async function pular(chave) {
-  if (!confirm(`Tirar "${chave[1]}" da fila? O robô da Shopee coloca outro produto nesse horário às 6h.`)) return;
+  if (!confirm(`Tirar "${chave[1]}" da fila? O robô coloca outro produto nesse horário às 6h.`)) return;
   try { const { sha, itens } = await lerFila(); const i = achar(itens, chave); if (i < 0) throw new Error("o produto já saiu da fila");
     itens.splice(i, 1); await salvarFila(itens, sha, `Pula ${chave[1]}`); msg("⏭ Produto tirado da fila.");
   } catch (e) { msg("❌ " + e.message); }
@@ -511,7 +511,7 @@ async function abrirGanhos(senha, lembrar) {
   erro.textContent = "Abrindo…";
   let pacote;
   try { pacote = await fetch("ganhos.enc.json?t=" + Date.now()).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }); }
-  catch (e) { erro.textContent = "Os ganhos ainda não foram gerados. Rode o robô \"Atualizar ganhos da Shopee\" no GitHub."; return; }
+  catch (e) { erro.textContent = "Os ganhos ainda não foram gerados. Rode o robô \"Atualizar ganhos\" no GitHub."; return; }
   let dados;
   try { dados = await decifrar(pacote, senha); }
   catch (e) { erro.textContent = "Senha incorreta."; guardar.salvar(CHAVE_SENHA, null); return; }
@@ -580,7 +580,7 @@ function desenharGanhos(caixa, dados) {
   pubs.forEach(x => { const h = +((x.p.chave || "").split(" ")[1] || "0").slice(0, 2); if (h in porHoraG) porHoraG[h] += x.v; });
   const maxHG = Math.max(0.01, ...Object.values(porHoraG));
   caixa.innerHTML = `
-    <div class="topo-ganhos"><div class="meta">Dados da Shopee · atualizado ${fmt(new Date(dados.gerado))} · últimos ${dados.dias} dias</div>
+    <div class="topo-ganhos"><div class="meta">Dados de afiliada · atualizado ${fmt(new Date(dados.gerado))} · últimos ${dados.dias} dias</div>
       <button class="btn-sair" onclick="sair()">🔒 Fechar</button></div>
     <div class="kpis">
       ${[[R$(soma(validas.filter(c => chaveDia(c.quando) === hoje))), "ganhos hoje"],
@@ -592,7 +592,7 @@ function desenharGanhos(caixa, dados) {
         .map(([v, t]) => `<div class="kpi"><b>${v}</b><span>${t}</span></div>`).join("")}
     </div>
     <h2>💳 Situação das comissões (90 dias)</h2>
-    <p class="meta" style="margin-top:-6px">Pendente = aguardando o cliente receber · Concluída = confirmada pela Shopee · Cancelada = não será paga</p>
+    <p class="meta" style="margin-top:-6px">Pendente = aguardando o cliente receber · Concluída = confirmada pela loja · Cancelada = não será paga</p>
     <div class="status">
       <div class="cartao st-pend"><b>${R$(porSit.pend)}</b><span>⏳ Pendente<br>${qtdSit.pend} pedidos</span></div>
       <div class="cartao st-ok"><b>${R$(porSit.ok)}</b><span>✅ Concluída<br>${qtdSit.ok} pedidos</span></div>
@@ -601,7 +601,7 @@ function desenharGanhos(caixa, dados) {
     <h2>📈 Ganhos por dia (30 dias)</h2>
     <div class="cartao grafico" id="grafico"></div>
     <h2>🎬 Ganho por post</h2>
-    <p class="meta" style="margin-top:-6px">Vendas do produto em até 14 dias depois do post (produtos da Shopee).</p>
+    <p class="meta" style="margin-top:-6px">Vendas do produto em até 14 dias depois do post.</p>
     <div class="lista">${porPost.map((x, i) => `<div class="item">
         ${x.p.foto ? `<img src="${esc(x.p.foto)}" alt="" loading="lazy">` : "<span></span>"}
         <div><div class="nome">${i + 1}. nº ${x.p.numero} · ${esc(x.p.produto)}</div>
@@ -620,7 +620,7 @@ function desenharGanhos(caixa, dados) {
         <div class="trilho"><i style="width:${Math.max(2, v / maxCat * 100)}%"></i></div></div>`).join("") || `<div class="vazio">—</div>`}</div>
     <h2>📣 De onde vieram as vendas</h2>
     <div class="status">${canais.map(([k, c]) => `<div class="cartao"><b>${R$(c.v)}</b><span>${esc(NOME_CANAL[k] || k)} · ${c.n} pedido${c.n === 1 ? "" : "s"}</span></div>`).join("") || `<div class="vazio">—</div>`}</div>
-    <p class="meta">Clientes: ${cliente.novos || 0} novos na Shopee · ${cliente.recorrentes || 0} que já compravam.</p>
+    <p class="meta">Clientes: ${cliente.novos || 0} novos na loja · ${cliente.recorrentes || 0} que já compravam.</p>
     <h2>🧾 Últimos pedidos</h2>
     <div class="lista">${conv.slice(0, 20).map(c => { const i = c.itens[0] || {}; return `<div class="item">
         ${i.foto ? `<img src="${esc(i.foto)}" alt="" loading="lazy">` : "<span></span>"}

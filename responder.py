@@ -17,7 +17,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta
 
-from postar import API_HOST, API_VER, BRASILIA, ESTADO, FB_PAGE, IG_ID, PASTA, TOKEN, ler_json, log, salvar_json
+from postar import API_HOST, API_VER, BRASILIA, ESTADO, FB_PAGE, IG_ID, PASTA, TOKEN, SITE, ler_json, log, salvar_json, sem_loja
 
 RESPOSTAS = os.path.join(PASTA, "respostas.json")
 DIAS = 7  # a Meta so deixa responder no privado ate 7 dias depois do comentario
@@ -58,7 +58,12 @@ def graph(metodo, caminho, dados=None, **params):
 
 
 def mandar_direct(comentario_id, post, item):
-    texto = (f"Oii! 💖 Aqui está o link do {post['produto']}:\n{item.get('link_dm') or post['link']}\n\n"
+    link = item.get("link_dm") or post["link"]
+    if "shopee" in link.lower():  # o endereco mostraria o nome da loja: manda para o produto na pagina da bio
+        if not SITE:
+            raise RuntimeError("falta SITE_URL para mandar o link sem o nome da loja")
+        link = f"{SITE}#p{post['numero']}"
+    texto = (f"Oii! 💖 Aqui está o link do {sem_loja(post['produto']).strip()}:\n{link}\n\n"
              f"⚠️ Preço pode mudar a qualquer momento. Qualquer dúvida é só chamar! ✨")
     graph("POST", f"{FB_PAGE}/messages", {"recipient": {"comment_id": comentario_id}, "message": {"text": texto}})
 

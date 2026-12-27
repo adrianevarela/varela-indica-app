@@ -77,6 +77,16 @@ def sem_html(texto):
     return html.unescape(re.sub(r"<[^>]+>", "", texto)).strip()
 
 
+def sem_loja(texto):
+    """O nome da Shopee nao pode ser publicado: tira dos textos (enderecos de links ficam intactos)."""
+    return re.sub(r"(?i)(?:(?<=\s)(?:d[aeo]|n[ao]|pel[ao])[ \t]+|#)?(?<![\w./])shopee(?![\w./]*\.\w)\w*[ \t]?", "", texto or "").replace(" :", ":")
+
+
+def publico(item):
+    """Copia do item com os textos prontos para publicar."""
+    return dict(item, **{k: sem_loja(item[k]).strip() for k in ("produto", "texto", "legenda", "hashtags") if item.get(k)})
+
+
 def preco_de(item):
     if item.get("preco"):
         return item["preco"]
@@ -123,6 +133,12 @@ def duracao(arquivo):
         return float(r.stdout.strip())
     except ValueError:
         return 0.0
+
+
+def tem_som(arquivo):
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", arquivo],
+                       capture_output=True, text=True)
+    return bool(r.stdout.strip())
 
 
 def quebrar(texto, largura):
@@ -212,18 +228,30 @@ def baixar_video(item, pasta, numero=0, total=12.0):
     Usa o video do anuncio (campo 'video': .m3u8 ou .mp4); sem video, cria um animado a partir da foto."""
     saida = os.path.join(pasta, "base.mp4")
     if item.get("video"):
+        saida = os.path.join(pasta, "anuncio.mp4")  # vai puro, sem nada escrito; so preenche a tela se nao for vertical
         try:
-            ffmpeg("-i", item["video"], "-t", "90",
-                   "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:white,fps=30",
+            ffmpeg("-i", item["video"], "-t", "90", "-filter_complex",
+                   "[0:v]split[a][b];[a]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=8:2,"
+                   "scale=1080:1920,setsar=1[f];[b]scale=1080:1920:force_original_aspect_ratio=decrease,setsar=1[p];"
+                   "[f][p]overlay=(W-w)/2:(H-h)/2,fps=30[v]", "-map", "[v]", "-map", "0:a?",
                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
                    "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", saida)
             return saida, False
         except RuntimeError as e:
             log(f"  video do anuncio falhou ({e}); vou criar um com a foto")
+            if os.path.exists(saida):
+                os.remove(saida)
+            saida = os.path.join(pasta, "base.mp4")
     if not item.get("foto"):
         raise RuntimeError("produto sem video e sem foto")
     foto = os.path.join(pasta, "foto.jpg")
     urllib.request.urlretrieve(item["foto"], foto)
+    try:
+        import visual  # precisa do Pillow; se faltar, usa o modelo antigo
+        visual.montar(foto, saida, item["produto"], preco_de(item), dados_oferta(item)["antes"], numero, total)
+        return saida, True
+    except Exception as e:
+        log(f"  visual novo falhou ({e}); usando o modelo antigo")
     try:
         video_animado(foto, item, numero, total, saida)
         return saida, True
@@ -321,10 +349,12 @@ def com_audio(video, veio_da_foto, voz, total_foto, pasta):
 
 
 def preparar_video(item, numero, pasta):
-    # a narracao vem primeiro: o video feito com a foto dura o tempo da fala + a tela final
+    # a narracao vem primeiro: o video feito com a foto dura o tempo da fala
     voz = narracao(item, numero, pasta) if os.environ.get("NARRACAO", "sim") != "nao" else None
-    total = max(9.0, duracao(voz) + 4.0) if voz else 12.0
+    total = max(8.0, duracao(voz) + 1.5) if voz else 9.0
     video, veio_da_foto = baixar_video(item, pasta, numero, total)
+    if not veio_da_foto and tem_som(video):
+        return video  # video do anuncio com o som original
     return com_audio(video, veio_da_foto, voz, total, pasta)
 
 
@@ -381,14 +411,45 @@ def postar_story_foto(url_foto):
     return esperar_e_publicar(container)
 
 
-def video_story(video, numero):
-    """O Instagram nao deixa app colocar figurinha de link: escreve no video onde achar o link."""
+def link_curto(item):
+    """Link do produto sem 'https://' (cabe no story e nao tem ':' que quebra o ffmpeg)."""
+    link = re.sub(r"^https?://(www\.)?", "", (item or {}).get("link", "")).rstrip("/")
+    if "shopee" in link.lower():  # o endereco mostraria o nome da loja: fica so o "Link na bio"
+        return ""
+    return link if link and len(link) <= 32 and re.fullmatch(r"[A-Za-z0-9./_-]+", link) else ""
+
+
+def video_story(video, numero, item=None):
+    """O Instagram nao deixa app colocar figurinha de link: escreve no video o link do produto."""
     saida = os.path.join(os.path.dirname(video), "story.mp4")
+    foto = os.path.join(os.path.dirname(video), "foto.jpg")
+    if item and os.path.exists(os.path.join(os.path.dirname(video), "anuncio.mp4")):
+        try:  # story nao tem legenda: no video do anuncio entra so uma faixa pequena com o link
+            import visual
+            faixa = os.path.join(os.path.dirname(video), "faixa.png")
+            visual.faixa_link(numero, link_curto(item)).save(faixa)
+            ffmpeg("-i", video, "-i", faixa, "-filter_complex", "[0:v][1:v]overlay=0:0[v]", "-map", "[v]", "-map", "0:a?",
+                   "-t", "60", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
+                   "-c:a", "copy", "-movflags", "+faststart", saida)
+            return saida
+        except Exception as e:
+            log(f"  story novo falhou ({e}); usando a faixa antiga")
+    elif item and os.path.exists(foto):  # video feito da foto: monta uma versao propria para o story
+        try:
+            import visual
+            visual.montar(foto, saida, item["produto"], preco_de(item), dados_oferta(item)["antes"], numero,
+                          min(60.0, duracao(video)), story=True, link=link_curto(item), audio=video)
+            return saida
+        except Exception as e:
+            log(f"  story novo falhou ({e}); usando a faixa antiga")
     fonte = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
     # duas linhas que cabem na largura (o video e sempre 1080x1920), abaixo do nome do perfil no topo do story
     estilo = f"fontfile={fonte}:fontcolor=white:box=1:boxcolor=0xE91E63@0.92:x=(w-text_w)/2"
     faixa = (f"drawtext={estilo}:text='LINK NA BIO':fontsize=80:boxborderw=24:y=290,"
              f"drawtext={estilo}:text='produto nº {numero}':fontsize=60:boxborderw=18:y=420")
+    link = link_curto(item)
+    if link:  # link do item escrito por extenso (nao fica clicavel, mas da pra digitar)
+        faixa += f",drawtext={estilo}:text='{link}':fontsize=48:boxborderw=16:y=530"
     try:
         ffmpeg("-i", video, "-vf", faixa, "-t", "60", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
                "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", saida)
@@ -403,7 +464,7 @@ def postar(item, numero, video):
     log(f"  Reels publicado no Instagram (id {reel})")
     story = None
     try:
-        story = postar_video("STORIES", video_story(video, numero))
+        story = postar_video("STORIES", video_story(video, numero, item))
     except RuntimeError as e:
         log(f"  story em video falhou ({e}); tentando com a foto")
         try:
@@ -466,9 +527,9 @@ def gerar_pagina(estado):
     for p in sorted(estado["publicados"], key=lambda p: p["numero"], reverse=True)[:30]:
         foto = f'<img src="{html.escape(p.get("foto", ""))}" alt="" loading="lazy">' if p.get("foto") else ""
         cards.append(
-            f'<a class="card" href="{html.escape(p["link"])}" target="_blank" rel="noopener">'
+            f'<a class="card" id="p{p["numero"]}" href="{html.escape(p["link"])}" target="_blank" rel="noopener">'
             f'<span class="num">nº {p["numero"]}</span>{foto}'
-            f'<span class="nome">{html.escape(p["produto"])}</span>'
+            f'<span class="nome">{html.escape(sem_loja(p["produto"]).strip())}</span>'
 
             f'<span class="preco">{html.escape(p.get("preco", ""))}</span>'
             f'<span class="btn">🛒 Quero o meu</span></a>')
@@ -532,11 +593,11 @@ def reprise(fila, estado, agora):
 
 def main():
     if "--video" in sys.argv:  # so monta o video (com som e faixa do story) para conferir, sem postar
-        item = ler_json(FILA, [])[int(sys.argv[sys.argv.index("--video") + 1]) - 1]
+        item = publico(ler_json(FILA, [])[int(sys.argv[sys.argv.index("--video") + 1]) - 1])
         os.makedirs(os.path.join(PASTA, "previa"), exist_ok=True)
         with tempfile.TemporaryDirectory() as pasta:
             video = preparar_video(item, 99, pasta)
-            story = video_story(video, 99)
+            story = video_story(video, 99, item)
             for origem, nome in ((video, "reels.mp4"), (story, "story.mp4")):
                 with open(origem, "rb") as a, open(os.path.join(PASTA, "previa", nome), "wb") as b:
                     b.write(a.read())
@@ -573,24 +634,24 @@ def main():
         numero = registro["numero"] if registro else estado["contador"] + 1
         log(f"{'[SIMULACAO] ' if simular else ''}nº {numero}: {chave(item)} -> {', '.join(faltam)}")
         if simular:
-            print("-" * 40 + "\n" + legenda_de(item, numero) + "\n\n🎙️ Narracao: " + roteiro(item, numero) + "\n" + "-" * 40)
+            print("-" * 40 + "\n" + legenda_de(publico(item), numero) + "\n\n🎙️ Narracao: " + roteiro(publico(item), numero) + "\n" + "-" * 40)
             continue
         if not registro:
             registro = {"numero": numero, "chave": chave(item), "em": agora.isoformat(), "produto": item["produto"],
                         "loja": item.get("loja", ""), "link": item["link"], "foto": item.get("foto", ""),
                         "preco": preco_de(item), "item": {k: v for k, v in item.items() if k not in ("quando", "_marca")}}
         with tempfile.TemporaryDirectory() as pasta:
-            video = None
+            video, pub = None, publico(item)
             for canal in faltam:
                 try:
                     if canal in ("ig", "fb") and not video:
-                        video = preparar_video(item, numero, pasta)  # o mesmo video serve para Instagram e Facebook
+                        video = preparar_video(pub, numero, pasta)  # o mesmo video serve para Instagram e Facebook
                     if canal == "ig":
-                        registro["reel"], registro["story"] = postar(item, numero, video)
+                        registro["reel"], registro["story"] = postar(pub, numero, video)
                     elif canal == "fb":
-                        registro["facebook"] = postar_facebook(item, numero, video)
+                        registro["facebook"] = postar_facebook(pub, numero, video)
                     else:
-                        enviar_telegram(item)
+                        enviar_telegram(pub)
                         log("  Telegram enviado")
                 except Exception as e:
                     log(f"ERRO no {NOMES[canal]} ({chave(item)}): {e}")

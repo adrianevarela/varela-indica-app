@@ -10,7 +10,7 @@ Tudo roda no GitHub, de graça, **com o seu computador desligado**.
 | Dias 1 e 15 | Renova a permissão do Instagram (ela vence a cada 60 dias). |
 
 **De onde vêm os produtos**
-- **Mercado Livre:** a tarefa de sábado do Claude (pesquisa de hype + links de afiliada). Ela precisa do seu login no Mercado Livre, então só funciona com o PC ligado no sábado. Se o PC estiver desligado, nada para: a Shopee preenche os horários.
+- **Mercado Livre:** a tarefa de sábado do Claude (o texto dela está em `tarefa-mercado-livre.md`). Ela precisa do seu login no Mercado Livre, então só funciona com o PC ligado no sábado. Se o PC estiver desligado, nada para: a Shopee preenche os horários.
 - **Shopee:** 100% automático, pela API oficial de afiliados.
 - **Shein:** a Shein não tem um jeito automático de gerar link de afiliada. Para postar um produto da Shein, coloque o link dela na fila (veja "Formato da fila") ou peça ao Claude.
 - Se tudo acabar, o app repete um produto que foi postado há mais de 21 dias. O perfil nunca fica parado.
@@ -88,7 +88,7 @@ Quando a primeira fila do Mercado Livre for para a nuvem, o PC para sozinho de m
   }
 ]
 ```
-Sem `legenda`, o app monta uma a partir do `texto`. Sem `video`, cria um vídeo com a `foto`, o nome e o preço.
+Sem `legenda`, o app monta uma a partir do `texto`. Com `video`, posta o vídeo do anúncio puro, com o som original (só o Story ganha uma faixa pequena com o link). Sem `video`, cria um vídeo com a `foto`, o nome e o preço.
 
 ## Onde conferir
 - **Actions** mostra cada execução: verde funcionou, vermelho deu erro (clique para ver o motivo).
