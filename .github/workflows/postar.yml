@@ -33,7 +33,7 @@ jobs:
       - name: Instalar ffmpeg
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install -q edge-tts
+          pip install -q edge-tts pillow
       - name: Postar
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
