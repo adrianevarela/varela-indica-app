@@ -1,5 +1,5 @@
 {
- "contador": 126,
+ "contador": 127,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -378,7 +378,9 @@
   "tg | 2026-12-26 15:00 | Kit Renovadores Gota de Colágeno",
   "ig | 2026-12-26 20:00 | Carregador de carro retrátil com luz",
   "fb | 2026-12-26 20:00 | Carregador de carro retrátil com luz",
-  "tg | 2026-12-26 20:00 | Carregador de carro retrátil com luz"
+  "tg | 2026-12-26 20:00 | Carregador de carro retrátil com luz",
+  "fb | 2026-12-27 11:00 | TOMI MITO Bolsa de Ombro Acolchoada",
+  "tg | 2026-12-27 11:00 | TOMI MITO Bolsa de Ombro Acolchoada"
  ],
  "publicados": [
   {
@@ -3496,6 +3498,29 @@
    "reel": "17993943134878449",
    "story": "18005886309030735",
    "facebook": "1158048533785625"
+  },
+  {
+   "numero": 127,
+   "chave": "2026-12-27 11:00 | TOMI MITO Bolsa de Ombro Acolchoada",
+   "em": "2026-12-27T11:01:31.881831-03:00",
+   "produto": "TOMI MITO Bolsa de Ombro Acolchoada",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/8Ks6NoAXsi",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lp-mstpal90d8g683",
+   "preco": "R$ 69,29",
+   "item": {
+    "produto": "TOMI MITO Bolsa de Ombro Acolchoada",
+    "loja": "Shopee",
+    "itemId": "22899036423",
+    "comissao": 9.01,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lp-mstpal90d8g683",
+    "video": "",
+    "link": "https://s.shopee.com.br/8Ks6NoAXsi",
+    "link_tg": "https://s.shopee.com.br/8AYgBVFvFS",
+    "preco": "R$ 69,29",
+    "texto": "🧡 <b>TOMI MITO Bolsa de Ombro Acolchoada</b>\n\nTOMI MITO Bolsa de Ombro Acolchoada com Alça de Corrente Estilo Casual Elegante para Trabalho e Passeio T310 \n\n💰 De <s>R$ 161,14</s> por <b>R$ 69,29</b> (-57%)\n⭐ 4,9 · +1 mil vendidos"
+   },
+   "facebook": "1684811623338104"
   }
  ]
 }
