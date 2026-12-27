@@ -1,5 +1,5 @@
 {
- "contador": 128,
+ "contador": 129,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -384,7 +384,10 @@
   "ig | 2026-12-27 11:00 | TOMI MITO Bolsa de Ombro Acolchoada",
   "ig | 2026-12-27 15:00 | Kit 2 Mesa de Cabeceira Retrô",
   "fb | 2026-12-27 15:00 | Kit 2 Mesa de Cabeceira Retrô",
-  "tg | 2026-12-27 15:00 | Kit 2 Mesa de Cabeceira Retrô"
+  "tg | 2026-12-27 15:00 | Kit 2 Mesa de Cabeceira Retrô",
+  "ig | 2026-12-27 20:00 | Watersy Garrafa Térmica 17oz/510ml",
+  "fb | 2026-12-27 20:00 | Watersy Garrafa Térmica 17oz/510ml",
+  "tg | 2026-12-27 20:00 | Watersy Garrafa Térmica 17oz/510ml"
  ],
  "publicados": [
   {
@@ -3550,6 +3553,31 @@
    "reel": "18125076790956852",
    "story": "18138422725783478",
    "facebook": "1872680733944356"
+  },
+  {
+   "numero": 129,
+   "chave": "2026-12-27 20:00 | Watersy Garrafa Térmica 17oz/510ml",
+   "em": "2026-12-27T20:02:10.085096-03:00",
+   "produto": "Watersy Garrafa Térmica 17oz/510ml",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/1W1mFHmwyk",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ma-mvfqhm987uv480",
+   "preco": "R$ 22,99",
+   "item": {
+    "produto": "Watersy Garrafa Térmica 17oz/510ml",
+    "loja": "Shopee",
+    "itemId": "58211536223",
+    "comissao": 3.68,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ma-mvfqhm987uv480",
+    "video": "",
+    "link": "https://s.shopee.com.br/1W1mFHmwyk",
+    "link_tg": "https://s.shopee.com.br/2qX9pjhsH8",
+    "preco": "R$ 22,99",
+    "texto": "🧡 <b>Watersy Garrafa Térmica 17oz/510ml</b>\n\nWatersy Garrafa Térmica 17oz/510ml a Vácuo Inox 18/8 Antivazamento Portátil para Café Chá Água\n\n💰 De <s>R$ 88,42</s> por <b>R$ 22,99</b> (-74%)\n⭐ 4,9 · +2 mil vendidos"
+   },
+   "reel": "18034100036870994",
+   "story": "18587139712078301",
+   "facebook": "2118246122912704"
   }
  ]
 }
