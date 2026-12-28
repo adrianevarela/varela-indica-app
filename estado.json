@@ -1,5 +1,5 @@
 {
- "contador": 130,
+ "contador": 131,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -390,7 +390,10 @@
   "tg | 2026-12-27 20:00 | Watersy Garrafa Térmica 17oz/510ml",
   "ig | 2026-12-28 11:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
   "fb | 2026-12-28 11:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
-  "tg | 2026-12-28 11:00 | ROMANTIC CROWN Garrafa Térmica 800ml"
+  "tg | 2026-12-28 11:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
+  "ig | 2026-12-28 15:00 | Insulfilm Película fume G5 G20",
+  "fb | 2026-12-28 15:00 | Insulfilm Película fume G5 G20",
+  "tg | 2026-12-28 15:00 | Insulfilm Película fume G5 G20"
  ],
  "publicados": [
   {
@@ -3606,6 +3609,31 @@
    "reel": "18226472461346056",
    "story": "18046850468890589",
    "facebook": "1484049286691785"
+  },
+  {
+   "numero": 131,
+   "chave": "2026-12-28 15:00 | Insulfilm Película fume G5 G20",
+   "em": "2026-12-28T15:01:35.223365-03:00",
+   "produto": "Insulfilm Película fume G5 G20",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/3qPicSW3ED",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltpmyw7mebso76",
+   "preco": "R$ 12,53",
+   "item": {
+    "produto": "Insulfilm Película fume G5 G20",
+    "loja": "Shopee",
+    "itemId": "21399231257",
+    "comissao": 2.26,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltpmyw7mebso76",
+    "video": "",
+    "link": "https://s.shopee.com.br/3qPicSW3ED",
+    "link_tg": "https://s.shopee.com.br/6fjtzfPjST",
+    "preco": "R$ 12,53",
+    "texto": "🧡 <b>Insulfilm Película fume G5 G20</b>\n\nInsulfilm Película fume G5 G20 ou G35 Automotiva e Residencial Para Vidros\n\n💰 De <s>R$ 18,43</s> por <b>R$ 12,53</b> (-32%)\n⭐ 4,8 · +2 mil vendidos"
+   },
+   "reel": "18397508908234466",
+   "story": "17906496429386753",
+   "facebook": "1499198182322323"
   }
  ]
 }
