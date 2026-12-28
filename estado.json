@@ -1,5 +1,5 @@
 {
- "contador": 131,
+ "contador": 132,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -393,7 +393,10 @@
   "tg | 2026-12-28 11:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
   "ig | 2026-12-28 15:00 | Insulfilm Película fume G5 G20",
   "fb | 2026-12-28 15:00 | Insulfilm Película fume G5 G20",
-  "tg | 2026-12-28 15:00 | Insulfilm Película fume G5 G20"
+  "tg | 2026-12-28 15:00 | Insulfilm Película fume G5 G20",
+  "ig | 2026-12-28 20:00 | Kit Facial Kokeshi Completo 3 Passos",
+  "fb | 2026-12-28 20:00 | Kit Facial Kokeshi Completo 3 Passos",
+  "tg | 2026-12-28 20:00 | Kit Facial Kokeshi Completo 3 Passos"
  ],
  "publicados": [
   {
@@ -3634,6 +3637,31 @@
    "reel": "18397508908234466",
    "story": "17906496429386753",
    "facebook": "1499198182322323"
+  },
+  {
+   "numero": 132,
+   "chave": "2026-12-28 20:00 | Kit Facial Kokeshi Completo 3 Passos",
+   "em": "2026-12-28T20:01:34.057068-03:00",
+   "produto": "Kit Facial Kokeshi Completo 3 Passos",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/9KkfAZbeDp",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
+   "preco": "R$ 66,32",
+   "item": {
+    "produto": "Kit Facial Kokeshi Completo 3 Passos",
+    "loja": "Shopee",
+    "itemId": "22494941454",
+    "comissao": 13.93,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
+    "video": "",
+    "link": "https://s.shopee.com.br/9KkfAZbeDp",
+    "link_tg": "https://s.shopee.com.br/AUwcYiX8ao",
+    "preco": "R$ 66,32",
+    "texto": "🧡 <b>Kit Facial Kokeshi Completo 3 Passos</b>\n\nKit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno\n\n💰 De <s>R$ 82,90</s> por <b>R$ 66,32</b> (-20%)\n⭐ 4,9 · +12 mil vendidos"
+   },
+   "reel": "18139122556707293",
+   "story": "18082653356455643",
+   "facebook": "4619704681637786"
   }
  ]
 }
