@@ -1,5 +1,5 @@
 {
- "contador": 129,
+ "contador": 130,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -387,7 +387,10 @@
   "tg | 2026-12-27 15:00 | Kit 2 Mesa de Cabeceira Retrô",
   "ig | 2026-12-27 20:00 | Watersy Garrafa Térmica 17oz/510ml",
   "fb | 2026-12-27 20:00 | Watersy Garrafa Térmica 17oz/510ml",
-  "tg | 2026-12-27 20:00 | Watersy Garrafa Térmica 17oz/510ml"
+  "tg | 2026-12-27 20:00 | Watersy Garrafa Térmica 17oz/510ml",
+  "ig | 2026-12-28 11:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
+  "fb | 2026-12-28 11:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
+  "tg | 2026-12-28 11:00 | ROMANTIC CROWN Garrafa Térmica 800ml"
  ],
  "publicados": [
   {
@@ -3578,6 +3581,31 @@
    "reel": "18034100036870994",
    "story": "18587139712078301",
    "facebook": "2118246122912704"
+  },
+  {
+   "numero": 130,
+   "chave": "2026-12-28 11:00 | ROMANTIC CROWN Garrafa Térmica 800ml",
+   "em": "2026-12-28T11:01:37.242757-03:00",
+   "produto": "ROMANTIC CROWN Garrafa Térmica 800ml",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/6fjtzbw97I",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m3-msxvdbpqj9c4e4",
+   "preco": "R$ 44,99",
+   "item": {
+    "produto": "ROMANTIC CROWN Garrafa Térmica 800ml",
+    "loja": "Shopee",
+    "itemId": "58266394932",
+    "comissao": 3.6,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820m3-msxvdbpqj9c4e4",
+    "video": "",
+    "link": "https://s.shopee.com.br/6fjtzbw97I",
+    "link_tg": "https://s.shopee.com.br/2BHUdLDHH2",
+    "preco": "R$ 44,99",
+    "texto": "🧡 <b>ROMANTIC CROWN Garrafa Térmica 800ml</b>\n\nROMANTIC CROWN Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte\n\n💰 De <s>R$ 99,98</s> por <b>R$ 44,99</b> (-55%)\n⭐ 5,0 · +4 mil vendidos"
+   },
+   "reel": "18226472461346056",
+   "story": "18046850468890589",
+   "facebook": "1484049286691785"
   }
  ]
 }
