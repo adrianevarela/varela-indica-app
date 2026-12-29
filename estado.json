@@ -1,5 +1,5 @@
 {
- "contador": 133,
+ "contador": 134,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -399,7 +399,10 @@
   "tg | 2026-12-28 20:00 | Kit Facial Kokeshi Completo 3 Passos",
   "ig | 2026-12-29 11:00 | Kit Amaciantes Chá Branco Coala",
   "fb | 2026-12-29 11:00 | Kit Amaciantes Chá Branco Coala",
-  "tg | 2026-12-29 11:00 | Kit Amaciantes Chá Branco Coala"
+  "tg | 2026-12-29 11:00 | Kit Amaciantes Chá Branco Coala",
+  "ig | 2026-12-29 15:00 | ROMANTIC CROWN Copo Térmico Inox",
+  "fb | 2026-12-29 15:00 | ROMANTIC CROWN Copo Térmico Inox",
+  "tg | 2026-12-29 15:00 | ROMANTIC CROWN Copo Térmico Inox"
  ],
  "publicados": [
   {
@@ -3690,6 +3693,31 @@
    "reel": "18204256456386152",
    "story": "17925946647522278",
    "facebook": "2599411480542156"
+  },
+  {
+   "numero": 134,
+   "chave": "2026-12-29 15:00 | ROMANTIC CROWN Copo Térmico Inox",
+   "em": "2026-12-29T15:01:38.306324-03:00",
+   "produto": "ROMANTIC CROWN Copo Térmico Inox",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/2qXD1TfZYa",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820lw-mrsfn2n1nkec7c",
+   "preco": "R$ 39,99",
+   "item": {
+    "produto": "ROMANTIC CROWN Copo Térmico Inox",
+    "loja": "Shopee",
+    "itemId": "26980788215",
+    "comissao": 3.2,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820lw-mrsfn2n1nkec7c",
+    "video": "",
+    "link": "https://s.shopee.com.br/2qXD1TfZYa",
+    "link_tg": "https://s.shopee.com.br/1LiPEilDLk",
+    "preco": "R$ 39,99",
+    "texto": "🧡 <b>ROMANTIC CROWN Copo Térmico Inox</b>\n\nROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml/1.2L Garrafa Térmica Inoxidável com Tampa e Canudo\n\n💰 De <s>R$ 79,98</s> por <b>R$ 39,99</b> (-50%)\n⭐ 5,0 · +8 mil vendidos"
+   },
+   "reel": "17919734484665052",
+   "story": "18162741802520229",
+   "facebook": "1773703047608149"
   }
  ]
 }
