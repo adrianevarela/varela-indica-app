@@ -1,5 +1,5 @@
 {
- "contador": 134,
+ "contador": 135,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -402,7 +402,10 @@
   "tg | 2026-12-29 11:00 | Kit Amaciantes Chá Branco Coala",
   "ig | 2026-12-29 15:00 | ROMANTIC CROWN Copo Térmico Inox",
   "fb | 2026-12-29 15:00 | ROMANTIC CROWN Copo Térmico Inox",
-  "tg | 2026-12-29 15:00 | ROMANTIC CROWN Copo Térmico Inox"
+  "tg | 2026-12-29 15:00 | ROMANTIC CROWN Copo Térmico Inox",
+  "ig | 2026-12-29 20:00 | Principia kit com 2 Protetores",
+  "fb | 2026-12-29 20:00 | Principia kit com 2 Protetores",
+  "tg | 2026-12-29 20:00 | Principia kit com 2 Protetores"
  ],
  "publicados": [
   {
@@ -3718,6 +3721,31 @@
    "reel": "17919734484665052",
    "story": "18162741802520229",
    "facebook": "1773703047608149"
+  },
+  {
+   "numero": 135,
+   "chave": "2026-12-29 20:00 | Principia kit com 2 Protetores",
+   "em": "2026-12-29T20:01:34.692287-03:00",
+   "produto": "Principia kit com 2 Protetores",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/qm8dpzZry",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820ll-mr916ovqrsp164",
+   "preco": "R$ 86,39",
+   "item": {
+    "produto": "Principia kit com 2 Protetores",
+    "loja": "Shopee",
+    "itemId": "58265242344",
+    "comissao": 14.69,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820ll-mr916ovqrsp164",
+    "video": "",
+    "link": "https://s.shopee.com.br/qm8dpzZry",
+    "link_tg": "https://s.shopee.com.br/1gLFdMwPBB",
+    "preco": "R$ 86,39",
+    "texto": "🧡 <b>Principia kit com 2 Protetores</b>\n\nPrincipia kit com 2 Protetores solares com cor PS-05-escolha seu tom\n\n💰 De <s>R$ 107,99</s> por <b>R$ 86,39</b> (-20%)\n⭐ 4,9 · +5 mil vendidos"
+   },
+   "reel": "17975474450960851",
+   "story": "17996505093077820",
+   "facebook": "1203129988917440"
   }
  ]
 }
