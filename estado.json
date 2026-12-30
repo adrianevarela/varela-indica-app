@@ -1,5 +1,5 @@
 {
- "contador": 137,
+ "contador": 138,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -411,7 +411,10 @@
   "tg | 2026-12-30 11:00 | Garrafa Térmica 800ml inox Quente",
   "ig | 2026-12-30 15:00 | Mochila Feminina De Grande",
   "fb | 2026-12-30 15:00 | Mochila Feminina De Grande",
-  "tg | 2026-12-30 15:00 | Mochila Feminina De Grande"
+  "tg | 2026-12-30 15:00 | Mochila Feminina De Grande",
+  "ig | 2026-12-30 20:00 | Espuma Spray Zip Clean 300ml Limpa",
+  "fb | 2026-12-30 20:00 | Espuma Spray Zip Clean 300ml Limpa",
+  "tg | 2026-12-30 20:00 | Espuma Spray Zip Clean 300ml Limpa"
  ],
  "publicados": [
   {
@@ -3802,6 +3805,31 @@
    "reel": "18108008873457937",
    "story": "18102449204403766",
    "facebook": "3476584845878400"
+  },
+  {
+   "numero": 138,
+   "chave": "2026-12-30 20:00 | Espuma Spray Zip Clean 300ml Limpa",
+   "em": "2026-12-30T20:02:00.086111-03:00",
+   "produto": "Espuma Spray Zip Clean 300ml Limpa",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/70Mna3tj8d",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhnxjh409bsz8a",
+   "preco": "R$ 17,69",
+   "item": {
+    "produto": "Espuma Spray Zip Clean 300ml Limpa",
+    "loja": "Shopee",
+    "itemId": "22394064681",
+    "comissao": 2.48,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhnxjh409bsz8a",
+    "video": "",
+    "link": "https://s.shopee.com.br/70Mna3tj8d",
+    "link_tg": "https://s.shopee.com.br/4VfSbT3aXX",
+    "preco": "R$ 17,69",
+    "texto": "🧡 <b>Espuma Spray Zip Clean 300ml Limpa</b>\n\nEspuma Spray Zip Clean 300ml Limpa a Seco Sofá, Estofado, Banco de Carro Limpeza Profunda\n\n💰 De <s>R$ 39,31</s> por <b>R$ 17,69</b> (-55%)\n⭐ 4,8 · +5 mil vendidos"
+   },
+   "reel": "18163457899524731",
+   "story": "17974720698209875",
+   "facebook": "30498778079808260"
   }
  ]
 }
