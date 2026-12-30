@@ -1,5 +1,5 @@
 {
- "contador": 136,
+ "contador": 137,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -408,7 +408,10 @@
   "tg | 2026-12-29 20:00 | Principia kit com 2 Protetores",
   "ig | 2026-12-30 11:00 | Garrafa Térmica 800ml inox Quente",
   "fb | 2026-12-30 11:00 | Garrafa Térmica 800ml inox Quente",
-  "tg | 2026-12-30 11:00 | Garrafa Térmica 800ml inox Quente"
+  "tg | 2026-12-30 11:00 | Garrafa Térmica 800ml inox Quente",
+  "ig | 2026-12-30 15:00 | Mochila Feminina De Grande",
+  "fb | 2026-12-30 15:00 | Mochila Feminina De Grande",
+  "tg | 2026-12-30 15:00 | Mochila Feminina De Grande"
  ],
  "publicados": [
   {
@@ -3774,6 +3777,31 @@
    "reel": "17927961606459571",
    "story": "17916464268310431",
    "facebook": "1741386540918269"
+  },
+  {
+   "numero": 137,
+   "chave": "2026-12-30 15:00 | Mochila Feminina De Grande",
+   "em": "2026-12-30T15:01:32.443909-03:00",
+   "produto": "Mochila Feminina De Grande",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/2gDoQ4KFDd",
+   "foto": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpub0o7hiq19f",
+   "preco": "R$ 50,99",
+   "item": {
+    "produto": "Mochila Feminina De Grande",
+    "loja": "Shopee",
+    "itemId": "47702868379",
+    "comissao": 4.59,
+    "foto": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpub0o7hiq19f",
+    "video": "",
+    "link": "https://s.shopee.com.br/2gDoQ4KFDd",
+    "link_tg": "https://s.shopee.com.br/3BA50zIPU1",
+    "preco": "R$ 50,99",
+    "texto": "🧡 <b>Mochila Feminina De Grande</b>\n\nMochila Feminina De Grande Capacidade À Prova D’água – Couro PU Minimalista Antifurto Para Viagem/Trabalho/Escola\n\n💰 De <s>R$ 79,67</s> por <b>R$ 50,99</b> (-36%)\n⭐ 4,8 · +1 mil vendidos"
+   },
+   "reel": "18108008873457937",
+   "story": "18102449204403766",
+   "facebook": "3476584845878400"
   }
  ]
 }
