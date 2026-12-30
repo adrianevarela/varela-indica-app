@@ -1,5 +1,5 @@
 {
- "contador": 135,
+ "contador": 136,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -405,7 +405,10 @@
   "tg | 2026-12-29 15:00 | ROMANTIC CROWN Copo Térmico Inox",
   "ig | 2026-12-29 20:00 | Principia kit com 2 Protetores",
   "fb | 2026-12-29 20:00 | Principia kit com 2 Protetores",
-  "tg | 2026-12-29 20:00 | Principia kit com 2 Protetores"
+  "tg | 2026-12-29 20:00 | Principia kit com 2 Protetores",
+  "ig | 2026-12-30 11:00 | Garrafa Térmica 800ml inox Quente",
+  "fb | 2026-12-30 11:00 | Garrafa Térmica 800ml inox Quente",
+  "tg | 2026-12-30 11:00 | Garrafa Térmica 800ml inox Quente"
  ],
  "publicados": [
   {
@@ -3746,6 +3749,31 @@
    "reel": "17975474450960851",
    "story": "17996505093077820",
    "facebook": "1203129988917440"
+  },
+  {
+   "numero": 136,
+   "chave": "2026-12-30 11:00 | Garrafa Térmica 800ml inox Quente",
+   "em": "2026-12-30T11:01:37.480384-03:00",
+   "produto": "Garrafa Térmica 800ml inox Quente",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/6fjxBNscrE",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820li-mrr0c6ye72ti92",
+   "preco": "R$ 45,00",
+   "item": {
+    "produto": "Garrafa Térmica 800ml inox Quente",
+    "loja": "Shopee",
+    "itemId": "58250994168",
+    "comissao": 3.6,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820li-mrr0c6ye72ti92",
+    "video": "",
+    "link": "https://s.shopee.com.br/6fjxBNscrE",
+    "link_tg": "https://s.shopee.com.br/LptdkLCh0",
+    "preco": "R$ 45,00",
+    "texto": "🧡 <b>Garrafa Térmica 800ml inox Quente</b>\n\nGarrafa Térmica 800ml inox Quente e Frio Alça Com palhinha Alça Copo térmico premium-XR-73\n\n💰 De <s>R$ 88,24</s> por <b>R$ 45,00</b> (-49%)\n⭐ 4,9 · +1 mil vendidos"
+   },
+   "reel": "17927961606459571",
+   "story": "17916464268310431",
+   "facebook": "1741386540918269"
   }
  ]
 }
