@@ -1,5 +1,5 @@
 {
- "contador": 138,
+ "contador": 139,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -414,7 +414,10 @@
   "tg | 2026-12-30 15:00 | Mochila Feminina De Grande",
   "ig | 2026-12-30 20:00 | Espuma Spray Zip Clean 300ml Limpa",
   "fb | 2026-12-30 20:00 | Espuma Spray Zip Clean 300ml Limpa",
-  "tg | 2026-12-30 20:00 | Espuma Spray Zip Clean 300ml Limpa"
+  "tg | 2026-12-30 20:00 | Espuma Spray Zip Clean 300ml Limpa",
+  "ig | 2026-12-31 11:00 | Kit 4 Capas de Almofada 40x40 Suede",
+  "fb | 2026-12-31 11:00 | Kit 4 Capas de Almofada 40x40 Suede",
+  "tg | 2026-12-31 11:00 | Kit 4 Capas de Almofada 40x40 Suede"
  ],
  "publicados": [
   {
@@ -3830,6 +3833,31 @@
    "reel": "18163457899524731",
    "story": "17974720698209875",
    "facebook": "30498778079808260"
+  },
+  {
+   "numero": 139,
+   "chave": "2026-12-31 11:00 | Kit 4 Capas de Almofada 40x40 Suede",
+   "em": "2026-12-31T11:01:28.727927-03:00",
+   "produto": "Kit 4 Capas de Almofada 40x40 Suede",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/4qIKawuMYE",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820m9-mmm1sfjpscna7b",
+   "preco": "R$ 34,99",
+   "item": {
+    "produto": "Kit 4 Capas de Almofada 40x40 Suede",
+    "loja": "Shopee",
+    "itemId": "58257090824",
+    "comissao": 3.85,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820m9-mmm1sfjpscna7b",
+    "video": "",
+    "link": "https://s.shopee.com.br/4qIKawuMYE",
+    "link_tg": "https://s.shopee.com.br/3qPnP6yAa8",
+    "preco": "R$ 34,99",
+    "texto": "🧡 <b>Kit 4 Capas de Almofada 40x40 Suede</b>\n\nKit 4 Capas de Almofada 40x40 Suede Luxo Decorativa para Sofá Sala Quarto Macia com Zíper\n\n💰 De <s>R$ 79,52</s> por <b>R$ 34,99</b> (-56%)\n⭐ 4,9 · +2 mil vendidos"
+   },
+   "reel": "17950676052401102",
+   "story": "18112956365326162",
+   "facebook": "29503497049350352"
   }
  ]
 }
