@@ -1,5 +1,5 @@
 {
- "contador": 140,
+ "contador": 141,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -420,7 +420,10 @@
   "tg | 2026-12-31 11:00 | Kit 4 Capas de Almofada 40x40 Suede",
   "ig | 2026-12-31 15:00 | Protetor Solar Facial L'Oréal Paris",
   "fb | 2026-12-31 15:00 | Protetor Solar Facial L'Oréal Paris",
-  "tg | 2026-12-31 15:00 | Protetor Solar Facial L'Oréal Paris"
+  "tg | 2026-12-31 15:00 | Protetor Solar Facial L'Oréal Paris",
+  "ig | 2026-12-31 20:00 | Mega hidratação ouro marroquino",
+  "fb | 2026-12-31 20:00 | Mega hidratação ouro marroquino",
+  "tg | 2026-12-31 20:00 | Mega hidratação ouro marroquino"
  ],
  "publicados": [
   {
@@ -3886,6 +3889,31 @@
    "reel": "18126396917007970",
    "story": "18123127394079362",
    "facebook": "2260423544905094"
+  },
+  {
+   "numero": 141,
+   "chave": "2026-12-31 20:00 | Mega hidratação ouro marroquino",
+   "em": "2026-12-31T20:01:29.551829-03:00",
+   "produto": "Mega hidratação ouro marroquino",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/9ph0Y9JOUd",
+   "foto": "https://cf.shopee.com.br/file/sg-11134201-8259h-mvrwlketvcw589",
+   "preco": "R$ 39,90",
+   "item": {
+    "produto": "Mega hidratação ouro marroquino",
+    "loja": "Shopee",
+    "itemId": "41557489268",
+    "comissao": 8.78,
+    "foto": "https://cf.shopee.com.br/file/sg-11134201-8259h-mvrwlketvcw589",
+    "video": "",
+    "link": "https://s.shopee.com.br/9ph0Y9JOUd",
+    "link_tg": "https://s.shopee.com.br/6fjymKVNhG",
+    "preco": "R$ 39,90",
+    "texto": "🧡 <b>Mega hidratação ouro marroquino</b>\n\nMEGA HIDRATAÇÃO OURO MARROQUINO EFEITO TEIA | ANTIFRIZZ | ÓLEOS MILAGROSOS | FINA MARIA PROFESSIONAL\n\n💰 De <s>R$ 79,80</s> por <b>R$ 39,90</b> (-50%)\n⭐ 4,9 · +21 mil vendidos"
+   },
+   "reel": "18357137293265106",
+   "story": "18122317913112944",
+   "facebook": "2284800922099563"
   }
  ]
 }
