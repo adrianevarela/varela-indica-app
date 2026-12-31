@@ -1,5 +1,5 @@
 {
- "contador": 139,
+ "contador": 140,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -417,7 +417,10 @@
   "tg | 2026-12-30 20:00 | Espuma Spray Zip Clean 300ml Limpa",
   "ig | 2026-12-31 11:00 | Kit 4 Capas de Almofada 40x40 Suede",
   "fb | 2026-12-31 11:00 | Kit 4 Capas de Almofada 40x40 Suede",
-  "tg | 2026-12-31 11:00 | Kit 4 Capas de Almofada 40x40 Suede"
+  "tg | 2026-12-31 11:00 | Kit 4 Capas de Almofada 40x40 Suede",
+  "ig | 2026-12-31 15:00 | Protetor Solar Facial L'Oréal Paris",
+  "fb | 2026-12-31 15:00 | Protetor Solar Facial L'Oréal Paris",
+  "tg | 2026-12-31 15:00 | Protetor Solar Facial L'Oréal Paris"
  ],
  "publicados": [
   {
@@ -3858,6 +3861,31 @@
    "reel": "17950676052401102",
    "story": "18112956365326162",
    "facebook": "29503497049350352"
+  },
+  {
+   "numero": 140,
+   "chave": "2026-12-31 15:00 | Protetor Solar Facial L'Oréal Paris",
+   "em": "2026-12-31T15:01:39.094998-03:00",
+   "produto": "Protetor Solar Facial L'Oréal Paris",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/1qej1RRmYC",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-820l6-mpjgwmltkzy87b",
+   "preco": "R$ 48,90",
+   "item": {
+    "produto": "Protetor Solar Facial L'Oréal Paris",
+    "loja": "Shopee",
+    "itemId": "22999553517",
+    "comissao": 11.74,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-820l6-mpjgwmltkzy87b",
+    "video": "",
+    "link": "https://s.shopee.com.br/1qej1RRmYC",
+    "link_tg": "https://s.shopee.com.br/AAJqwkviKY",
+    "preco": "R$ 48,90",
+    "texto": "🧡 <b>Protetor Solar Facial L&#x27;Oréal Paris</b>\n\nProtetor Solar Facial L&#x27;Oréal Paris Solar Expertise Efeito Make-Up FPS 70 - 30g\n\n💰 De <s>R$ 61,12</s> por <b>R$ 48,90</b> (-20%)\n⭐ 4,9 · +9 mil vendidos"
+   },
+   "reel": "18126396917007970",
+   "story": "18123127394079362",
+   "facebook": "2260423544905094"
   }
  ]
 }
