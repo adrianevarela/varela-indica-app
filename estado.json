@@ -1,5 +1,5 @@
 {
- "contador": 143,
+ "contador": 144,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -429,7 +429,10 @@
   "tg | 2027-01-01 11:00 | Cesto De Roupa Suja Bambu 72L",
   "ig | 2027-01-01 15:00 | Fabricante De Iogurte Compacto ,",
   "fb | 2027-01-01 15:00 | Fabricante De Iogurte Compacto ,",
-  "tg | 2027-01-01 15:00 | Fabricante De Iogurte Compacto ,"
+  "tg | 2027-01-01 15:00 | Fabricante De Iogurte Compacto ,",
+  "ig | 2027-01-01 20:00 | Kit 2 Shampoo World Veterinária",
+  "fb | 2027-01-01 20:00 | Kit 2 Shampoo World Veterinária",
+  "tg | 2027-01-01 20:00 | Kit 2 Shampoo World Veterinária"
  ],
  "publicados": [
   {
@@ -3970,6 +3973,31 @@
    "reel": "18438922693194411",
    "story": "17953813758361061",
    "facebook": "1671486531378453"
+  },
+  {
+   "numero": 144,
+   "chave": "2027-01-01 20:00 | Kit 2 Shampoo World Veterinária",
+   "em": "2027-01-01T20:01:53.275243-03:00",
+   "produto": "Kit 2 Shampoo World Veterinária",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/1qekcKNTh6",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi014tk7j0n3d",
+   "preco": "R$ 31,57",
+   "item": {
+    "produto": "Kit 2 Shampoo World Veterinária",
+    "loja": "Shopee",
+    "itemId": "19097634729",
+    "comissao": 3.47,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi014tk7j0n3d",
+    "video": "",
+    "link": "https://s.shopee.com.br/1qekcKNTh6",
+    "link_tg": "https://s.shopee.com.br/5frTBN9IVg",
+    "preco": "R$ 31,57",
+    "texto": "🧡 <b>Kit 2 Shampoo World Veterinária</b>\n\nKit 2 Shampoo World Veterinária Dug&#x27;s Clorexidina Cães &amp; Gatos - 500 mL\n\n💰 De <s>R$ 45,10</s> por <b>R$ 31,57</b> (-30%)\n⭐ 4,9 · +1 mil vendidos"
+   },
+   "reel": "18440194210146812",
+   "story": "18188806210437602",
+   "facebook": "2616648812165886"
   }
  ]
 }
