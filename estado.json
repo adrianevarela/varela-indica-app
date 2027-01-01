@@ -1,5 +1,5 @@
 {
- "contador": 141,
+ "contador": 142,
  "feitos": [
   "ig | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
   "fb | 2026-11-15 20:00 | Hidrabene Protetor Solar Clareador",
@@ -423,7 +423,10 @@
   "tg | 2026-12-31 15:00 | Protetor Solar Facial L'Oréal Paris",
   "ig | 2026-12-31 20:00 | Mega hidratação ouro marroquino",
   "fb | 2026-12-31 20:00 | Mega hidratação ouro marroquino",
-  "tg | 2026-12-31 20:00 | Mega hidratação ouro marroquino"
+  "tg | 2026-12-31 20:00 | Mega hidratação ouro marroquino",
+  "ig | 2027-01-01 11:00 | Cesto De Roupa Suja Bambu 72L",
+  "fb | 2027-01-01 11:00 | Cesto De Roupa Suja Bambu 72L",
+  "tg | 2027-01-01 11:00 | Cesto De Roupa Suja Bambu 72L"
  ],
  "publicados": [
   {
@@ -3914,6 +3917,31 @@
    "reel": "18357137293265106",
    "story": "18122317913112944",
    "facebook": "2284800922099563"
+  },
+  {
+   "numero": 142,
+   "chave": "2027-01-01 11:00 | Cesto De Roupa Suja Bambu 72L",
+   "em": "2027-01-01T11:01:56.847326-03:00",
+   "produto": "Cesto De Roupa Suja Bambu 72L",
+   "loja": "Shopee",
+   "link": "https://s.shopee.com.br/4fyvzUj78L",
+   "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsf2ra3r2fwt16",
+   "preco": "R$ 57,99",
+   "item": {
+    "produto": "Cesto De Roupa Suja Bambu 72L",
+    "loja": "Shopee",
+    "itemId": "19599212641",
+    "comissao": 3.48,
+    "foto": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsf2ra3r2fwt16",
+    "video": "",
+    "link": "https://s.shopee.com.br/4fyvzUj78L",
+    "link_tg": "https://s.shopee.com.br/4B2fOZl5QX",
+    "preco": "R$ 57,99",
+    "texto": "🧡 <b>Cesto De Roupa Suja Bambu 72L</b>\n\nCesto De Roupa Suja Bambu 72L Dobravel Organizador Forrado Banheiro 60cm Grande Cesto Retangular\n\n💰 De <s>R$ 99,98</s> por <b>R$ 57,99</b> (-42%)\n⭐ 4,9 · +4 mil vendidos"
+   },
+   "reel": "18016193622005995",
+   "story": "18115252406305235",
+   "facebook": "1426259719394574"
   }
  ]
 }
